@@ -1,24 +1,24 @@
 import json
-import os
+import logging
 import random
 from datetime import datetime
 from pathlib import Path
 
 from astrbot.api.all import *
 from astrbot.api.event import AstrMessageEvent
-from astrbot.api.provider import ProviderRequest
-from astrbot.api.message_components import *
 
-# 插件元数据
-@register("astrbot_plugin_gal_trivia", "Care", "Galgame每日冷知识插件", "1.3.0")
+# 获取插件自己的日志器
+logger = logging.getLogger("astrbot_plugin_gal_trivia")
+
+@register("gal_trivia", "你的名字", "Galgame每日冷知识插件", "1.0.1")
 class GalTriviaPlugin(Star):
     def __init__(self, context: Context):
         super().__init__(context)
         # 数据文件路径（与插件同目录）
         self.data_file = Path(__file__).parent / "gal_trivia_data.json"
-        self.trivia_list = []      # 冷知识列表 [{id, content, source, push_count}]
-        self.last_push_date = None # 记录上次推送日期（用于每日推送）
-        self.daily_trivia_id = None # 今日推送的知识ID
+        self.trivia_list = []
+        self.last_push_date = None
+        self.daily_trivia_id = None
         
         # 加载数据
         self._load_data()
@@ -29,18 +29,17 @@ class GalTriviaPlugin(Star):
     def _load_data(self):
         """从JSON文件加载冷知识"""
         if not self.data_file.exists():
-            # 如果文件不存在，创建一个空的（但建议预先放置）
             self.trivia_list = []
             self._save_data()
-            self.logger.warning(f"冷知识数据文件不存在，已创建空文件：{self.data_file}")
+            logger.warning(f"冷知识数据文件不存在，已创建空文件：{self.data_file}")
         else:
             try:
                 with open(self.data_file, 'r', encoding='utf-8') as f:
                     data = json.load(f)
                     self.trivia_list = data.get("trivia", [])
-                self.logger.info(f"加载了 {len(self.trivia_list)} 条冷知识")
+                logger.info(f"加载了 {len(self.trivia_list)} 条冷知识")
             except Exception as e:
-                self.logger.error(f"加载冷知识数据失败: {e}")
+                logger.error(f"加载冷知识数据失败: {e}")
                 self.trivia_list = []
 
     def _save_data(self):
@@ -50,7 +49,7 @@ class GalTriviaPlugin(Star):
                 json.dump({"trivia": self.trivia_list}, f, ensure_ascii=False, indent=2)
             return True
         except Exception as e:
-            self.logger.error(f"保存冷知识数据失败: {e}")
+            logger.error(f"保存冷知识数据失败: {e}")
             return False
 
     def _register_scheduled_job(self):
@@ -67,35 +66,29 @@ class GalTriviaPlugin(Star):
                     id='gal_trivia_daily_push',
                     replace_existing=True
                 )
-                self.logger.info("已注册每日冷知识推送任务（每天8:00）")
+                logger.info("已注册每日冷知识推送任务（每天8:00）")
             else:
-                self.logger.warning("无法获取调度器，每日推送功能未启用")
+                logger.warning("无法获取调度器，每日推送功能未启用")
         except Exception as e:
-            self.logger.error(f"注册定时任务失败: {e}")
+            logger.error(f"注册定时任务失败: {e}")
 
     async def _daily_push(self):
         """定时推送的异步方法"""
-        # 获取当前日期
         today = datetime.now().date()
-        # 检查今天是否已经推送过（避免重复）
         if self.last_push_date == today:
             return
-        
-        # 随机选择一条冷知识（优先选择推送次数少的）
         if not self.trivia_list:
             return
         
-        # 按push_count升序排序，取前30%作为候选，再随机选择（确保均衡）
+        # 按推送次数排序，优先推送次数少的
         sorted_list = sorted(self.trivia_list, key=lambda x: x['push_count'])
         candidate_count = max(1, len(sorted_list) // 3)
         candidates = sorted_list[:candidate_count]
         chosen = random.choice(candidates)
         
-        # 更新推送计数
         chosen['push_count'] += 1
         self._save_data()
         
-        # 记录推送信息
         self.last_push_date = today
         self.daily_trivia_id = chosen['id']
         
@@ -105,20 +98,11 @@ class GalTriviaPlugin(Star):
             msg += f"\n\n📚 出处：{chosen['source']}"
         msg += f"\n\n✨ 使用 /gal_trivia 获取更多冷知识"
         
-        # 需要获取所有活跃群组并发送
-        # 注意：AstrBot中获取所有群组可能需要通过context，这里简化：依赖调用者传入群组
-        # 实际定时任务需要知道要推送到哪些群。建议在配置中指定群号，或通过context.broadcast
-        # 为了简单，这里暂时只打印日志，实际可扩展为从数据库读取订阅群列表
-        self.logger.info(f"今日冷知识推送: {chosen['content'][:50]}...")
-        # 若要真正发送，需要调用broadcast方法，但需要获取所有message_event的上下文
-        # 以下为示例，需根据你的AstrBot版本调整
-        try:
-            # 假设我们有一个全局的群组列表（需要在插件中维护订阅功能）
-            # 这里跳过具体实现，因为需要额外的订阅管理
-            # 用户可以在群内手动触发 /gal_trivia 代替定时推送
-            pass
-        except Exception as e:
-            self.logger.error(f"推送失败: {e}")
+        # 实际推送：需要知道目标群列表，这里留空，请根据需要自行实现
+        # 例如推送到固定群：await self.context.send_message("群号", MessageChain([Plain(msg)]))
+        logger.info(f"今日冷知识: {chosen['content'][:50]}...")
+        # 若想启用，请取消下面注释并填写群号
+        # await self.context.send_message("123456789", MessageChain([Plain(msg)]))
 
     # 命令：随机获取一条冷知识
     @command("gal_trivia")
@@ -157,7 +141,6 @@ class GalTriviaPlugin(Star):
     @command("gal_trivia_add")
     async def add_trivia(self, event: AstrMessageEvent, content: str, source: str = None):
         """添加一条冷知识（需要管理员权限）\n用法：/gal_trivia_add 内容 [出处]"""
-        # 简单的权限检查（可改为检查是否为群主/管理员）
         if not self._is_admin(event):
             yield event.plain_result("❌ 只有管理员才能添加冷知识。")
             return
@@ -166,7 +149,6 @@ class GalTriviaPlugin(Star):
             yield event.plain_result("❌ 内容太短，请提供完整的冷知识（至少5个字符）。")
             return
         
-        # 生成新ID
         new_id = max([t['id'] for t in self.trivia_list]) + 1 if self.trivia_list else 1
         new_trivia = {
             "id": new_id,
@@ -233,15 +215,11 @@ class GalTriviaPlugin(Star):
         yield event.plain_result(msg)
 
     def _is_admin(self, event: AstrMessageEvent) -> bool:
-        """简单判断是否为管理员（可自行扩展）"""
-        # 这里假设发送者ID为特定管理员QQ号，或者检查群管理员角色
-        # 简化：仅允许某个固定用户（例如插件作者自己）
-        # 实际生产环境应使用AstrBot的权限系统或检查群管理员列表
-        sender_id = event.get_sender_id()
-        # 例如：只允许 QQ 12345678 和 87654321
-        admin_ids = ["12345678", "87654321"]  # 请替换为实际管理员QQ号字符串
+        """简单判断是否为管理员（请修改为你的管理员QQ号）"""
+        sender_id = str(event.get_sender_id())
+        # 请将下面列表中的数字改为你自己的管理员QQ号（字符串格式）
+        admin_ids = ["3524815759", "3524815759"]   # 🔴 记得修改！
         if sender_id in admin_ids:
             return True
-        
-        # 还可以检查是否为群主/管理员（需要获取群成员信息，暂不实现）
+        # 可选：检查是否为群主/管理员（需要额外实现）
         return False
