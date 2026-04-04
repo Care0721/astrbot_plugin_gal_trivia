@@ -10,7 +10,7 @@ from astrbot.api.event import AstrMessageEvent
 # 获取插件自己的日志器
 logger = logging.getLogger("astrbot_plugin_gal_trivia")
 
-@register("gal_trivia", "你的名字", "Galgame每日冷知识插件", "1.0.1")
+@register("gal_trivia", "Care", "Galgame每日冷知识插件", "1.3.0")
 class GalTriviaPlugin(Star):
     def __init__(self, context: Context):
         super().__init__(context)
