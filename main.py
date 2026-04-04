@@ -8,7 +8,6 @@ from astrbot.api.all import *
 from astrbot.api.event import AstrMessageEvent
 from astrbot.api.provider import ProviderRequest
 from astrbot.api.message_components import *
-from astrbot.core.platform.sources.astrbot_message_event import AstrBotMessageEvent
 
 # 插件元数据
 @register("astrbot_plugin_gal_trivia", "Care", "Galgame每日冷知识插件", "1.3.0")
