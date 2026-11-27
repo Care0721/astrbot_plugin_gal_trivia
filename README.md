@@ -3,7 +3,7 @@
 AstrBot 插件。内置 437 条带出处的 Galgame / 视觉小说趣闻冷知识，支持 OneBot v11 与 QQ 官方机器人，提供 WebUI 管理面板、每日定时推送与消息模板。
 
 - 版本：`v2.1.0`
-- 要求：AstrBot `>=4.30.0,<5`
+- 要求：AstrBot `>=4.29.4`
 - 支持平台：`aiocqhttp`（NapCat / Lagrange / go-cqhttp）、`qq_official`、`qq_official_webhook`
 - 协议：AGPL-3.0
 
