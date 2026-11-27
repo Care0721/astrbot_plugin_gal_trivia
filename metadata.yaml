@@ -6,7 +6,7 @@ version: v2.1.0
 author: Care
 repo: https://github.com/Care0721/astrbot_plugin_gal_trivia
 category: entertainment
-astrbot_version: ">=4.30.0,<5"
+astrbot_version: ">=4.29.4"
 support_platforms:
   - aiocqhttp
   - qq_official
