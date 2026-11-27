@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "display_name": "Galgame 冷知识",
+    "short_desc": "255 条 Galgame 冷知识，跨平台定时推送",
+    "desc": "支持 OneBot v11 与 QQ 官方机器人的 Galgame 冷知识插件，带 WebUI 管理面板和每日定时推送。"
+  },
+  "config": {
+    "admin_ids": {
+      "description": "管理员用户 ID 列表",
+      "hint": "填入 QQ 号或平台用户 ID。也可由 AstrBot 自身的管理员权限识别。"
+    },
+    "push_enabled": { "description": "启用每日定时推送", "hint": "开启后按 push_time 向推送目标发送消息。" },
+    "push_time": { "description": "每日推送时间", "hint": "24 小时制，格式 HH:MM。" },
+    "push_timezone": { "description": "推送时区", "hint": "使用 IANA 时区名。" },
+    "push_targets": { "description": "推送目标会话 UMO", "hint": "通常由 /gal_push_here 自动写入。" },
+    "avoid_repeat": { "description": "避免连续抽到同一条" },
+    "reply_style": {
+      "description": "消息排版样式",
+      "labels": ["带边框标题", "紧凑单行"],
+      "hint": "classic 带边框标题，compact 更紧凑。"
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "数据概览",
+      "description": "知识库统计、推送状态与最近记录",
+      "subtitle": "Galgame 冷知识插件运行状态",
+      "refresh": "刷新",
+      "total": "知识总数",
+      "enabled": "已启用",
+      "pushes": "累计抽出",
+      "targets": "推送目标",
+      "schedule": "推送计划",
+      "on": "已启用",
+      "off": "未启用",
+      "time": "推送时间",
+      "last": "上次推送",
+      "apis": "Web 接口",
+      "item": "编号",
+      "times": "次",
+      "no_recent": "暂无推送记录",
+      "no_data": "暂无数据"
+    },
+    "library": {
+      "title": "知识库管理",
+      "description": "搜索、新增、编辑、启停和删除冷知识",
+      "subtitle": "搜索、新增、编辑与启停冷知识",
+      "refresh": "刷新",
+      "search": "搜索",
+      "add": "新增冷知识",
+      "add_btn": "添加"
+    },
+    "push": {
+      "title": "推送目标",
+      "description": "管理每日推送会话并测试发送",
+      "subtitle": "管理每日 08:00 冷知识推送的会话",
+      "refresh": "刷新",
+      "add": "添加会话",
+      "add_btn": "添加",
+      "list": "已配置目标",
+      "test": "测试发送",
+      "empty": "尚无推送目标"
+    },
+    "settings": {
+      "title": "插件设置",
+      "description": "管理员、推送时间和消息样式配置",
+      "subtitle": "管理员、推送时间与消息样式",
+      "save": "保存设置"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "display_name": "Galgame Trivia",
+    "short_desc": "255 Galgame facts with cross-platform daily push",
+    "desc": "Galgame trivia plugin for OneBot v11 and QQ Official Bot, with a WebUI dashboard and daily push."
+  },
+  "config": {
+    "admin_ids": {
+      "description": "Admin user IDs",
+      "hint": "Use QQ numbers or platform user IDs. AstrBot admin role also works."
+    },
+    "push_enabled": { "description": "Enable daily push", "hint": "Send a trivia at push_time to all targets." },
+    "push_time": { "description": "Daily push time", "hint": "24-hour HH:MM." },
+    "push_timezone": { "description": "Push timezone", "hint": "IANA timezone name." },
+    "push_targets": { "description": "Push target UMOs", "hint": "Usually added by /gal_push_here." },
+    "avoid_repeat": { "description": "Avoid drawing the same item twice in a row" },
+    "reply_style": {
+      "description": "Message style",
+      "labels": ["Framed title", "Compact"],
+      "hint": "classic shows a framed title; compact is one-line."
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "description": "Library stats, push status and recent records",
+      "subtitle": "Galgame Trivia plugin status",
+      "refresh": "Refresh",
+      "total": "Total",
+      "enabled": "Enabled",
+      "pushes": "Total draws",
+      "targets": "Push targets",
+      "schedule": "Schedule",
+      "on": "Enabled",
+      "off": "Disabled",
+      "time": "Push time",
+      "last": "Last push",
+      "apis": "Web APIs",
+      "item": "ID",
+      "times": "draws",
+      "no_recent": "No push records yet",
+      "no_data": "No data"
+    },
+    "library": {
+      "title": "Library",
+      "description": "Search, add, edit, enable and delete trivia",
+      "subtitle": "Search, add and manage trivia",
+      "refresh": "Refresh",
+      "search": "Search",
+      "add": "Add trivia",
+      "add_btn": "Add"
+    },
+    "push": {
+      "title": "Push targets",
+      "description": "Manage daily push sessions and test delivery",
+      "subtitle": "Manage daily 08:00 trivia push targets",
+      "refresh": "Refresh",
+      "add": "Add session",
+      "add_btn": "Add",
+      "list": "Configured targets",
+      "test": "Send test",
+      "empty": "No push targets yet"
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Admins, push time and message style",
+      "subtitle": "Admins, push time and message style",
+      "save": "Save settings"
+    }
+  }
+}

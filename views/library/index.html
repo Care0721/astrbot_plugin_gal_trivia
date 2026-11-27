@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>知识库管理</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page-head">
+        <div>
+          <h1 id="heading">知识库管理</h1>
+          <p class="sub" id="subtitle">搜索、新增、编辑与启停冷知识</p>
+        </div>
+        <button class="btn" id="refresh">刷新</button>
+      </header>
+
+      <div class="banner" id="banner" hidden></div>
+
+      <section class="card">
+        <h2 id="search-title">搜索</h2>
+        <div class="toolbar">
+          <input id="keyword" type="search" placeholder="输入关键词或编号" />
+          <button class="btn primary" id="search-btn">搜索</button>
+          <button class="btn" id="clear-btn">全部</button>
+          <span class="count" id="count"></span>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 id="add-title">新增冷知识</h2>
+        <div class="form-grid">
+          <textarea id="new-content" rows="2" placeholder="冷知识正文，至少 5 个字符"></textarea>
+          <input id="new-source" placeholder="出处（可选）" />
+          <button class="btn primary" id="add-btn">添加</button>
+        </div>
+        <p class="hint">内容中的竖线 | 用于分隔正文与出处，例如：正文 | 出处</p>
+      </section>
+
+      <section class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>编号</th>
+                <th>内容</th>
+                <th>出处</th>
+                <th>次数</th>
+                <th>状态</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <button class="btn" id="prev">上一页</button>
+          <span id="page-info"></span>
+          <button class="btn" id="next">下一页</button>
+        </div>
+      </section>
+    </div>
+
+    <dialog id="editor">
+      <form method="dialog" id="editor-form">
+        <h2>编辑冷知识</h2>
+        <input type="hidden" id="edit-id" />
+        <label>正文<textarea id="edit-content" rows="4" required></textarea></label>
+        <label>出处<input id="edit-source" /></label>
+        <div class="dialog-actions">
+          <button class="btn" value="cancel">取消</button>
+          <button class="btn primary" id="save-edit" value="save">保存</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

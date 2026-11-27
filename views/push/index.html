@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>推送目标</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page-head">
+        <div>
+          <h1 id="heading">推送目标</h1>
+          <p class="sub" id="subtitle">管理每日 08:00 冷知识推送的会话</p>
+        </div>
+        <div class="head-actions">
+          <button class="btn" id="refresh">刷新</button>
+          <button class="btn primary" id="test-first">测试发送</button>
+        </div>
+      </header>
+
+      <div class="banner" id="banner" hidden></div>
+
+      <section class="card">
+        <h2 id="add-title">添加会话</h2>
+        <div class="form-grid">
+          <input id="new-target" placeholder="unified_msg_origin，例如 aiocqhttp:GroupMessage:123456" />
+          <button class="btn primary" id="add-btn">添加</button>
+        </div>
+        <p class="hint">最简单的方式：管理员在目标群发送 /gal_push_here，会话会自动出现在这里。</p>
+      </section>
+
+      <section class="card">
+        <h2 id="list-title">已配置目标</h2>
+        <div id="targets" class="targets"></div>
+      </section>
+
+      <section class="note" id="note">
+        <h2>QQ 官方机器人前提</h2>
+        <ul>
+          <li>开启「机器人主动在群聊内发言」。</li>
+          <li>消息范围设为「获取群内全部消息」。</li>
+          <li>Webhook 模式还需在开放平台勾选 GROUP_MESSAGE_CREATE。</li>
+        </ul>
+      </section>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

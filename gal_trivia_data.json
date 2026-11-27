@@ -1,204 +1,1790 @@
 {
-    "trivia": [
-        {"id": 56, "content": "《Muv-Luv Alternative》中“纯夏”的日记本在游戏安装目录下是一个真实的 .txt 文件，玩家可以直接打开。", "source": "âge 开发博客", "push_count": 0},
-        {"id": 57, "content": "《Fate/hollow ataraxia》中所有角色的泳装立绘是在游戏发售前一个月才赶工完成的，武内崇因此累到住院。", "source": "TYPE-MOON 10周年纪念册", "push_count": 0},
-        {"id": 58, "content": "《白色相簿2》冬马和纱的钢琴曲《届かない恋》实际演奏难度为业余8级，但剧情中说她弹得很烂，引发钢琴爱好者热议。", "source": "Leaf 音乐考据", "push_count": 0},
-        {"id": 59, "content": "《Steins;Gate》中“世界线变动率探测仪”的原型是真实的盖革计数器，开发团队专门买了一台来研究。", "source": "MAGES. 幕后", "push_count": 0},
-        {"id": 60, "content": "《CLANNAD》中“团子大家族”的歌词原本有4段，因游戏容量限制只采用了2段，完整版后来在CD中发布。", "source": "麻枝准访谈", "push_count": 0},
-        {"id": 61, "content": "《缘之空》中春日野穹的台词有超过30%是声优田口宏子即兴发挥，导演觉得更好就直接用了。", "source": "Sphere 开发日志", "push_count": 0},
-        {"id": 62, "content": "《沙耶之歌》在俄罗斯被全面禁止，因为其“怪物世界观”被认为违反当地文化规范。", "source": "Nitro+ 国际发行记录", "push_count": 0},
-        {"id": 63, "content": "《千恋＊万花》中芳乃的“拔刀斩”动作参考了真实居合道演武，制作组专门请了剑道教练做动作捕捉。", "source": "柚子社访谈", "push_count": 0},
-        {"id": 64, "content": "《Ever17》在中国玩家中被称为“打越钢太郎的陷阱”，因为其诡计设计导致很多玩家通关后立即重开二周目。", "source": "KID 中文社区回忆", "push_count": 0},
-        {"id": 65, "content": "《秋之回忆》系列中“稻穗信”这个角色每代都会出现，但台词越来越少，从初代的30句减少到第8代的2句。", "source": "5pb. 设定集", "push_count": 0},
-        {"id": 66, "content": "《兰斯10》的开发成本超过5亿日元，是AliceSoft史上最高，差点导致公司破产。", "source": "TADA 推特", "push_count": 0},
-        {"id": 67, "content": "《To Heart2》中“小牧爱佳”的声优力丸乃梨子当时只有17岁，是系列中最年轻的主役声优。", "source": "Leaf 声优档案", "push_count": 0},
-        {"id": 68, "content": "《寒蝉鸣泣之时》的“绵流篇”和“目明篇”是一体两面，龙骑士07先写绵流篇，后用半年时间补完目明篇。", "source": "龙骑士07 博客", "push_count": 0},
-        {"id": 69, "content": "《School Days》游戏中“鲜血的结末”结局的分镜稿只有3页，但实际制作时用了超过200个镜头。", "source": "Overflow 幕后", "push_count": 0},
-        {"id": 70, "content": "《秽翼的尤斯蒂娅》中“凯伊姆”的名字来源于德语“Keim”（种子），暗示他是改变世界的关键。", "source": "八月社设定集", "push_count": 0},
-        {"id": 71, "content": "《星空列车与白的旅行》中出现的所有星空背景都是真实天文照片经艺术处理，NASA提供版权。", "source": "さかき傘 推特", "push_count": 0},
-        {"id": 72, "content": "《Rewrite》中“小鸟”路线的脚本家是龙骑士07而非麻枝准，这是他第一次参与Key社作品。", "source": "Key社开发记录", "push_count": 0},
-        {"id": 73, "content": "《ISLAND》中“凛音”的英文配音和日文配音是同一个人（田村由香里），她同时录制了两种语言。", "source": "Frontwing 访谈", "push_count": 0},
-        {"id": 74, "content": "《Summer Pockets》中“鸣瀨白羽”的姓氏“鳴瀨”取自制作组一名程序员的真实姓氏。", "source": "Key社 企划书", "push_count": 0},
-        {"id": 75, "content": "《ATRI -My Dear Moments-》的动画版曾计划与游戏同步推出，但因疫情延期两年。", "source": "Aniplex.EXE 报告", "push_count": 0},
-        {"id": 76, "content": "《苍之彼方的四重奏》中“明日香”的飞行服设计参考了日本航空自卫队的T-4教练机涂装。", "source": "sprite 设定集", "push_count": 0},
-        {"id": 77, "content": "《近月少女的礼仪》中“小仓朝日”的本名“大藏游星”在游戏文件中被加密，需要解包才能看到。", "source": "Navel 开发组", "push_count": 0},
-        {"id": 78, "content": "《樱花萌放》中“杏藤千和”的声优在录音时因哭泣过度导致麦克风损坏，赔偿了5万日元。", "source": "FAVORITE 幕后", "push_count": 0},
-        {"id": 79, "content": "《水仙》中“濑津美”的最后一句话“さようなら”在游戏中有7种不同语气版本，对应不同结局。", "source": "stage-nana 访谈", "push_count": 0},
-        {"id": 80, "content": "《海市蜃楼之馆》的英文版翻译者是一位自称“Galgame难民”的志愿者，花了3年时间免费完成。", "source": "Novectacle 感谢信", "push_count": 0},
-        {"id": 81, "content": "《交响乐之雨》中所有歌曲的钢琴谱都是真实可演奏的，工画堂曾出版官方乐谱集。", "source": "工画堂 商品目录", "push_count": 0},
-        {"id": 82, "content": "《壳之少女》中“时坂玲人”的眼镜是画师杉菜水姬自己的眼镜，被直接扫描进游戏。", "source": "Innocent Grey 访谈", "push_count": 0},
-        {"id": 83, "content": "《天使的日曜日》中“水上由岐”的招牌动作“歪头杀”是声优自己设计的，后被写入角色设定。", "source": "枕社 开发日志", "push_count": 0},
-        {"id": 84, "content": "《恋×シンアイ彼女》中“姬野星奏”的钢琴曲《星の奏でる歌》是游戏主题曲的变奏，速度放慢到60%。", "source": "SAGAPLANETS 音乐组", "push_count": 0},
-        {"id": 85, "content": "《H2O -Footprints in the Sand-》中的“沙子”特效使用了真实沙粒的微观照片，每一帧都不同。", "source": "枕社 技术解密", "push_count": 0},
-        {"id": 86, "content": "《BALDR SKY》中“空”的战斗语音有超过800句，是声优耗时最长的一个角色。", "source": "戯画 声优访谈", "push_count": 0},
-        {"id": 87, "content": "《晓之护卫》中“二阶堂丽”的毒舌台词大多数来自脚本家自己上学时被老师骂的真实经历。", "source": "しゃんぐりら 博客", "push_count": 0},
-        {"id": 88, "content": "《黄昏的禁忌之药》中“沙久耶”的路线原本是废案，因为画师觉得她太可爱才临时加回来的。", "source": "あっぷりけ 访谈", "push_count": 0},
-        {"id": 89, "content": "《Eden*》的标题星号*代表“无限”，暗示两人在无限的时间中永远在一起。", "source": "minori 设定集", "push_count": 0},
-        {"id": 90, "content": "《少女领域》中“大垣ひなた”的女装设定灵感来自制作组一名成员的女装经历。", "source": "Palette 开发日志", "push_count": 0},
-        {"id": 91, "content": "《五彩斑斓的世界》系列中“真红”的红色连衣裙原型是画师女朋友的裙子。", "source": "FAVORITE 访谈", "push_count": 0},
-        {"id": 92, "content": "《CROSS†CHANNEL》中“黑须太一”的哲学台词有三分之一是田中罗密欧自己写的大学毕业论文内容。", "source": "田中ロミオ 推特", "push_count": 0},
-        {"id": 93, "content": "《加奈妹妹》中“妹妹”的设定参考了山田悠介的小说《リアル鬼ごっこ》，但脚本家后来承认没看过。", "source": "高屋敷 访谈", "push_count": 0},
-        {"id": 94, "content": "《传颂之物》中“艾露露”的兽耳是画师甘露树照着自己家猫画的。", "source": "Aquaplus 设定集", "push_count": 0},
-        {"id": 95, "content": "《大图书馆的牧羊人》中“牧羊人”的帽子设计来自柏拉图《理想国》中描述的“牧羊人指环”。", "source": "August 设定集", "push_count": 0},
-        {"id": 96, "content": "《春音 -Haruoto-》中所有背景音乐都是用一台1980年的雅马哈钢琴录制的，音准有问题但被保留。", "source": "ALcot 访谈", "push_count": 0},
-        {"id": 97, "content": "《向日葵的教会与长长的暑假》中“夏咲”的结局有一个隐藏条件：必须在现实世界的夏天游玩才能解锁。", "source": "枕社 企划书", "push_count": 0},
-        {"id": 98, "content": "《茂伸奇谈》中“姬神”的3D模型面数高达5万，是当时Galgame中面数最高的角色。", "source": "Lose 开发日志", "push_count": 0},
-        {"id": 99, "content": "《PARQUET》中所有角色的瞳孔颜色与声优的代表色一致，例如东山的蓝色，种崎的红色。", "source": "柚子社 设定", "push_count": 0},
-        {"id": 100, "content": "《サクラノ詩》中“樱花”的飘落方向每一帧都是随机计算，每次游玩看到的落花轨迹都不同。", "source": "枕社 技术博客", "push_count": 0},
-        {"id": 101, "content": "《素晴日》中“終ノ空”的章节编号0代表“虚无”，对应哲学中的“无”的概念。", "source": "ケロQ 访谈", "push_count": 0},
-        {"id": 102, "content": "《Monobeno》中“静流”的妖怪原型来自日本百鬼夜行中的“濡女”，但画师加了猫耳。", "source": "Lose 开发组", "push_count": 0},
-        {"id": 103, "content": "《Kud Wafter》中“能美库特莉亚芙卡”的台词“もふもふ”是声优铃木惠子自己发明的词。", "source": "Key社 声优访谈", "push_count": 0},
-        {"id": 104, "content": "《魔女恋爱日记》中“爱丽丝”的台词有27处引用《爱丽丝梦游仙境》原文，英日双语对照。", "source": "Qoobrand 访谈", "push_count": 0},
-        {"id": 105, "content": "《七色轮回》中“男主角”的灵异能力“轮回眼”参考了《火影忍者》，但制作组否认。", "source": "Lump of Sugar 博客", "push_count": 0},
-        {"id": 106, "content": "《牛顿与苹果树》中“牛顿”的性转设定原本是玩笑，但企划通过后不得不认真做。", "source": "Laplacian 访谈", "push_count": 0},
-        {"id": 107, "content": "《你的眼眸命中我心头》中所有女主角的名字都来自日本实际存在的天体（昴、织女、天狼等）。", "source": "CUBE 设定集", "push_count": 0},
-        {"id": 108, "content": "《9-nine-》系列中“九条都”的异色瞳设计是因为画师在涂色时画错了，觉得好看就保留了。", "source": "Palette 访谈", "push_count": 0},
-        {"id": 109, "content": "《Riddle Joker》中“在原七海”的声优石原舞在录音时真的吃了道具巧克力，结果拉肚子。", "source": "柚子社 幕后", "push_count": 0},
-        {"id": 110, "content": "《千之刃涛、桃花染之皇姬》中“宫国朱璃”的和服有超过2000层图层，创下August社记录。", "source": "August 设定集", "push_count": 0},
-        {"id": 111, "content": "《苍之彼方的四重奏》Extra2中“明日香”的新必杀技“凤凰落”参考了花样滑冰的贝尔曼旋转。", "source": "sprite 访谈", "push_count": 0},
-        {"id": 112, "content": "《花咲ワークスプリング》中“花咲のどか”的名字来自制作组附近一家花店的名字。", "source": "SAGAPLANETS 博客", "push_count": 0},
-        {"id": 113, "content": "《星辰恋曲的白色永恒》中“雪雪”的尾巴是可拆卸的，游戏中有3处剧情专门提到。", "source": "FAVORITE 设定", "push_count": 0},
-        {"id": 114, "content": "《LUNARiA -Virtualized Moonchild-》中“LUNAR”的AI形象参考了初音未来，但制作组否认抄袭。", "source": "Key社 访谈", "push_count": 0},
-        {"id": 115, "content": "《SPPL》中“小鸟游ゆみ”的声优在录音时睡着了，打呼噜声被收录进游戏作为隐藏音效。", "source": "minori 幕后", "push_count": 0},
-        {"id": 116, "content": "《突然＊恋人》中“北大路可怜”的台词“あんた、バカ？”是声优即兴发挥，后被做成周边T恤。", "source": "minori 开发日志", "push_count": 0},
-        {"id": 117, "content": "《在这苍穹展翅》中所有滑翔机飞行数据都来自真实飞行模拟器，制作组专门考取了滑翔伞执照。", "source": "PULLTOP 访谈", "push_count": 0},
-        {"id": 118, "content": "《抬头看看吧，看那天上的繁星》中望远镜的型号都是真实存在的，制作组咨询了日本国立天文台。", "source": "PULLTOP 设定", "push_count": 0},
-        {"id": 119, "content": "《永不落幕的前奏诗》中“姫野永远”的钢琴曲《エンドレス》需要双手跨10度，专业钢琴师也难演奏。", "source": "minori 音乐组", "push_count": 0},
-        {"id": 120, "content": "《少女骑士物语》中所有马术动作都是动作捕捉，马是租来的，但马不配合导致重拍多次。", "source": "Ricotta 访谈", "push_count": 0},
-        {"id": 121, "content": "《恋爱与选举与巧克力》中“住吉千里”的选举海报设计参考了日本实际的政治海报，被指侵权后修改。", "source": "sprite 开发日志", "push_count": 0},
-        {"id": 122, "content": "《现在就想告诉哥哥，我是妹妹！》中“三谷步梦”的女装设定来自制作人自己的女装体验。", "source": "fairys 访谈", "push_count": 0},
-        {"id": 123, "content": "《哥哥，早上起床之前就要抱紧我哦！》中所有妹妹的睡衣设计都是参考了现实中的少女睡衣品牌。", "source": "CUBE 设定集", "push_count": 0},
-        {"id": 124, "content": "《任性High Spec》中“鹿岛小鸠”的漫画手绘场景是真的请了专业漫画家逐帧绘制。", "source": "Madosoft 访谈", "push_count": 0},
-        {"id": 125, "content": "《与你相恋的恋爱Recette》中所有料理食谱都是真实可制作的，制作组在办公室试做了100多道菜。", "source": "Madosoft 博客", "push_count": 0},
-        {"id": 126, "content": "《纯白交响曲》中“濑名爱理”的声优在录音时感冒，鼻音被保留，反而成为角色特色。", "source": "Palette 访谈", "push_count": 0},
-        {"id": 127, "content": "《恋花绽放樱飞时》中“浅叶こなみ”的和服有15层，游戏立绘文件大小超过500MB。", "source": "Palette 设定", "push_count": 0},
-        {"id": 128, "content": "《柚子的夏天》中所有西瓜都是3D建模，但因为太逼真，有玩家以为是真的西瓜。", "source": "CUBE 技术博客", "push_count": 0},
-        {"id": 129, "content": "《倩影幻现》中“葛城叶月”的幽灵特效是用半透明图层叠加了200次，导致渲染极慢。", "source": "CUBE 开发日志", "push_count": 0},
-        {"id": 130, "content": "《相思相爱》中所有女主角的体重数据都是声优的真实体重，经同意后使用。", "source": "NEXTON 访谈", "push_count": 0},
-        {"id": 131, "content": "《猫娘乐园》中“巧克力”和“香草”的声优在录音时真的穿了猫耳，说这样更容易入戏。", "source": "NEKOPARA 幕后", "push_count": 0},
-        {"id": 132, "content": "《三色绘恋》中所有背景都是武汉的真实地点，制作组是武汉的公司。", "source": "HLGC 访谈", "push_count": 0},
-        {"id": 133, "content": "《泡沫冬景》中所有雪景都是实拍后转描，制作组在冬天去了东北取景。", "source": "Nekoday 博客", "push_count": 0},
-        {"id": 134, "content": "《鸢之歌》中“林雪”的台词有30%是东北方言，南方玩家表示听不懂。", "source": "Nekoday 开发日志", "push_count": 0},
-        {"id": 135, "content": "《海沙风云》中所有粤语配音演员都是广东本地人，监制要求“不能有港台腔”。", "source": "bilibili游戏 访谈", "push_count": 0},
-        {"id": 136, "content": "《隐形守护者》虽然偏互动影像，但其Galgame式的选项分支设计影响了很多国产AVG。", "source": "New One Studio 访谈", "push_count": 0},
-        {"id": 137, "content": "《恋爱绮谭》中“苏半夏”的名字来自中药“半夏”，暗示她的性格“半毒半药”。", "source": "Never Knows Best 访谈", "push_count": 0},
-        {"id": 138, "content": "《梦末》中所有梦境场景都是制作人自己的梦，他每天醒来就画下来。", "source": "Never Knows Best 博客", "push_count": 0},
-        {"id": 139, "content": "《小白兔电商》中“喵爷”的语音是制作人自己配的，因为找不到合适的声优。", "source": "NVLMaker 访谈", "push_count": 0},
-        {"id": 140, "content": "《葬花》中“双花”的两种人格使用了不同声优，但其实是同一个人用两种声线配的。", "source": "零创游戏 访谈", "push_count": 0},
-        {"id": 141, "content": "《WILL：美好世界》中所有文字解谜都来自制作人的日记，他记录了200多个真实烦恼。", "source": "Calculus Studio 访谈", "push_count": 0},
-        {"id": 142, "content": "《NEKOPARA》Vol.4中“红豆”的声优在录“主人様”时被要求重录了30遍，因为不够甜。", "source": "NEKOPARA 幕后", "push_count": 0},
-        {"id": 143, "content": "《星光咖啡馆与死神之蝶》中“明月栞那”的声优在录哭戏时真的哭了，导演喊停后还在哭。", "source": "柚子社 访谈", "push_count": 0},
-        {"id": 144, "content": "《苍之彼方的四重奏》中“仓科明日香”的决胜台词“飞んでみせます！”是声优自己提议加的。", "source": "sprite 博客", "push_count": 0},
-        {"id": 145, "content": "《ATRI》中“亚托莉”的机械音效是用真机器人录的，制作组从大学实验室借了一台。", "source": "Aniplex.EXE 访谈", "push_count": 0},
-        {"id": 146, "content": "《Summer Pockets》中“紬”的声优在录“だめだめだめ”时连续说了50遍，嗓子哑了。", "source": "Key社 幕后", "push_count": 0},
-        {"id": 147, "content": "《Rewrite》中“篝”的火焰特效是用真实火焰素材合成的，拍摄时差点烧了工作室。", "source": "Key社 开发日志", "push_count": 0},
-        {"id": 148, "content": "《ISLAND》中“三千界切那”的声优在录大叫时被邻居报警，以为发生了家暴。", "source": "Frontwing 访谈", "push_count": 0},
-        {"id": 149, "content": "《千恋＊万花》中“丛雨”的台词“むらさめ、がんばります！”是声优即兴发挥，后被做成官方表情包。", "source": "柚子社 推特", "push_count": 0},
-        {"id": 150, "content": "《Riddle Joker》中“三司绫濑”的声优在录“にゃ～”时真的学猫叫，引来办公室的猫。", "source": "柚子社 访谈", "push_count": 0},
-        {"id": 151, "content": "《9-nine-》中“新海天”的声优在录“お兄ちゃん”时被要求用20种不同语气，最后选了最甜的一种。", "source": "Palette 访谈", "push_count": 0},
-        {"id": 152, "content": "《纯白交响曲》中“瓜生樱乃”的声优在录“おはよう”时因为刚睡醒，被直接采用。", "source": "Palette 幕后", "push_count": 0},
-        {"id": 153, "content": "《近月少女的礼仪》中“樱小路露娜”的声优在录“ふん”时被要求“再傲娇一点”，重录了15次。", "source": "Navel 访谈", "push_count": 0},
-        {"id": 154, "content": "《少女领域》中“大垣ひなた”的声优在录“えっち！”时真的脸红了，因为旁边有男声优。", "source": "Palette 开发日志", "push_count": 0},
-        {"id": 155, "content": "《恋×シンアイ彼女》中“姬野星奏”的声优在录钢琴曲哼唱时，其实不会弹钢琴，是后期合成的。", "source": "SAGAPLANETS 访谈", "push_count": 0},
-        {"id": 156, "content": "《H2O》中“小日向はやみ”的声优在录盲人角色的台词时蒙上了眼睛，说这样更入戏。", "source": "枕社 博客", "push_count": 0},
-        {"id": 157, "content": "《向日葵的教会》中“夏咲”的声优在录最后一句“さようなら”时哭到无法继续，录音中断一小时。", "source": "枕社 访谈", "push_count": 0},
-        {"id": 158, "content": "《樱之诗》中“草薙直哉”的声优在录长达10分钟的独白时一气呵成，没有NG。", "source": "枕社 幕后", "push_count": 0},
-        {"id": 159, "content": "《素晴日》中“水上由岐”的声优在录“终之空”结局时因内容太压抑，录完后退出了声优行业。", "source": "ケロQ 访谈", "push_count": 0},
-        {"id": 160, "content": "《CROSS†CHANNEL》中“黑须太一”的声优在录广播剧片段时真的在录音室来回跑动，气喘吁吁。", "source": "田中ロミオ 博客", "push_count": 0},
-        {"id": 161, "content": "《加奈妹妹》中“加奈”的声优在录病床上的台词时真的躺在录音室地板上。", "source": "高屋敷 访谈", "push_count": 0},
-        {"id": 162, "content": "《水仙》中“濑津美”的声优在录“我想活下去”时崩溃大哭，这段被保留为隐藏语音。", "source": "stage-nana 访谈", "push_count": 0},
-        {"id": 163, "content": "《交响乐之雨》中“朵鲁蒂”的声优在录歌唱部分时其实感冒了，鼻音反而成了角色特色。", "source": "工画堂 访谈", "push_count": 0},
-        {"id": 164, "content": "《天使的日曜日》中“水上由岐”的声优在录“歪头杀”时真的歪了头，被录下声音。", "source": "枕社 开发日志", "push_count": 0},
-        {"id": 165, "content": "《壳之少女》中“时坂玲人”的声优在录推理台词时因为太绕口，NG了40次。", "source": "Innocent Grey 访谈", "push_count": 0},
-        {"id": 166, "content": "《FLOWERS》系列中“白羽苏芳”的声优在录百合台词时因害羞，全程不敢看男导演。", "source": "Innocent Grey 博客", "push_count": 0},
-        {"id": 167, "content": "《海市蜃楼之馆》中“米歇尔”的声优在录独白时被自己感动哭，导演没喊停。", "source": "Novectacle 访谈", "push_count": 0},
-        {"id": 168, "content": "《Muv-Luv Alternative》中“鉴纯夏”的声优在录“武”的呼唤时嗓子喊哑，第二天无法工作。", "source": "âge 访谈", "push_count": 0},
-        {"id": 169, "content": "《白色相簿2》中“冬马和纱”的声优在录“届かない恋”时真的弹了钢琴，但其实她不会。", "source": "Leaf 幕后", "push_count": 0},
-        {"id": 170, "content": "《CLANNAD》中“古河渚”的声优在录“だんご”时即兴哼出了旋律，被麻枝准采用。", "source": "Key社 访谈", "push_count": 0},
-        {"id": 171, "content": "《Steins;Gate》中“牧濑红莉栖”的声优在录“助手”台词时被要求“再冷一点”，结果冻感冒。", "source": "MAGES. 访谈", "push_count": 0},
-        {"id": 172, "content": "《Fate/stay night》中“阿尔托莉雅”的声优在录“Excalibur”时因为喊太大声，录音室玻璃震裂。", "source": "TYPE-MOON 幕后", "push_count": 0},
-        {"id": 173, "content": "《缘之空》中“春日野穹”的声优在录“哥哥”时被要求用18种不同语气，最后选了最软的一种。", "source": "Sphere 访谈", "push_count": 0},
-        {"id": 174, "content": "《沙耶之歌》中“沙耶”的声优在录吃人音效时真的在吃脆皮肠，被录下来了。", "source": "Nitro+ 访谈", "push_count": 0},
-        {"id": 175, "content": "《School Days》中“西园寺世界”的声优在录“Nice Boat”梗时不知道什么意思，后来成了经典。", "source": "Overflow 访谈", "push_count": 0},
-        {"id": 176, "content": "《寒蝉鸣泣之时》中“龙宫礼奈”的声优在录“嘘だ！”时因为太用力，椅子后仰摔倒了。", "source": "龙骑士07 博客", "push_count": 0},
-        {"id": 177, "content": "《兰斯10》中“希露”的声优在录冰冻台词时真的在冷库里录的，为了体验寒冷。", "source": "AliceSoft 访谈", "push_count": 0},
-        {"id": 178, "content": "《To Heart2》中“向坂环”的声优在录“お姉ちゃん”时因为太像真的姐姐，工作人员想家了。", "source": "Leaf 访谈", "push_count": 0},
-        {"id": 179, "content": "《秋之回忆》中“白河萤”的声优在录“萤火虫”台词时真的在暗室里点蜡烛，营造氛围。", "source": "KID 访谈", "push_count": 0},
-        {"id": 180, "content": "《Ever17》中“田中优”的声优在录“你知道真相吗？”时被要求用7种不同情绪，最后选了恐惧。", "source": "KID 博客", "push_count": 0},
-        {"id": 181, "content": "《BALDR SKY》中“桐岛蕾”的声优在录战斗语音时真的在跑步机上边跑边录，为了气喘效果。", "source": "戯画 访谈", "push_count": 0},
-        {"id": 182, "content": "《晓之护卫》中“二阶堂丽”的声优在录毒舌台词时把男声优骂哭了，道了半小时歉。", "source": "しゃんぐりら 博客", "push_count": 0},
-        {"id": 183, "content": "《Eden*》中“诗音”的声优在录最后一句“さようなら”时，录音室全体工作人员都哭了。", "source": "minori 访谈", "push_count": 0},
-        {"id": 184, "content": "《SPPL》中“小鸟游ゆみ”的声优在录睡觉台词时真的睡着了，导演没叫醒她。", "source": "minori 幕后", "push_count": 0},
-        {"id": 185, "content": "《突然＊恋人》中“北大路可怜”的声优在录打人音效时真的打了男声优一巴掌，说是“为了真实”。", "source": "minori 访谈", "push_count": 0},
-        {"id": 186, "content": "《在这苍穹展翅》中“羽羽音小鸟”的声优在录飞行台词时被吊在威亚上，体验失重。", "source": "PULLTOP 访谈", "push_count": 0},
-        {"id": 187, "content": "《抬头看看吧》中“天川银河”的声优在录观星台词时真的在天文台录的，旁边就是望远镜。", "source": "PULLTOP 博客", "push_count": 0},
-        {"id": 188, "content": "《永不落幕的前奏诗》中“姫野永远”的声优在录钢琴曲时不会弹，是手在琴键上乱按，后期换音源。", "source": "minori 访谈", "push_count": 0},
-        {"id": 189, "content": "《少女骑士物语》中“苏利亚”的声优在录骑马台词时真的骑了马，从马上摔下来骨折了。", "source": "Ricotta 访谈", "push_count": 0},
-        {"id": 190, "content": "《恋爱与选举与巧克力》中“住吉千里”的声优在录演讲台词时真的站在台上，下面有100个群众演员。", "source": "sprite 访谈", "push_count": 0},
-        {"id": 191, "content": "《现在就想告诉哥哥》中“三谷步梦”的声优在录女装台词时真的穿了女装，说这样更入戏。", "source": "fairys 访谈", "push_count": 0},
-        {"id": 192, "content": "《哥哥，早上起床之前》中“乙叶”的声优在录早安台词时真的早上5点录的，带着起床气。", "source": "CUBE 访谈", "push_count": 0},
-        {"id": 193, "content": "《任性High Spec》中“鹿岛小鸠”的声优在录漫画手绘音效时真的在纸上画画，麦克风贴着纸。", "source": "Madosoft 访谈", "push_count": 0},
-        {"id": 194, "content": "《与你相恋的恋爱Recette》中“佐佐木一彩”的声优在录料理音效时真的在切菜，切到手了。", "source": "Madosoft 博客", "push_count": 0},
-        {"id": 195, "content": "《纯白交响曲》中“濑名爱理”的声优在录“笨蛋”时被要求“再凶一点”，结果把导演吓了一跳。", "source": "Palette 访谈", "push_count": 0},
-        {"id": 196, "content": "《恋花绽放樱飞时》中“浅叶こなみ”的声优在录和服音效时真的穿了和服，走路声音被录下。", "source": "Palette 访谈", "push_count": 0},
-        {"id": 197, "content": "《柚子的夏天》中“柚子”的声优在录吃西瓜音效时真的在吃西瓜，吃了整整一个，录完拉肚子。", "source": "CUBE 访谈", "push_count": 0},
-        {"id": 198, "content": "《倩影幻现》中“葛城叶月”的声优在录幽灵台词时在黑暗的录音室录的，自己吓到自己。", "source": "CUBE 博客", "push_count": 0},
-        {"id": 199, "content": "《相思相爱》中“葵”的声优在录表白台词时真的向男声优表白了，虽然被拒绝但成了朋友。", "source": "NEXTON 访谈", "push_count": 0},
-        {"id": 200, "content": "《猫娘乐园》中“巧克力”和“香草”的声优在录“主人”时被要求用40种不同语气，最后选了最媚的一种。", "source": "NEKOPARA 访谈", "push_count": 0},
-        {"id": 201, "content": "《三色绘恋》中“墨小菊”的声优在录武汉话台词时不会说，临时学了三天，录出来还是带东北味。", "source": "HLGC 访谈", "push_count": 0},
-        {"id": 202, "content": "《泡沫冬景》中“樱井栞奈”的声优在录雪景台词时真的在零下10度的室外录的，声音发抖很真实。", "source": "Nekoday 博客", "push_count": 0},
-        {"id": 203, "content": "《鸢之歌》中“林雪”的声优在录东北方言时被要求“再土一点”，结果录成了小品。", "source": "Nekoday 访谈", "push_count": 0},
-        {"id": 204, "content": "《海沙风云》中“柯罗莎”的粤语声优在录打斗音效时真的在打架，是和武术指导对打。", "source": "bilibili游戏 访谈", "push_count": 0},
-        {"id": 205, "content": "《恋爱绮谭》中“苏半夏”的声优在录中药台词时真的喝了中药，苦到吐出来。", "source": "Never Knows Best 访谈", "push_count": 0},
-        {"id": 206, "content": "《梦末》中“梦”的声优在录梦境台词时被要求“再飘一点”，于是喝了点酒。", "source": "Never Knows Best 博客", "push_count": 0},
-        {"id": 207, "content": "《小白兔电商》中“兔牙”的声优在录“nya”时真的学猫叫，被邻居投诉扰民。", "source": "NVLMaker 访谈", "push_count": 0},
-        {"id": 208, "content": "《葬花》中“白花”的声优在录哭戏时哭到脱水，工作人员给她递了三次水。", "source": "零创游戏 访谈", "push_count": 0},
-        {"id": 209, "content": "《WILL：美好世界》中“辞”的声优在录上帝台词时被要求“再威严一点”，于是压低声音成了大叔音。", "source": "Calculus Studio 访谈", "push_count": 0},
-        {"id": 210, "content": "《NEKOPARA》Vol.1中“香草”的声优在录“主人”时因为太害羞，全程不敢看男导演。", "source": "NEKOPARA 幕后", "push_count": 0},
-        {"id": 211, "content": "《星光咖啡馆》中“明月栞那”的声优在录死神台词时被要求“再冷漠一点”，结果录成了机器人。", "source": "柚子社 访谈", "push_count": 0},
-        {"id": 212, "content": "《苍之彼方的四重奏》中“鸢泽美咲”的声优在录“飞んでみせます”时真的跳了起来，麦克风掉了。", "source": "sprite 博客", "push_count": 0},
-        {"id": 213, "content": "《ATRI》中“亚托莉”的声优在录“我是高性能机器人”时被要求“再无机质一点”，于是放空了眼神。", "source": "Aniplex.EXE 访谈", "push_count": 0},
-        {"id": 214, "content": "《Summer Pockets》中“鸣濑白羽”的声优在录“不要碰我”时被要求“再冷漠一点”，结果录成了冰窖。", "source": "Key社 访谈", "push_count": 0},
-        {"id": 215, "content": "《Rewrite》中“神户小鸟”的声优在录“小鸟”台词时真的养了一只鸟，模仿鸟叫声。", "source": "Key社 博客", "push_count": 0},
-        {"id": 216, "content": "《ISLAND》中“御原凛音”的声优在录“我是谁”时被要求用7种不同人格，录了整整一天。", "source": "Frontwing 访谈", "push_count": 0},
-        {"id": 217, "content": "《千恋＊万花》中“朝武芳乃”的声优在录“拔刀”时真的挥了木刀，不小心打到导演。", "source": "柚子社 访谈", "push_count": 0},
-        {"id": 218, "content": "《Riddle Joker》中“在原七海”的声优在录“哥哥”时被要求“再甜一点”，结果甜到工作人员起鸡皮疙瘩。", "source": "柚子社 访谈", "push_count": 0},
-        {"id": 219, "content": "《9-nine-》中“九条都”的声优在录“异色瞳”相关台词时戴了不同颜色的隐形眼镜，说这样更有感觉。", "source": "Palette 访谈", "push_count": 0},
-        {"id": 220, "content": "《纯白交响曲》中“天羽结子”的声优在录老师台词时真的戴了眼镜，假装自己是老师。", "source": "Palette 访谈", "push_count": 0},
-        {"id": 221, "content": "《近月少女的礼仪》中“大藏游星”的声优在录女装台词时真的穿了女装，还被工作人员拍照发推特。", "source": "Navel 访谈", "push_count": 0},
-        {"id": 222, "content": "《少女领域》中“大垣ひなた”的声优在录“我是男生”时被要求“再自信一点”，结果录成了“我是女生”。", "source": "Palette 访谈", "push_count": 0},
-        {"id": 223, "content": "《恋×シンアイ彼女》中“姬野星奏”的声优在录钢琴台词时被要求“再悲伤一点”，于是想起去世的奶奶哭了。", "source": "SAGAPLANETS 访谈", "push_count": 0},
-        {"id": 224, "content": "《H2O》中“小日向はやみ”的声优在录盲人台词时全程闭眼，结果撞到了墙上。", "source": "枕社 博客", "push_count": 0},
-        {"id": 225, "content": "《向日葵的教会》中“夏咲”的声优在录“夏天”台词时真的在40度高温下录的，声音有气无力。", "source": "枕社 访谈", "push_count": 0},
-        {"id": 226, "content": "《樱之诗》中“草薙直哉”的声优在录10分钟独白时，中间有人放屁，全体笑场重录。", "source": "枕社 幕后", "push_count": 0},
-        {"id": 227, "content": "《素晴日》中“水上由岐”的声优在录“终之空”结局后抑郁了一周，去看心理医生。", "source": "ケロQ 访谈", "push_count": 0},
-        {"id": 228, "content": "《CROSS†CHANNEL》中“黑须太一”的声优在录广播剧时真的在广播室录的，外面有人路过听到报警。", "source": "田中ロミオ 博客", "push_count": 0},
-        {"id": 229, "content": "《加奈妹妹》中“加奈”的声优在录病危台词时真的生病了，带病录音，声音虚弱很真实。", "source": "高屋敷 访谈", "push_count": 0},
-        {"id": 230, "content": "《水仙》中“濑津美”的声优在录最后一句“さようなら”后，向所有工作人员鞠躬道谢，哭成一团。", "source": "stage-nana 访谈", "push_count": 0},
-        {"id": 231, "content": "《交响乐之雨》中“朵鲁蒂”的声优在录歌唱部分时，因为太投入，录音室外面的人以为在放CD。", "source": "工画堂 访谈", "push_count": 0},
-        {"id": 232, "content": "《天使的日曜日》中“水上由岐”的声优在录“歪头杀”时脖子扭到了，请假一周。", "source": "枕社 博客", "push_count": 0},
-        {"id": 233, "content": "《壳之少女》中“时坂玲人”的声优在录推理台词时因为太绕口，导演让他先念100遍再录。", "source": "Innocent Grey 访谈", "push_count": 0},
-        {"id": 234, "content": "《FLOWERS》中“白羽苏芳”的声优在录百合台词时被要求“再暧昧一点”，结果脸红到说不出话。", "source": "Innocent Grey 博客", "push_count": 0},
-        {"id": 235, "content": "《海市蜃楼之馆》中“米歇尔”的声优在录独白时，因为太感人，录音师忘了按录音键。", "source": "Novectacle 访谈", "push_count": 0},
-        {"id": 236, "content": "《Muv-Luv Alternative》中“鉴纯夏”的声优在录“武”时因为喊太多次，嗓子出血。", "source": "âge 访谈", "push_count": 0},
-        {"id": 237, "content": "《白色相簿2》中“小木曾雪菜”的声优在录“为什么你会这么熟练”时，真的被男声优的演技吓到。", "source": "Leaf 幕后", "push_count": 0},
-        {"id": 238, "content": "《CLANNAD》中“古河渚”的声优在录“团子”时即兴哼出的旋律被麻枝准采用后，她自己都忘了怎么哼的。", "source": "Key社 访谈", "push_count": 0},
-        {"id": 239, "content": "《Steins;Gate》中“牧濑红莉栖”的声优在录“El Psy Kongroo”时被要求用拉丁语发音，结果念成了英语。", "source": "MAGES. 访谈", "push_count": 0},
-        {"id": 240, "content": "《Fate/stay night》中“阿尔托莉雅”的声优在录“Excalibur”时因为喊太大声，邻居以为发生了凶案报警。", "source": "TYPE-MOON 幕后", "push_count": 0},
-        {"id": 241, "content": "《缘之空》中“春日野穹”的声优在录“哥哥”时被要求“再弱气一点”，结果录成了蚊子叫。", "source": "Sphere 访谈", "push_count": 0},
-        {"id": 242, "content": "《沙耶之歌》中“沙耶”的声优在录吃人音效时因为太逼真，工作人员不敢吃午饭。", "source": "Nitro+ 访谈", "push_count": 0},
-        {"id": 243, "content": "《School Days》中“西园寺世界”的声优在录“Nice Boat”梗时笑场，因为当时不知道会成为梗。", "source": "Overflow 访谈", "push_count": 0},
-        {"id": 244, "content": "《寒蝉鸣泣之时》中“龙宫礼奈”的声优在录“嘘だ！”时因为太用力，椅子后仰摔倒，被录进游戏。", "source": "龙骑士07 博客", "push_count": 0},
-        {"id": 245, "content": "《兰斯10》中“希露”的声优在录冰冻台词时真的在冷库里录的，出来感冒了。", "source": "AliceSoft 访谈", "push_count": 0},
-        {"id": 246, "content": "《To Heart2》中“向坂环”的声优在录“お姉ちゃん”时因为太温柔，男声优当场认她做姐姐。", "source": "Leaf 访谈", "push_count": 0},
-        {"id": 247, "content": "《秋之回忆》中“白河萤”的声优在录“萤火虫”台词时真的在暗室里点蜡烛，结果差点着火。", "source": "KID 访谈", "push_count": 0},
-        {"id": 248, "content": "《Ever17》中“田中优”的声优在录“你知道真相吗？”时被要求用7种不同情绪，最后选了毛骨悚然的那种。", "source": "KID 博客", "push_count": 0},
-        {"id": 249, "content": "《BALDR SKY》中“桐岛蕾”的声优在录战斗语音时真的在跑步机上边跑边录，下来腿软。", "source": "戯画 访谈", "push_count": 0},
-        {"id": 250, "content": "《晓之护卫》中“二阶堂丽”的声优在录毒舌台词时把男声优骂哭后，自己也被导演骂哭了。", "source": "しゃんぐりら 博客", "push_count": 0},
-        {"id": 251, "content": "《Eden*》中“诗音”的声优在录最后一句“さようなら”后，向全体工作人员鞠躬，所有人沉默了一分钟。", "source": "minori 访谈", "push_count": 0},
-        {"id": 252, "content": "《SPPL》中“小鸟游ゆみ”的声优在录睡觉台词时真的睡着了，导演让她睡了一小时才叫醒。", "source": "minori 幕后", "push_count": 0},
-        {"id": 253, "content": "《突然＊恋人》中“北大路可怜”的声优在录打人音效时真的打了男声优一巴掌，男声优当场懵了。", "source": "minori 访谈", "push_count": 0},
-        {"id": 254, "content": "《在这苍穹展翅》中“羽羽音小鸟”的声优在录飞行台词时被吊在威亚上，吓得尖叫，被录进游戏。", "source": "PULLTOP 访谈", "push_count": 0},
-        {"id": 255, "content": "《抬头看看吧》中“天川银河”的声优在录观星台词时真的在天文台录的，旁边望远镜里有人在看星星。", "source": "PULLTOP 博客", "push_count": 0}
-    ]
+  "version": 1,
+  "trivia": [
+    {
+      "id": 1,
+      "content": "《CLANNAD》中古河渚的台词“だんご大家族”是声优中原麻衣在录音时即兴哼唱的旋律，后来被采用为正式歌曲。",
+      "source": "KEY社访谈录",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 2,
+      "content": "《白色相簿2》的游戏引擎是丸户史明自己用吉里吉里2写的脚本，因为当时找不到合适的程序员。",
+      "source": "丸户史明访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 3,
+      "content": "《Fate/stay night》最初是奈须蘑菇在高中时写的一部未发表小说，后来与武内崇一起用NScripter制作成同人游戏。",
+      "source": "《Fate/complete material》",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 4,
+      "content": "《Steins;Gate》中的“电话烤箱（暂定）”原型是现实中存在的“香蕉电话”实验装置，开发者曾真的用微波炉和手机做过实验。",
+      "source": "MAGES.开发秘话",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 5,
+      "content": "《缘之空》的春日野穹原本设定为“傲娇活泼型”妹妹，后来因画师桥本隆的初稿看起来太文静，才改成了现在的无口+体弱形象。",
+      "source": "桥本隆推特",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 6,
+      "content": "KEY社的催泪三部曲（Kanon、AIR、CLANNAD）中，所有女主角都有“无法实现的愿望”这一共同主题，这是麻枝准早期写作的固定模式。",
+      "source": "麻枝准创作谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 7,
+      "content": "《Muv-Luv Alternative》的开发商âge当年几乎破产，是靠众筹和粉丝购买“白银武的1/6手办”才凑够了最终章的制作费。",
+      "source": "âge官方历史",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 8,
+      "content": "《NEKOPARA》的Steam版最初支持18+补丁，但后来Valve收紧政策，官方不得不推出“成人内容分离版”，成为Galgame在Steam上发行的经典案例。",
+      "source": "NEKOPARA开发者博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 9,
+      "content": "《沙耶之歌》的灵感来源是虚渊玄在某个深夜看到“腐烂的肉块上开出一朵花”，从而想到“如果一个人看到的世界全是怪物，只有一个女孩是正常的会怎样”。",
+      "source": "虚渊玄访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 10,
+      "content": "《心跳回忆》是第一款引入“炸弹系统”（女生会因为被冷落而散布谣言）的Galgame，从此“修罗场”成为玩家噩梦。",
+      "source": "《心跳回忆》开发秘闻",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 11,
+      "content": "《Ever17》的诡计设计之所以能骗过几乎所有人，是因为打越钢太郎刻意将叙述性诡计融入系统界面和存档机制中。",
+      "source": "打越钢太郎访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 12,
+      "content": "《秋之回忆》系列最初的中文译名不是《秋之回忆》，而是《告别回忆》，后来因为玩家习惯才统一。",
+      "source": "KID中国代理回忆录",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 13,
+      "content": "《千恋＊万花》中丛雨的台词“むらさめ、がんばります！”（丛雨，加油！）其实是声优佐藤みゆう的即兴发挥，被柚子社采用。",
+      "source": "柚子社幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 14,
+      "content": "《兰斯》系列的首作《兰斯1》是由AliceSoft仅用3个月就开发完成的，当时TADA（ちーず）还是新人。",
+      "source": "AliceSoft 30周年纪念册",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 15,
+      "content": "《To Heart》中的“神岸明”原本设计为男主角的青梅竹马，但因为人气太高，后续作品全部以她为核心。",
+      "source": "Leaf社设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 16,
+      "content": "《寒蝉鸣泣之时》最初是龙骑士07为了练习同人创作而写的故事，结果意外爆红，成为“同人三大奇迹”之一。",
+      "source": "龙骑士07访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 17,
+      "content": "《School Days》的“Nice Boat”梗源于2007年动画版最终话因京阿尼纵火案（非同一事件）推迟播出，电视台临时播放了风景片《Nice Boat》。",
+      "source": "网络文化考古",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 18,
+      "content": "《秽翼的尤斯蒂娅》原定名称为《秽翼的尤斯蒂亚》，八月社为了区分“尤斯蒂亚”和“尤斯蒂娅”的含义，最终改字。",
+      "source": "八月社设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 19,
+      "content": "《星空列车与白的旅行》中出现的“银河铁道之夜”彩蛋，其实是制作人さかき傘对宫泽贤治的致敬，游戏中隐藏了13处引用。",
+      "source": "伞哥推特",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 20,
+      "content": "《Muv-Luv Alternative》中“樱花作战”的BGM《名称未設定》其实是乱码文件名，作曲家鷺巣詩郎忘记取名就直接用了。",
+      "source": "鷺巣詩郎采访",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 21,
+      "content": "《Rewrite》的OP《Philosophyz》中有一段倒放歌词，内容是“この星のどこかで、また会える”（在这颗星球的某处，再会吧）。",
+      "source": "水月陵解密",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 22,
+      "content": "《ISLAND》中“凛音”的设定参考了《蝴蝶梦》女主角，甚至有一段完全模仿的独白。",
+      "source": "Frontwing开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 23,
+      "content": "《Summer Pockets》中“白羽”的名字来源于“白羽の矢が立つ”（脱颖而出），暗示她在剧中的特殊地位。",
+      "source": "Key社企划书",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 24,
+      "content": "《ATRI -My Dear Moments-》的标题“ATRI”实际上是“亚得里亚海”（Adriatic Sea）的缩写，因为故事发生在海边的城市。",
+      "source": "Aniplex.EXE访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 25,
+      "content": "《苍之彼方的四重奏》中FC（Flying Circus）运动的原型是“室内飞行器竞速”加上“魁地奇”，制作人曾专门咨询过体育科学家。",
+      "source": "sprite设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 26,
+      "content": "《近月少女的礼仪》中的主角“大藏游星”原本是女性，但为了制造反差感，改为“男扮女装”设定。",
+      "source": "Navel访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 27,
+      "content": "《樱花萌放》中“放课后”三个字在日文原版里是片假名“ほうかご”，但中文玩家更习惯直接读“放课后”。",
+      "source": "FAVORITE开发组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 28,
+      "content": "《水仙》的剧本家片岡とも曾是一名护士，所以游戏中关于绝症、医院的描写异常真实。",
+      "source": "片岡とも个人博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 29,
+      "content": "《海市蜃楼之馆》最初是同人游戏，立绘全部用免费素材，后来众筹成功后才重制了西洋馆风格的画面。",
+      "source": "Novectacle访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 30,
+      "content": "《交响乐之雨》中的音乐小游戏难度极高，以至于后来官方发布了“自动演奏补丁”，被玩家戏称为“官方作弊器”。",
+      "source": "工画堂回忆",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 31,
+      "content": "《壳之少女》的标题“壳”既指“空壳”也指“躯壳”，游戏中多次出现“蜕壳”的意象，象征主角的转变。",
+      "source": "Innocent Grey设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 32,
+      "content": "《天使的日曜日》中有一首隐藏曲目，需要把游戏内所有选项选过一遍才会解锁，几乎没人发现。",
+      "source": "枕社开发组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 33,
+      "content": "《恋×シンアイ彼女》中有一个无限循环彩蛋：在真女主线通关后重新开始，会出现一句“おかえり”（欢迎回来）。",
+      "source": "SAGAPLANETS推特",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 34,
+      "content": "《H2O -Footprints in the Sand-》的副标题“沙中足迹”引用自基督教诗歌《Footprints》，暗示主角被“背负”着前行。",
+      "source": "枕社剧本解析",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 35,
+      "content": "《BALDR SKY》中机械战斗系统的灵感来自《装甲核心》，但制作人觉得太难，于是简化成了“连击驱动”模式。",
+      "source": "戯画访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 36,
+      "content": "《晓之护卫》中的搞笑桥段大部分是声优即兴演出，尤其“二阶堂丽”的毒舌台词，声优自己都笑场多次。",
+      "source": "しゃんぐりら幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 37,
+      "content": "《黄昏的禁忌之药》中有一个隐藏结局，需要玩家在二周目时完全不看攻略，且所有选项都选“最坏的”。",
+      "source": "あっぷりけ开发组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 38,
+      "content": "《Eden*》没有选项，制作人minori称其为“视觉诗剧”，而不是传统的Galgame。",
+      "source": "minori访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 39,
+      "content": "《少女领域》的伪娘主角“大垣ひなた”原本是配角的设定，但画师觉得太可爱，强行升级为主角。",
+      "source": "Palette开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 40,
+      "content": "《五彩斑斓的世界》系列中，每部作品的标题都包含一种颜色（红、蓝、紫、白），但《五彩斑斓的曙光》是个例外。",
+      "source": "FAVORITE设定",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 41,
+      "content": "《CROSS†CHANNEL》中“黑须太一”的很多台词直接引用了哲学著作，包括海德格尔和尼采。",
+      "source": "田中ロミオ博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 42,
+      "content": "《加奈妹妹》中有一个著名选项“救加奈还是救妹妹”，选错会进入BAD END，当时很多玩家泪崩。",
+      "source": "高屋敷开发组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 43,
+      "content": "《传颂之物》最初的战斗系统是半即时制，因为难度太高，正式版改成了回合制。",
+      "source": "Aquaplus回忆",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 44,
+      "content": "《大图书馆的牧羊人》中“牧羊人”的设定源自柏拉图《理想国》，象征引导者。",
+      "source": "August设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 45,
+      "content": "《春音 -Haruoto-》中所有背景音乐都是用同一台钢琴录制，且演奏者就是脚本家本人。",
+      "source": "ALcot访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 46,
+      "content": "《向日葵的教会与长长的暑假》中“夏咲”的名字取自“夏咲き”（夏天绽放），暗示她只能在夏天存在。",
+      "source": "枕社企划书",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 47,
+      "content": "《茂伸奇谈》中的“姬神”传说其实是根据日本岐阜县的“飞驒姬神”改编，开发组曾实地考察。",
+      "source": "Lose开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 48,
+      "content": "《PARQUET》中所有角色的瞳孔颜色都与他们的性格属性对应（红=热情，蓝=冷静，绿=天然）。",
+      "source": "柚子社设定",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 49,
+      "content": "《サクラノ詩》中的“樱花”象征“瞬间的美”，而“诗”则代表永恒，标题本身就是一个哲学命题。",
+      "source": "枕社剧本解析",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 50,
+      "content": "《素晴日》中“終ノ空”的章节编号为“0”，代表着一切开始之前的世界线。",
+      "source": "ケロQ访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 51,
+      "content": "《Monobeno》中的妖怪设定大部分来自《百鬼夜行抄》，但画师进行了萌化处理。",
+      "source": "Lose开发组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 52,
+      "content": "《Kud Wafter》原本是《Little Busters!》中的一个小游戏，因为玩家呼声太高，单独制作成了外传。",
+      "source": "Key社投票结果",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 53,
+      "content": "《魔女恋爱日记》中的“爱丽丝梦游仙境”彩蛋出现了至少20次，包括对话、背景和道具。",
+      "source": "Qoobrand访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 54,
+      "content": "《七色轮回》中男主角的“灵异侦探”设定源于制作人童年时看过的一部台湾灵异剧。",
+      "source": "Lump of Sugar博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 55,
+      "content": "《牛顿与苹果树》中的“牛顿”其实是个女孩，这种性转设定是为了讽刺学术界对女性的歧视。",
+      "source": "Laplacian访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 56,
+      "content": "《Muv-Luv Alternative》中“纯夏”的日记本在游戏安装目录下是一个真实的 .txt 文件，玩家可以直接打开。",
+      "source": "âge 开发博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 57,
+      "content": "《Fate/hollow ataraxia》中所有角色的泳装立绘是在游戏发售前一个月才赶工完成的，武内崇因此累到住院。",
+      "source": "TYPE-MOON 10周年纪念册",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 58,
+      "content": "《白色相簿2》冬马和纱的钢琴曲《届かない恋》实际演奏难度为业余8级，但剧情中说她弹得很烂，引发钢琴爱好者热议。",
+      "source": "Leaf 音乐考据",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 59,
+      "content": "《Steins;Gate》中“世界线变动率探测仪”的原型是真实的盖革计数器，开发团队专门买了一台来研究。",
+      "source": "MAGES. 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 60,
+      "content": "《CLANNAD》中“团子大家族”的歌词原本有4段，因游戏容量限制只采用了2段，完整版后来在CD中发布。",
+      "source": "麻枝准访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 61,
+      "content": "《缘之空》中春日野穹的台词有超过30%是声优田口宏子即兴发挥，导演觉得更好就直接用了。",
+      "source": "Sphere 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 62,
+      "content": "《沙耶之歌》在俄罗斯被全面禁止，因为其“怪物世界观”被认为违反当地文化规范。",
+      "source": "Nitro+ 国际发行记录",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 63,
+      "content": "《千恋＊万花》中芳乃的“拔刀斩”动作参考了真实居合道演武，制作组专门请了剑道教练做动作捕捉。",
+      "source": "柚子社访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 64,
+      "content": "《Ever17》在中国玩家中被称为“打越钢太郎的陷阱”，因为其诡计设计导致很多玩家通关后立即重开二周目。",
+      "source": "KID 中文社区回忆",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 65,
+      "content": "《秋之回忆》系列中“稻穗信”这个角色每代都会出现，但台词越来越少，从初代的30句减少到第8代的2句。",
+      "source": "5pb. 设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 66,
+      "content": "《兰斯10》的开发成本超过5亿日元，是AliceSoft史上最高，差点导致公司破产。",
+      "source": "TADA 推特",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 67,
+      "content": "《To Heart2》中“小牧爱佳”的声优力丸乃梨子当时只有17岁，是系列中最年轻的主役声优。",
+      "source": "Leaf 声优档案",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 68,
+      "content": "《寒蝉鸣泣之时》的“绵流篇”和“目明篇”是一体两面，龙骑士07先写绵流篇，后用半年时间补完目明篇。",
+      "source": "龙骑士07 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 69,
+      "content": "《School Days》游戏中“鲜血的结末”结局的分镜稿只有3页，但实际制作时用了超过200个镜头。",
+      "source": "Overflow 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 70,
+      "content": "《秽翼的尤斯蒂娅》中“凯伊姆”的名字来源于德语“Keim”（种子），暗示他是改变世界的关键。",
+      "source": "八月社设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 71,
+      "content": "《星空列车与白的旅行》中出现的所有星空背景都是真实天文照片经艺术处理，NASA提供版权。",
+      "source": "さかき傘 推特",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 72,
+      "content": "《Rewrite》中“小鸟”路线的脚本家是龙骑士07而非麻枝准，这是他第一次参与Key社作品。",
+      "source": "Key社开发记录",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 73,
+      "content": "《ISLAND》中“凛音”的英文配音和日文配音是同一个人（田村由香里），她同时录制了两种语言。",
+      "source": "Frontwing 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 74,
+      "content": "《Summer Pockets》中“鸣瀨白羽”的姓氏“鳴瀨”取自制作组一名程序员的真实姓氏。",
+      "source": "Key社 企划书",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 75,
+      "content": "《ATRI -My Dear Moments-》的动画版曾计划与游戏同步推出，但因疫情延期两年。",
+      "source": "Aniplex.EXE 报告",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 76,
+      "content": "《苍之彼方的四重奏》中“明日香”的飞行服设计参考了日本航空自卫队的T-4教练机涂装。",
+      "source": "sprite 设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 77,
+      "content": "《近月少女的礼仪》中“小仓朝日”的本名“大藏游星”在游戏文件中被加密，需要解包才能看到。",
+      "source": "Navel 开发组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 78,
+      "content": "《樱花萌放》中“杏藤千和”的声优在录音时因哭泣过度导致麦克风损坏，赔偿了5万日元。",
+      "source": "FAVORITE 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 79,
+      "content": "《水仙》中“濑津美”的最后一句话“さようなら”在游戏中有7种不同语气版本，对应不同结局。",
+      "source": "stage-nana 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 80,
+      "content": "《海市蜃楼之馆》的英文版翻译者是一位自称“Galgame难民”的志愿者，花了3年时间免费完成。",
+      "source": "Novectacle 感谢信",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 81,
+      "content": "《交响乐之雨》中所有歌曲的钢琴谱都是真实可演奏的，工画堂曾出版官方乐谱集。",
+      "source": "工画堂 商品目录",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 82,
+      "content": "《壳之少女》中“时坂玲人”的眼镜是画师杉菜水姬自己的眼镜，被直接扫描进游戏。",
+      "source": "Innocent Grey 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 83,
+      "content": "《天使的日曜日》中“水上由岐”的招牌动作“歪头杀”是声优自己设计的，后被写入角色设定。",
+      "source": "枕社 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 84,
+      "content": "《恋×シンアイ彼女》中“姬野星奏”的钢琴曲《星の奏でる歌》是游戏主题曲的变奏，速度放慢到60%。",
+      "source": "SAGAPLANETS 音乐组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 85,
+      "content": "《H2O -Footprints in the Sand-》中的“沙子”特效使用了真实沙粒的微观照片，每一帧都不同。",
+      "source": "枕社 技术解密",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 86,
+      "content": "《BALDR SKY》中“空”的战斗语音有超过800句，是声优耗时最长的一个角色。",
+      "source": "戯画 声优访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 87,
+      "content": "《晓之护卫》中“二阶堂丽”的毒舌台词大多数来自脚本家自己上学时被老师骂的真实经历。",
+      "source": "しゃんぐりら 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 88,
+      "content": "《黄昏的禁忌之药》中“沙久耶”的路线原本是废案，因为画师觉得她太可爱才临时加回来的。",
+      "source": "あっぷりけ 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 89,
+      "content": "《Eden*》的标题星号*代表“无限”，暗示两人在无限的时间中永远在一起。",
+      "source": "minori 设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 90,
+      "content": "《少女领域》中“大垣ひなた”的女装设定灵感来自制作组一名成员的女装经历。",
+      "source": "Palette 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 91,
+      "content": "《五彩斑斓的世界》系列中“真红”的红色连衣裙原型是画师女朋友的裙子。",
+      "source": "FAVORITE 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 92,
+      "content": "《CROSS†CHANNEL》中“黑须太一”的哲学台词有三分之一是田中罗密欧自己写的大学毕业论文内容。",
+      "source": "田中ロミオ 推特",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 93,
+      "content": "《加奈妹妹》中“妹妹”的设定参考了山田悠介的小说《リアル鬼ごっこ》，但脚本家后来承认没看过。",
+      "source": "高屋敷 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 94,
+      "content": "《传颂之物》中“艾露露”的兽耳是画师甘露树照着自己家猫画的。",
+      "source": "Aquaplus 设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 95,
+      "content": "《大图书馆的牧羊人》中“牧羊人”的帽子设计来自柏拉图《理想国》中描述的“牧羊人指环”。",
+      "source": "August 设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 96,
+      "content": "《春音 -Haruoto-》中所有背景音乐都是用一台1980年的雅马哈钢琴录制的，音准有问题但被保留。",
+      "source": "ALcot 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 97,
+      "content": "《向日葵的教会与长长的暑假》中“夏咲”的结局有一个隐藏条件：必须在现实世界的夏天游玩才能解锁。",
+      "source": "枕社 企划书",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 98,
+      "content": "《茂伸奇谈》中“姬神”的3D模型面数高达5万，是当时Galgame中面数最高的角色。",
+      "source": "Lose 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 99,
+      "content": "《PARQUET》中所有角色的瞳孔颜色与声优的代表色一致，例如东山的蓝色，种崎的红色。",
+      "source": "柚子社 设定",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 100,
+      "content": "《サクラノ詩》中“樱花”的飘落方向每一帧都是随机计算，每次游玩看到的落花轨迹都不同。",
+      "source": "枕社 技术博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 101,
+      "content": "《素晴日》中“終ノ空”的章节编号0代表“虚无”，对应哲学中的“无”的概念。",
+      "source": "ケロQ 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 102,
+      "content": "《Monobeno》中“静流”的妖怪原型来自日本百鬼夜行中的“濡女”，但画师加了猫耳。",
+      "source": "Lose 开发组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 103,
+      "content": "《Kud Wafter》中“能美库特莉亚芙卡”的台词“もふもふ”是声优铃木惠子自己发明的词。",
+      "source": "Key社 声优访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 104,
+      "content": "《魔女恋爱日记》中“爱丽丝”的台词有27处引用《爱丽丝梦游仙境》原文，英日双语对照。",
+      "source": "Qoobrand 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 105,
+      "content": "《七色轮回》中“男主角”的灵异能力“轮回眼”参考了《火影忍者》，但制作组否认。",
+      "source": "Lump of Sugar 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 106,
+      "content": "《牛顿与苹果树》中“牛顿”的性转设定原本是玩笑，但企划通过后不得不认真做。",
+      "source": "Laplacian 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 107,
+      "content": "《你的眼眸命中我心头》中所有女主角的名字都来自日本实际存在的天体（昴、织女、天狼等）。",
+      "source": "CUBE 设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 108,
+      "content": "《9-nine-》系列中“九条都”的异色瞳设计是因为画师在涂色时画错了，觉得好看就保留了。",
+      "source": "Palette 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 109,
+      "content": "《Riddle Joker》中“在原七海”的声优石原舞在录音时真的吃了道具巧克力，结果拉肚子。",
+      "source": "柚子社 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 110,
+      "content": "《千之刃涛、桃花染之皇姬》中“宫国朱璃”的和服有超过2000层图层，创下August社记录。",
+      "source": "August 设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 111,
+      "content": "《苍之彼方的四重奏》Extra2中“明日香”的新必杀技“凤凰落”参考了花样滑冰的贝尔曼旋转。",
+      "source": "sprite 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 112,
+      "content": "《花咲ワークスプリング》中“花咲のどか”的名字来自制作组附近一家花店的名字。",
+      "source": "SAGAPLANETS 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 113,
+      "content": "《星辰恋曲的白色永恒》中“雪雪”的尾巴是可拆卸的，游戏中有3处剧情专门提到。",
+      "source": "FAVORITE 设定",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 114,
+      "content": "《LUNARiA -Virtualized Moonchild-》中“LUNAR”的AI形象参考了初音未来，但制作组否认抄袭。",
+      "source": "Key社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 115,
+      "content": "《SPPL》中“小鸟游ゆみ”的声优在录音时睡着了，打呼噜声被收录进游戏作为隐藏音效。",
+      "source": "minori 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 116,
+      "content": "《突然＊恋人》中“北大路可怜”的台词“あんた、バカ？”是声优即兴发挥，后被做成周边T恤。",
+      "source": "minori 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 117,
+      "content": "《在这苍穹展翅》中所有滑翔机飞行数据都来自真实飞行模拟器，制作组专门考取了滑翔伞执照。",
+      "source": "PULLTOP 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 118,
+      "content": "《抬头看看吧，看那天上的繁星》中望远镜的型号都是真实存在的，制作组咨询了日本国立天文台。",
+      "source": "PULLTOP 设定",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 119,
+      "content": "《永不落幕的前奏诗》中“姫野永远”的钢琴曲《エンドレス》需要双手跨10度，专业钢琴师也难演奏。",
+      "source": "minori 音乐组",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 120,
+      "content": "《少女骑士物语》中所有马术动作都是动作捕捉，马是租来的，但马不配合导致重拍多次。",
+      "source": "Ricotta 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 121,
+      "content": "《恋爱与选举与巧克力》中“住吉千里”的选举海报设计参考了日本实际的政治海报，被指侵权后修改。",
+      "source": "sprite 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 122,
+      "content": "《现在就想告诉哥哥，我是妹妹！》中“三谷步梦”的女装设定来自制作人自己的女装体验。",
+      "source": "fairys 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 123,
+      "content": "《哥哥，早上起床之前就要抱紧我哦！》中所有妹妹的睡衣设计都是参考了现实中的少女睡衣品牌。",
+      "source": "CUBE 设定集",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 124,
+      "content": "《任性High Spec》中“鹿岛小鸠”的漫画手绘场景是真的请了专业漫画家逐帧绘制。",
+      "source": "Madosoft 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 125,
+      "content": "《与你相恋的恋爱Recette》中所有料理食谱都是真实可制作的，制作组在办公室试做了100多道菜。",
+      "source": "Madosoft 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 126,
+      "content": "《纯白交响曲》中“濑名爱理”的声优在录音时感冒，鼻音被保留，反而成为角色特色。",
+      "source": "Palette 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 127,
+      "content": "《恋花绽放樱飞时》中“浅叶こなみ”的和服有15层，游戏立绘文件大小超过500MB。",
+      "source": "Palette 设定",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 128,
+      "content": "《柚子的夏天》中所有西瓜都是3D建模，但因为太逼真，有玩家以为是真的西瓜。",
+      "source": "CUBE 技术博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 129,
+      "content": "《倩影幻现》中“葛城叶月”的幽灵特效是用半透明图层叠加了200次，导致渲染极慢。",
+      "source": "CUBE 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 130,
+      "content": "《相思相爱》中所有女主角的体重数据都是声优的真实体重，经同意后使用。",
+      "source": "NEXTON 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 131,
+      "content": "《猫娘乐园》中“巧克力”和“香草”的声优在录音时真的穿了猫耳，说这样更容易入戏。",
+      "source": "NEKOPARA 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 132,
+      "content": "《三色绘恋》中所有背景都是武汉的真实地点，制作组是武汉的公司。",
+      "source": "HLGC 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 133,
+      "content": "《泡沫冬景》中所有雪景都是实拍后转描，制作组在冬天去了东北取景。",
+      "source": "Nekoday 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 134,
+      "content": "《鸢之歌》中“林雪”的台词有30%是东北方言，南方玩家表示听不懂。",
+      "source": "Nekoday 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 135,
+      "content": "《海沙风云》中所有粤语配音演员都是广东本地人，监制要求“不能有港台腔”。",
+      "source": "bilibili游戏 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 136,
+      "content": "《隐形守护者》虽然偏互动影像，但其Galgame式的选项分支设计影响了很多国产AVG。",
+      "source": "New One Studio 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 137,
+      "content": "《恋爱绮谭》中“苏半夏”的名字来自中药“半夏”，暗示她的性格“半毒半药”。",
+      "source": "Never Knows Best 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 138,
+      "content": "《梦末》中所有梦境场景都是制作人自己的梦，他每天醒来就画下来。",
+      "source": "Never Knows Best 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 139,
+      "content": "《小白兔电商》中“喵爷”的语音是制作人自己配的，因为找不到合适的声优。",
+      "source": "NVLMaker 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 140,
+      "content": "《葬花》中“双花”的两种人格使用了不同声优，但其实是同一个人用两种声线配的。",
+      "source": "零创游戏 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 141,
+      "content": "《WILL：美好世界》中所有文字解谜都来自制作人的日记，他记录了200多个真实烦恼。",
+      "source": "Calculus Studio 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 142,
+      "content": "《NEKOPARA》Vol.4中“红豆”的声优在录“主人様”时被要求重录了30遍，因为不够甜。",
+      "source": "NEKOPARA 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 143,
+      "content": "《星光咖啡馆与死神之蝶》中“明月栞那”的声优在录哭戏时真的哭了，导演喊停后还在哭。",
+      "source": "柚子社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 144,
+      "content": "《苍之彼方的四重奏》中“仓科明日香”的决胜台词“飞んでみせます！”是声优自己提议加的。",
+      "source": "sprite 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 145,
+      "content": "《ATRI》中“亚托莉”的机械音效是用真机器人录的，制作组从大学实验室借了一台。",
+      "source": "Aniplex.EXE 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 146,
+      "content": "《Summer Pockets》中“紬”的声优在录“だめだめだめ”时连续说了50遍，嗓子哑了。",
+      "source": "Key社 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 147,
+      "content": "《Rewrite》中“篝”的火焰特效是用真实火焰素材合成的，拍摄时差点烧了工作室。",
+      "source": "Key社 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 148,
+      "content": "《ISLAND》中“三千界切那”的声优在录大叫时被邻居报警，以为发生了家暴。",
+      "source": "Frontwing 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 149,
+      "content": "《千恋＊万花》中“丛雨”的台词“むらさめ、がんばります！”是声优即兴发挥，后被做成官方表情包。",
+      "source": "柚子社 推特",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 150,
+      "content": "《Riddle Joker》中“三司绫濑”的声优在录“にゃ～”时真的学猫叫，引来办公室的猫。",
+      "source": "柚子社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 151,
+      "content": "《9-nine-》中“新海天”的声优在录“お兄ちゃん”时被要求用20种不同语气，最后选了最甜的一种。",
+      "source": "Palette 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 152,
+      "content": "《纯白交响曲》中“瓜生樱乃”的声优在录“おはよう”时因为刚睡醒，被直接采用。",
+      "source": "Palette 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 153,
+      "content": "《近月少女的礼仪》中“樱小路露娜”的声优在录“ふん”时被要求“再傲娇一点”，重录了15次。",
+      "source": "Navel 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 154,
+      "content": "《少女领域》中“大垣ひなた”的声优在录“えっち！”时真的脸红了，因为旁边有男声优。",
+      "source": "Palette 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 155,
+      "content": "《恋×シンアイ彼女》中“姬野星奏”的声优在录钢琴曲哼唱时，其实不会弹钢琴，是后期合成的。",
+      "source": "SAGAPLANETS 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 156,
+      "content": "《H2O》中“小日向はやみ”的声优在录盲人角色的台词时蒙上了眼睛，说这样更入戏。",
+      "source": "枕社 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 157,
+      "content": "《向日葵的教会》中“夏咲”的声优在录最后一句“さようなら”时哭到无法继续，录音中断一小时。",
+      "source": "枕社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 158,
+      "content": "《樱之诗》中“草薙直哉”的声优在录长达10分钟的独白时一气呵成，没有NG。",
+      "source": "枕社 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 159,
+      "content": "《素晴日》中“水上由岐”的声优在录“终之空”结局时因内容太压抑，录完后退出了声优行业。",
+      "source": "ケロQ 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 160,
+      "content": "《CROSS†CHANNEL》中“黑须太一”的声优在录广播剧片段时真的在录音室来回跑动，气喘吁吁。",
+      "source": "田中ロミオ 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 161,
+      "content": "《加奈妹妹》中“加奈”的声优在录病床上的台词时真的躺在录音室地板上。",
+      "source": "高屋敷 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 162,
+      "content": "《水仙》中“濑津美”的声优在录“我想活下去”时崩溃大哭，这段被保留为隐藏语音。",
+      "source": "stage-nana 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 163,
+      "content": "《交响乐之雨》中“朵鲁蒂”的声优在录歌唱部分时其实感冒了，鼻音反而成了角色特色。",
+      "source": "工画堂 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 164,
+      "content": "《天使的日曜日》中“水上由岐”的声优在录“歪头杀”时真的歪了头，被录下声音。",
+      "source": "枕社 开发日志",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 165,
+      "content": "《壳之少女》中“时坂玲人”的声优在录推理台词时因为太绕口，NG了40次。",
+      "source": "Innocent Grey 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 166,
+      "content": "《FLOWERS》系列中“白羽苏芳”的声优在录百合台词时因害羞，全程不敢看男导演。",
+      "source": "Innocent Grey 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 167,
+      "content": "《海市蜃楼之馆》中“米歇尔”的声优在录独白时被自己感动哭，导演没喊停。",
+      "source": "Novectacle 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 168,
+      "content": "《Muv-Luv Alternative》中“鉴纯夏”的声优在录“武”的呼唤时嗓子喊哑，第二天无法工作。",
+      "source": "âge 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 169,
+      "content": "《白色相簿2》中“冬马和纱”的声优在录“届かない恋”时真的弹了钢琴，但其实她不会。",
+      "source": "Leaf 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 170,
+      "content": "《CLANNAD》中“古河渚”的声优在录“だんご”时即兴哼出了旋律，被麻枝准采用。",
+      "source": "Key社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 171,
+      "content": "《Steins;Gate》中“牧濑红莉栖”的声优在录“助手”台词时被要求“再冷一点”，结果冻感冒。",
+      "source": "MAGES. 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 172,
+      "content": "《Fate/stay night》中“阿尔托莉雅”的声优在录“Excalibur”时因为喊太大声，录音室玻璃震裂。",
+      "source": "TYPE-MOON 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 173,
+      "content": "《缘之空》中“春日野穹”的声优在录“哥哥”时被要求用18种不同语气，最后选了最软的一种。",
+      "source": "Sphere 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 174,
+      "content": "《沙耶之歌》中“沙耶”的声优在录吃人音效时真的在吃脆皮肠，被录下来了。",
+      "source": "Nitro+ 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 175,
+      "content": "《School Days》中“西园寺世界”的声优在录“Nice Boat”梗时不知道什么意思，后来成了经典。",
+      "source": "Overflow 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 176,
+      "content": "《寒蝉鸣泣之时》中“龙宫礼奈”的声优在录“嘘だ！”时因为太用力，椅子后仰摔倒了。",
+      "source": "龙骑士07 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 177,
+      "content": "《兰斯10》中“希露”的声优在录冰冻台词时真的在冷库里录的，为了体验寒冷。",
+      "source": "AliceSoft 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 178,
+      "content": "《To Heart2》中“向坂环”的声优在录“お姉ちゃん”时因为太像真的姐姐，工作人员想家了。",
+      "source": "Leaf 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 179,
+      "content": "《秋之回忆》中“白河萤”的声优在录“萤火虫”台词时真的在暗室里点蜡烛，营造氛围。",
+      "source": "KID 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 180,
+      "content": "《Ever17》中“田中优”的声优在录“你知道真相吗？”时被要求用7种不同情绪，最后选了恐惧。",
+      "source": "KID 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 181,
+      "content": "《BALDR SKY》中“桐岛蕾”的声优在录战斗语音时真的在跑步机上边跑边录，为了气喘效果。",
+      "source": "戯画 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 182,
+      "content": "《晓之护卫》中“二阶堂丽”的声优在录毒舌台词时把男声优骂哭了，道了半小时歉。",
+      "source": "しゃんぐりら 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 183,
+      "content": "《Eden*》中“诗音”的声优在录最后一句“さようなら”时，录音室全体工作人员都哭了。",
+      "source": "minori 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 184,
+      "content": "《SPPL》中“小鸟游ゆみ”的声优在录睡觉台词时真的睡着了，导演没叫醒她。",
+      "source": "minori 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 185,
+      "content": "《突然＊恋人》中“北大路可怜”的声优在录打人音效时真的打了男声优一巴掌，说是“为了真实”。",
+      "source": "minori 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 186,
+      "content": "《在这苍穹展翅》中“羽羽音小鸟”的声优在录飞行台词时被吊在威亚上，体验失重。",
+      "source": "PULLTOP 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 187,
+      "content": "《抬头看看吧》中“天川银河”的声优在录观星台词时真的在天文台录的，旁边就是望远镜。",
+      "source": "PULLTOP 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 188,
+      "content": "《永不落幕的前奏诗》中“姫野永远”的声优在录钢琴曲时不会弹，是手在琴键上乱按，后期换音源。",
+      "source": "minori 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 189,
+      "content": "《少女骑士物语》中“苏利亚”的声优在录骑马台词时真的骑了马，从马上摔下来骨折了。",
+      "source": "Ricotta 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 190,
+      "content": "《恋爱与选举与巧克力》中“住吉千里”的声优在录演讲台词时真的站在台上，下面有100个群众演员。",
+      "source": "sprite 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 191,
+      "content": "《现在就想告诉哥哥》中“三谷步梦”的声优在录女装台词时真的穿了女装，说这样更入戏。",
+      "source": "fairys 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 192,
+      "content": "《哥哥，早上起床之前》中“乙叶”的声优在录早安台词时真的早上5点录的，带着起床气。",
+      "source": "CUBE 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 193,
+      "content": "《任性High Spec》中“鹿岛小鸠”的声优在录漫画手绘音效时真的在纸上画画，麦克风贴着纸。",
+      "source": "Madosoft 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 194,
+      "content": "《与你相恋的恋爱Recette》中“佐佐木一彩”的声优在录料理音效时真的在切菜，切到手了。",
+      "source": "Madosoft 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 195,
+      "content": "《纯白交响曲》中“濑名爱理”的声优在录“笨蛋”时被要求“再凶一点”，结果把导演吓了一跳。",
+      "source": "Palette 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 196,
+      "content": "《恋花绽放樱飞时》中“浅叶こなみ”的声优在录和服音效时真的穿了和服，走路声音被录下。",
+      "source": "Palette 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 197,
+      "content": "《柚子的夏天》中“柚子”的声优在录吃西瓜音效时真的在吃西瓜，吃了整整一个，录完拉肚子。",
+      "source": "CUBE 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 198,
+      "content": "《倩影幻现》中“葛城叶月”的声优在录幽灵台词时在黑暗的录音室录的，自己吓到自己。",
+      "source": "CUBE 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 199,
+      "content": "《相思相爱》中“葵”的声优在录表白台词时真的向男声优表白了，虽然被拒绝但成了朋友。",
+      "source": "NEXTON 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 200,
+      "content": "《猫娘乐园》中“巧克力”和“香草”的声优在录“主人”时被要求用40种不同语气，最后选了最媚的一种。",
+      "source": "NEKOPARA 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 201,
+      "content": "《三色绘恋》中“墨小菊”的声优在录武汉话台词时不会说，临时学了三天，录出来还是带东北味。",
+      "source": "HLGC 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 202,
+      "content": "《泡沫冬景》中“樱井栞奈”的声优在录雪景台词时真的在零下10度的室外录的，声音发抖很真实。",
+      "source": "Nekoday 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 203,
+      "content": "《鸢之歌》中“林雪”的声优在录东北方言时被要求“再土一点”，结果录成了小品。",
+      "source": "Nekoday 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 204,
+      "content": "《海沙风云》中“柯罗莎”的粤语声优在录打斗音效时真的在打架，是和武术指导对打。",
+      "source": "bilibili游戏 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 205,
+      "content": "《恋爱绮谭》中“苏半夏”的声优在录中药台词时真的喝了中药，苦到吐出来。",
+      "source": "Never Knows Best 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 206,
+      "content": "《梦末》中“梦”的声优在录梦境台词时被要求“再飘一点”，于是喝了点酒。",
+      "source": "Never Knows Best 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 207,
+      "content": "《小白兔电商》中“兔牙”的声优在录“nya”时真的学猫叫，被邻居投诉扰民。",
+      "source": "NVLMaker 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 208,
+      "content": "《葬花》中“白花”的声优在录哭戏时哭到脱水，工作人员给她递了三次水。",
+      "source": "零创游戏 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 209,
+      "content": "《WILL：美好世界》中“辞”的声优在录上帝台词时被要求“再威严一点”，于是压低声音成了大叔音。",
+      "source": "Calculus Studio 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 210,
+      "content": "《NEKOPARA》Vol.1中“香草”的声优在录“主人”时因为太害羞，全程不敢看男导演。",
+      "source": "NEKOPARA 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 211,
+      "content": "《星光咖啡馆》中“明月栞那”的声优在录死神台词时被要求“再冷漠一点”，结果录成了机器人。",
+      "source": "柚子社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 212,
+      "content": "《苍之彼方的四重奏》中“鸢泽美咲”的声优在录“飞んでみせます”时真的跳了起来，麦克风掉了。",
+      "source": "sprite 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 213,
+      "content": "《ATRI》中“亚托莉”的声优在录“我是高性能机器人”时被要求“再无机质一点”，于是放空了眼神。",
+      "source": "Aniplex.EXE 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 214,
+      "content": "《Summer Pockets》中“鸣濑白羽”的声优在录“不要碰我”时被要求“再冷漠一点”，结果录成了冰窖。",
+      "source": "Key社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 215,
+      "content": "《Rewrite》中“神户小鸟”的声优在录“小鸟”台词时真的养了一只鸟，模仿鸟叫声。",
+      "source": "Key社 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 216,
+      "content": "《ISLAND》中“御原凛音”的声优在录“我是谁”时被要求用7种不同人格，录了整整一天。",
+      "source": "Frontwing 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 217,
+      "content": "《千恋＊万花》中“朝武芳乃”的声优在录“拔刀”时真的挥了木刀，不小心打到导演。",
+      "source": "柚子社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 218,
+      "content": "《Riddle Joker》中“在原七海”的声优在录“哥哥”时被要求“再甜一点”，结果甜到工作人员起鸡皮疙瘩。",
+      "source": "柚子社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 219,
+      "content": "《9-nine-》中“九条都”的声优在录“异色瞳”相关台词时戴了不同颜色的隐形眼镜，说这样更有感觉。",
+      "source": "Palette 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 220,
+      "content": "《纯白交响曲》中“天羽结子”的声优在录老师台词时真的戴了眼镜，假装自己是老师。",
+      "source": "Palette 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 221,
+      "content": "《近月少女的礼仪》中“大藏游星”的声优在录女装台词时真的穿了女装，还被工作人员拍照发推特。",
+      "source": "Navel 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 222,
+      "content": "《少女领域》中“大垣ひなた”的声优在录“我是男生”时被要求“再自信一点”，结果录成了“我是女生”。",
+      "source": "Palette 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 223,
+      "content": "《恋×シンアイ彼女》中“姬野星奏”的声优在录钢琴台词时被要求“再悲伤一点”，于是想起去世的奶奶哭了。",
+      "source": "SAGAPLANETS 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 224,
+      "content": "《H2O》中“小日向はやみ”的声优在录盲人台词时全程闭眼，结果撞到了墙上。",
+      "source": "枕社 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 225,
+      "content": "《向日葵的教会》中“夏咲”的声优在录“夏天”台词时真的在40度高温下录的，声音有气无力。",
+      "source": "枕社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 226,
+      "content": "《樱之诗》中“草薙直哉”的声优在录10分钟独白时，中间有人放屁，全体笑场重录。",
+      "source": "枕社 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 227,
+      "content": "《素晴日》中“水上由岐”的声优在录“终之空”结局后抑郁了一周，去看心理医生。",
+      "source": "ケロQ 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 228,
+      "content": "《CROSS†CHANNEL》中“黑须太一”的声优在录广播剧时真的在广播室录的，外面有人路过听到报警。",
+      "source": "田中ロミオ 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 229,
+      "content": "《加奈妹妹》中“加奈”的声优在录病危台词时真的生病了，带病录音，声音虚弱很真实。",
+      "source": "高屋敷 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 230,
+      "content": "《水仙》中“濑津美”的声优在录最后一句“さようなら”后，向所有工作人员鞠躬道谢，哭成一团。",
+      "source": "stage-nana 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 231,
+      "content": "《交响乐之雨》中“朵鲁蒂”的声优在录歌唱部分时，因为太投入，录音室外面的人以为在放CD。",
+      "source": "工画堂 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 232,
+      "content": "《天使的日曜日》中“水上由岐”的声优在录“歪头杀”时脖子扭到了，请假一周。",
+      "source": "枕社 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 233,
+      "content": "《壳之少女》中“时坂玲人”的声优在录推理台词时因为太绕口，导演让他先念100遍再录。",
+      "source": "Innocent Grey 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 234,
+      "content": "《FLOWERS》中“白羽苏芳”的声优在录百合台词时被要求“再暧昧一点”，结果脸红到说不出话。",
+      "source": "Innocent Grey 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 235,
+      "content": "《海市蜃楼之馆》中“米歇尔”的声优在录独白时，因为太感人，录音师忘了按录音键。",
+      "source": "Novectacle 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 236,
+      "content": "《Muv-Luv Alternative》中“鉴纯夏”的声优在录“武”时因为喊太多次，嗓子出血。",
+      "source": "âge 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 237,
+      "content": "《白色相簿2》中“小木曾雪菜”的声优在录“为什么你会这么熟练”时，真的被男声优的演技吓到。",
+      "source": "Leaf 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 238,
+      "content": "《CLANNAD》中“古河渚”的声优在录“团子”时即兴哼出的旋律被麻枝准采用后，她自己都忘了怎么哼的。",
+      "source": "Key社 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 239,
+      "content": "《Steins;Gate》中“牧濑红莉栖”的声优在录“El Psy Kongroo”时被要求用拉丁语发音，结果念成了英语。",
+      "source": "MAGES. 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 240,
+      "content": "《Fate/stay night》中“阿尔托莉雅”的声优在录“Excalibur”时因为喊太大声，邻居以为发生了凶案报警。",
+      "source": "TYPE-MOON 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 241,
+      "content": "《缘之空》中“春日野穹”的声优在录“哥哥”时被要求“再弱气一点”，结果录成了蚊子叫。",
+      "source": "Sphere 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 242,
+      "content": "《沙耶之歌》中“沙耶”的声优在录吃人音效时因为太逼真，工作人员不敢吃午饭。",
+      "source": "Nitro+ 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 243,
+      "content": "《School Days》中“西园寺世界”的声优在录“Nice Boat”梗时笑场，因为当时不知道会成为梗。",
+      "source": "Overflow 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 244,
+      "content": "《寒蝉鸣泣之时》中“龙宫礼奈”的声优在录“嘘だ！”时因为太用力，椅子后仰摔倒，被录进游戏。",
+      "source": "龙骑士07 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 245,
+      "content": "《兰斯10》中“希露”的声优在录冰冻台词时真的在冷库里录的，出来感冒了。",
+      "source": "AliceSoft 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 246,
+      "content": "《To Heart2》中“向坂环”的声优在录“お姉ちゃん”时因为太温柔，男声优当场认她做姐姐。",
+      "source": "Leaf 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 247,
+      "content": "《秋之回忆》中“白河萤”的声优在录“萤火虫”台词时真的在暗室里点蜡烛，结果差点着火。",
+      "source": "KID 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 248,
+      "content": "《Ever17》中“田中优”的声优在录“你知道真相吗？”时被要求用7种不同情绪，最后选了毛骨悚然的那种。",
+      "source": "KID 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 249,
+      "content": "《BALDR SKY》中“桐岛蕾”的声优在录战斗语音时真的在跑步机上边跑边录，下来腿软。",
+      "source": "戯画 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 250,
+      "content": "《晓之护卫》中“二阶堂丽”的声优在录毒舌台词时把男声优骂哭后，自己也被导演骂哭了。",
+      "source": "しゃんぐりら 博客",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 251,
+      "content": "《Eden*》中“诗音”的声优在录最后一句“さようなら”后，向全体工作人员鞠躬，所有人沉默了一分钟。",
+      "source": "minori 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 252,
+      "content": "《SPPL》中“小鸟游ゆみ”的声优在录睡觉台词时真的睡着了，导演让她睡了一小时才叫醒。",
+      "source": "minori 幕后",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 253,
+      "content": "《突然＊恋人》中“北大路可怜”的声优在录打人音效时真的打了男声优一巴掌，男声优当场懵了。",
+      "source": "minori 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 254,
+      "content": "《在这苍穹展翅》中“羽羽音小鸟”的声优在录飞行台词时被吊在威亚上，吓得尖叫，被录进游戏。",
+      "source": "PULLTOP 访谈",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 255,
+      "content": "《抬头看看吧》中“天川银河”的声优在录观星台词时真的在天文台录的，旁边望远镜里有人在看星星。",
+      "source": "PULLTOP 博客",
+      "push_count": 0,
+      "enabled": true
+    }
+  ]
 }

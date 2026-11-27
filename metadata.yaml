@@ -1,6 +1,30 @@
-name: astrbot_plugin_gal_trivia # 插件唯一识别名，以 astrbot_plugin_ 前缀开头
-display_name: Galgame冷知识插件 # 用于展示的名字，可以是方便人类阅读的名字（需要版本 >= v4.5.0，低版本不会报错，请放心填写）
-desc: 用来查看galgame冷知识 # 插件简短描述
-version: v1.3.0 # 插件版本号。格式：v1.1.1 或者 v1.1
-author: Care # 作者
-repo: https://github.com/Care0721/astrbot_plugin_gal_trivia # 插件的仓库地址
+name: astrbot_plugin_gal_trivia
+display_name: Galgame 冷知识
+desc: 255 条 Galgame 冷知识，支持 OneBot 与 QQ 官方机器人，带 WebUI 管理面板与每日推送
+short_desc: 255 条 Galgame 冷知识，跨平台定时推送
+version: v2.0.0
+author: Care
+repo: https://github.com/Care0721/astrbot_plugin_gal_trivia
+category: entertainment
+astrbot_version: ">=4.30.0,<5"
+support_platforms:
+  - aiocqhttp
+  - qq_official
+  - qq_official_webhook
+views:
+  - name: overview
+    target: plugin_page
+    title: 数据概览
+    description: 知识库统计、推送状态与最近记录
+  - name: library
+    target: plugin_page
+    title: 知识库管理
+    description: 搜索、新增、编辑、启停和删除冷知识
+  - name: push
+    target: plugin_page
+    title: 推送目标
+    description: 管理每日推送会话并测试发送
+  - name: settings
+    target: plugin_page
+    title: 插件设置
+    description: 管理员、推送时间和消息样式配置

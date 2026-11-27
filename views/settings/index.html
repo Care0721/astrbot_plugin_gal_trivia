@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>插件设置</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page-head">
+        <div>
+          <h1 id="heading">插件设置</h1>
+          <p class="sub" id="subtitle">管理员、推送时间与消息样式</p>
+        </div>
+        <button class="btn primary" id="save">保存设置</button>
+      </header>
+
+      <div class="banner" id="banner" hidden></div>
+      <div class="ok" id="ok" hidden>设置已保存</div>
+
+      <section class="card">
+        <h2>权限</h2>
+        <label class="field">
+          <span>管理员 ID</span>
+          <textarea id="admin-ids" rows="3" placeholder="每行一个，或用逗号分隔"></textarea>
+          <small>留空则只使用 AstrBot 自身的管理员权限。</small>
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>定时推送</h2>
+        <label class="field inline">
+          <input type="checkbox" id="push-enabled" />
+          <span>启用每日推送</span>
+        </label>
+        <div class="form-grid">
+          <label class="field"><span>时间</span><input id="push-time" type="time" value="08:00" /></label>
+          <label class="field"><span>时区</span><select id="push-timezone">
+            <option>Asia/Shanghai</option>
+            <option>Asia/Tokyo</option>
+            <option>UTC</option>
+            <option>America/New_York</option>
+          </select></label>
+        </div>
+        <label class="field inline">
+          <input type="checkbox" id="avoid-repeat" />
+          <span>避免连续抽到同一条</span>
+        </label>
+      </section>
+
+      <section class="card">
+        <h2>消息样式</h2>
+        <label class="field"><span>排版</span><select id="reply-style">
+          <option value="classic">classic 带边框标题</option>
+          <option value="compact">compact 紧凑单行</option>
+        </select></label>
+        <pre class="preview" id="preview">加载中...</pre>
+      </section>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

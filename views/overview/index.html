@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>数据概览</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="page-head">
+        <div>
+          <h1 id="heading">数据概览</h1>
+          <p class="sub" id="subtitle">Galgame 冷知识插件运行状态</p>
+        </div>
+        <div class="head-actions">
+          <span class="badge" id="version">v2.0.0</span>
+          <button class="btn" id="refresh">刷新</button>
+        </div>
+      </header>
+
+      <div class="banner" id="banner" hidden></div>
+
+      <section class="grid" id="stats"></section>
+
+      <section class="cols">
+        <article class="card">
+          <h2>定时推送</h2>
+          <div class="kv" id="schedule"></div>
+          <button class="btn primary" id="preview-btn">生成一条预览</button>
+          <pre class="preview" id="preview">点击上方按钮生成消息预览</pre>
+        </article>
+        <article class="card">
+          <h2>最近推送</h2>
+          <div id="recent" class="list"></div>
+        </article>
+      </section>
+
+      <section class="card">
+        <h2>高频条目</h2>
+        <div id="top" class="list"></div>
+      </section>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

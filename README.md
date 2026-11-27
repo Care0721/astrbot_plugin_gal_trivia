@@ -1,120 +1,130 @@
-📖 Galgame 冷知识插件（GalTriviaPlugin）介绍与用法
+# Galgame 冷知识插件
 
-一、插件简介
+AstrBot 插件。内置 255 条 Galgame / 视觉小说冷知识，支持 OneBot v11 与 QQ 官方机器人，提供 WebUI 管理面板、每日定时推送与消息模板。
 
-这是一个为 AstrBot 开发的 Galgame 主题冷知识插件。内置超过 250 条（55 条初始 + 200 条新增）关于日本美少女游戏、视觉小说以及国产 Galgame 的冷门有趣知识，涵盖游戏开发秘闻、声优趣事、角色设定、业界历史等。
+- 版本：`v2.0.0`
+- 要求：AstrBot `>=4.30.0,<5`
+- 支持平台：`aiocqhttp`（NapCat / Lagrange / go-cqhttp）、`qq_official`、`qq_official_webhook`
+- 协议：AGPL-3.0
 
-核心功能：
+## 功能
 
-· 随机获取一条冷知识，丰富群聊氛围。
-· 每日自动推送（定时 8:00），可手动查看今日内容。
-· 管理员可增删、列表管理知识库。
-· 所有数据本地存储（JSON 文件），无需外部 API。
+- 随机抽取、今日回顾、关键词搜索、知识库概览、命令帮助。
+- 管理员通过命令或 WebUI 增删、编辑、启停知识条目。
+- 每日定时主动推送到多个会话，会话用 `unified_msg_origin` 标识，跨平台通用。
+- 4 个 WebUI 页面：数据概览、知识库管理、推送目标、插件设置。
+- 消息模板：classic（带边框标题）与 compact（紧凑单行），纯文本，不依赖平台富媒体能力。
+- 数据存在 `data/plugin_data/astrbot_plugin_gal_trivia/`，更新插件不会覆盖；首次启动自动从插件目录迁移旧数据。
 
----
+## 安装
 
-二、安装与配置
+1. 把插件目录放到 AstrBot 的 `data/plugins/` 下：
 
-1. 将插件文件夹放入 AstrBot 的 addons 目录
-      目录结构示例：
+   ```text
+   data/plugins/astrbot_plugin_gal_trivia/
+     main.py
+     store.py
+     templates.py
+     metadata.yaml
+     _conf_schema.json
+     gal_trivia_data.json
+     views/
    ```
-   addons/
-   └── astrbot_plugin_gal_trivia/
-       ├── gal_trivia.py          # 插件主文件
-       └── gal_trivia_data.json   # 冷知识数据文件
-   ```
-2. 修改管理员 ID（可选）
-      打开 gal_trivia.py，找到 _is_admin 方法中的 admin_ids 列表，将里面的示例 QQ 号替换为你自己的（字符串格式）：
-   ```python
-   admin_ids = ["12345678", "87654321"]   # 改成你的 QQ 号
-   ```
-3. 启用定时推送（可选）
-      默认每天 8:00 自动推送，若需要推送到特定群，请修改 _daily_push 方法中的注释部分，填入目标群号并取消注释。
-4. 重载或重启 AstrBot
-      在仪表盘点击「重载插件」或使用 !reload 命令。
 
----
+2. 在 WebUI 插件页重载插件。元数据、命令与 Web API 会自动注册。
 
-三、命令列表（群聊/私聊通用）
+3. 打开插件详情页，进入「插件设置」填写管理员 ID；需要每日推送时开启「启用每日推送」并添加推送目标。
 
-命令 说明 示例
-/gal_trivia 随机获取一条冷知识 /gal_trivia
-/gal_trivia_today 查看今日已推送的冷知识 /gal_trivia_today
-/gal_trivia_add 内容 [出处] 管理员：添加新冷知识 /gal_trivia_add 《CLANNAD》中... 麻枝准访谈
-/gal_trivia_del <ID> 管理员：删除指定 ID 的冷知识 /gal_trivia_del 56
-/gal_trivia_list [页码] 管理员：分页查看所有冷知识 /gal_trivia_list 2
+## 平台配置
 
-注意：命令前导符 / 可能因 AstrBot 配置不同而改变（如使用 !），请以实际设置为准。
+### OneBot v11
 
----
+- 使用 NapCat / Lagrange 等协议端，AstrBot 中添加 `aiocqhttp` 适配器。
+- 群聊、私聊均可使用；主动推送走协议端的 `send_group_msg` / `send_private_msg`。
+- `/gal_push_here` 会记录类似 `aiocqhttp:GroupMessage:123456` 的会话标识。
 
-四、使用示例
+### QQ 官方机器人
 
-普通用户：
+- WebSocket 模式：AstrBot 中扫码创建 `QQ 官方机器人（WebSocket）`。
+- Webhook 模式：扫码创建 `QQ 官方机器人（Webhook）`，配置 HTTPS 回调，并在开放平台勾选 `GROUP_MESSAGE_CREATE`。
+- 群聊需在手机 QQ 的机器人设置中：
+  - 开启「机器人主动在群聊内发言」；
+  - 将「机器人可获取的群聊消息范围」设为「获取群内全部消息」。
+- 目前只能把机器人添加到自己是群主的群。
+- 本插件只发送纯文本，规避 QQ 官方对 At / Reply / 表情 / 合并转发等消息段的限制。
 
-```
-用户：/gal_trivia
-机器人：🎲 【Galgame冷知识】
-        《CLANNAD》中古河渚的台词“だんご大家族”是声优中原麻衣在录音时即兴哼唱的旋律...
-        📚 出处：KEY社访谈录
-        💡 使用 /gal_trivia 再拿一条
-```
+## 配置
 
-管理员添加知识：
+| 配置项 | 默认值 | 说明 |
+| --- | --- | --- |
+| `admin_ids` | `["3524815759"]` | 管理员用户 ID 列表。AstrBot 自身的管理员权限也可用。 |
+| `push_enabled` | `false` | 是否启用每日推送。 |
+| `push_time` | `08:00` | 每日推送时间，24 小时制。 |
+| `push_timezone` | `Asia/Shanghai` | IANA 时区名。 |
+| `push_targets` | `[]` | 推送目标 UMO 列表，通常由命令或 WebUI 写入。 |
+| `avoid_repeat` | `true` | 避免连续抽到同一条。 |
+| `reply_style` | `classic` | `classic` 或 `compact`。 |
 
-```
-管理员：/gal_trivia_add 《缘之空》的春日野穹原设是傲娇，因画师初稿太文静才改成了无口。 画师推特
-机器人：✅ 添加成功！新冷知识ID: 256
-```
+配置可通过 WebUI「插件设置」页修改，无需手改文件。
 
-查看今日推送：
+## 命令
 
-```
-用户：/gal_trivia_today
-机器人：📅 【今日冷知识回顾】
-        《白色相簿2》冬马和纱的钢琴曲《届かない恋》实际演奏难度是业余8级...
-```
+旧命令名全部保留，同时提供短别名。命令前缀取决于 AstrBot 配置（`/` 或 `!`）。
 
----
+| 命令 | 别名 | 说明 |
+| --- | --- | --- |
+| `/gal_trivia` | `/gal`、`/冷知识` | 随机一条冷知识 |
+| `/gal_trivia_today` | `/gal_today` | 查看今日推送内容 |
+| `/gal_trivia_search 关键词` | `/gal_search` | 搜索正文、出处或编号 |
+| `/gal_trivia_stats` | `/gal_stats` | 知识库概览 |
+| `/gal_trivia_help` | `/gal_help` | 命令帮助 |
+| `/gal_trivia_add 内容 \| 出处` | `/gal_add` | 管理员添加，出处可省略 |
+| `/gal_trivia_del 编号` | `/gal_del` | 管理员删除 |
+| `/gal_trivia_list [页码]` | `/gal_list` | 管理员分页查看 |
+| `/gal_trivia_push_here` | `/gal_push_here` | 管理员把当前会话加入推送目标 |
+| `/gal_trivia_push_list` | `/gal_push_list` | 管理员查看推送目标 |
+| `/gal_trivia_push_off 序号` | `/gal_push_off` | 管理员移除推送目标 |
 
-五、数据文件说明
+示例：
 
-· 位置：插件目录下的 gal_trivia_data.json
-· 格式：
-  ```json
-  {
-    "trivia": [
-      {
-        "id": 56,
-        "content": "冷知识正文",
-        "source": "出处",
-        "push_count": 0
-      }
-    ]
-  }
-  ```
-· 手动维护：可以直接编辑 JSON 文件批量增删，注意保持 id 唯一且连续。
+```text
+用户：/gal
+机器人：
+┏━━ Galgame 冷知识 ━━━━━━━━━━━━━
+┃ 《Eden*》的标题星号*代表“无限”，暗示两人在无限的时间中永远在一起。
+┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
----
+出处  柚子社幕后
+编号  #089  ·  已抽出 12 次
 
-六、常见问题
-
-Q：为什么我发送 /gal_trivia 没有反应？
-A：请检查命令前缀是否正确（如 !gal_trivia），或插件是否已成功加载（仪表盘插件页面显示“已启用”）。
-
-Q：管理员命令提示“只有管理员才能操作”
-A：请修改 gal_trivia.py 中 _is_admin 方法里的 admin_ids 列表，填入你的 QQ 号（字符串形式）。
-
-Q：如何让机器人每天自动推送到指定群？
-A：编辑 gal_trivia.py，找到 _daily_push 方法中注释的部分：
-
-```python
-# await self.context.send_message("123456789", MessageChain([Plain(msg)]))
+/gal 再来一条  ·  /gal today 查看今日
 ```
 
-取消注释并将 "123456789" 换成你的群号。
+## WebUI
 
-Q：想重置推送计数，让冷知识均匀出现？
-A：编辑 JSON 文件，将所有 push_count 改为 0 即可。
+插件详情页提供 4 个视图：
 
----
+| 页面 | 功能 |
+| --- | --- |
+| 数据概览 | 总量、启用数、累计抽出、推送目标数、推送计划、最近记录、高频条目、消息预览 |
+| 知识库管理 | 搜索分页、新增、编辑弹窗、启停、删除 |
+| 推送目标 | 添加/移除 UMO、平台识别、单目标测试发送 |
+| 插件设置 | 管理员、推送开关、时间、时区、去重、消息样式 |
+
+页面通过 `window.AstrBotPluginView` bridge 调用插件 Web API，接口路径为 `/astrbot_plugin_gal_trivia/*`。
+
+## 数据
+
+- 运行数据：`data/plugin_data/astrbot_plugin_gal_trivia/gal_trivia_data.json`
+- 状态数据：`data/plugin_data/astrbot_plugin_gal_trivia/gal_trivia_state.json`
+- 仓库内 `gal_trivia_data.json` 是初始种子数据（255 条，编号 1–255），仅用于首次迁移。
+
+写入采用临时文件 + `os.replace` 原子替换，并用 `asyncio.Lock` 串行化变更。
+
+## 更新日志
+
+见 [CHANGELOG.md](CHANGELOG.md)。AstrBot 插件详情页会直接读取该文件展示更新日志。
+
+## 许可
+
+AGPL-3.0，见 [LICENSE](LICENSE)。

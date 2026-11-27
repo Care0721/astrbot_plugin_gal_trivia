@@ -1,0 +1,45 @@
+{
+  "admin_ids": {
+    "description": "管理员用户 ID 列表",
+    "type": "list",
+    "default": ["3524815759"],
+    "hint": "填入 QQ 号或平台用户 ID。也可由 AstrBot 自身的管理员权限识别。"
+  },
+  "push_enabled": {
+    "description": "启用每日定时推送",
+    "type": "bool",
+    "default": false,
+    "hint": "开启后按 push_time 向 push_targets 中的会话推送。"
+  },
+  "push_time": {
+    "description": "每日推送时间",
+    "type": "string",
+    "default": "08:00",
+    "hint": "24 小时制，格式 HH:MM。"
+  },
+  "push_timezone": {
+    "description": "推送时区",
+    "type": "string",
+    "default": "Asia/Shanghai",
+    "options": ["Asia/Shanghai", "UTC", "Asia/Tokyo", "America/New_York"],
+    "hint": "使用 IANA 时区名。"
+  },
+  "push_targets": {
+    "description": "推送目标会话 UMO",
+    "type": "list",
+    "default": [],
+    "hint": "通常由 /gal_push_here 自动写入；也可在 WebUI 的“推送目标”页手动添加。"
+  },
+  "avoid_repeat": {
+    "description": "避免连续抽到同一条",
+    "type": "bool",
+    "default": true
+  },
+  "reply_style": {
+    "description": "消息排版样式",
+    "type": "string",
+    "default": "classic",
+    "options": ["classic", "compact"],
+    "hint": "classic 带边框标题，compact 更紧凑。"
+  }
+}

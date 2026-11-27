@@ -1,0 +1,32 @@
+:root {
+  --ab-text: var(--astrbot-color-text, #1f2328);
+  --ab-sub: var(--astrbot-color-text-secondary, #6b7280);
+  --ab-surface: var(--astrbot-color-surface, #ffffff);
+  --ab-bg: var(--astrbot-color-background, #f6f7f9);
+  --ab-border: var(--astrbot-color-border, #e5e7eb);
+  --ab-primary: var(--astrbot-color-primary, #4f46e5);
+  --ab-on-primary: var(--astrbot-color-on-primary, #ffffff);
+  --ab-error: var(--astrbot-color-error, #dc2626);
+}
+* { box-sizing: border-box; }
+body { margin: 0; padding: 20px; color: var(--ab-text); background: var(--ab-bg); font: 14px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+.page { max-width: 760px; margin: 0 auto; }
+.page-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+h1 { font-size: 22px; font-weight: 600; margin: 0; }
+h2 { font-size: 15px; font-weight: 600; margin: 0 0 14px; }
+.sub { color: var(--ab-sub); margin: 4px 0 0; font-size: 13px; }
+.card { background: var(--ab-surface); border: 1px solid var(--ab-border); border-radius: 12px; padding: 16px; margin-bottom: 14px; }
+.banner, .ok { padding: 10px 14px; border-radius: 8px; margin-bottom: 14px; border: 1px solid var(--ab-error); color: var(--ab-error); background: var(--ab-surface); }
+.ok { border-color: var(--ab-primary); color: var(--ab-primary); }
+.field { display: block; margin-bottom: 14px; font-size: 13px; }
+.field > span { display: block; margin-bottom: 6px; }
+.field small { display: block; color: var(--ab-sub); margin-top: 4px; }
+.field.inline { display: flex; align-items: center; gap: 8px; }
+.field.inline > span { margin: 0; }
+textarea, input, select { border: 1px solid var(--ab-border); border-radius: 8px; padding: 8px 10px; background: var(--ab-bg); color: var(--ab-text); font: inherit; }
+textarea { width: 100%; resize: vertical; }
+input[type="checkbox"] { width: 16px; height: 16px; }
+.form-grid { display: flex; gap: 14px; flex-wrap: wrap; }
+.form-grid .field { flex: 1 1 200px; }
+.btn { border: 1px solid transparent; background: var(--ab-primary); color: var(--ab-on-primary); border-radius: 8px; padding: 8px 16px; cursor: pointer; font-size: 13px; }
+.preview { white-space: pre-wrap; word-break: break-word; background: var(--ab-bg); border: 1px solid var(--ab-border); border-radius: 8px; padding: 12px; font: 12px/1.7 ui-monospace, SFMono-Regular, Consolas, monospace; min-height: 110px; margin: 0; }
