@@ -1,8 +1,8 @@
 name: astrbot_plugin_gal_trivia
 display_name: Galgame 冷知识
-desc: 137 条经事实核验的 Galgame 知识，支持 OneBot 与 QQ 官方机器人，带 WebUI 管理面板与每日推送
-short_desc: 137 条经核验的 Galgame 知识，跨平台定时推送
-version: v2.0.1
+desc: 437 条带出处的 Galgame 趣闻冷知识，支持 OneBot 与 QQ 官方机器人，带 WebUI 管理面板与每日推送
+short_desc: 437 条带出处的 Galgame 趣闻，跨平台定时推送
+version: v2.1.0
 author: Care
 repo: https://github.com/Care0721/astrbot_plugin_gal_trivia
 category: entertainment

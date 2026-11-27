@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from typing import Any
 
 LINE = "━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
@@ -11,23 +12,38 @@ def _source(item: dict[str, Any]) -> str:
     return str(item.get("source") or "未标注")
 
 
+def _source_parts(item: dict[str, Any]) -> tuple[str, str]:
+    """把「标签 · URL」拆成两行，消息里出处清晰但不挤。"""
+    text = _source(item)
+    matched = re.search(r"\s·\s(https?://\S+)", text)
+    if matched:
+        return text[: matched.start()].strip() or "出处", matched.group(1)
+    return text, ""
+
+
+def _source_lines(item: dict[str, Any]) -> str:
+    label, url = _source_parts(item)
+    return f"出处  {label}" + (f"\n来源  {url}" if url else "")
+
+
 def render_trivia(item: dict[str, Any], style: str = "classic", title: str = "Galgame 冷知识") -> str:
     content = str(item.get("content") or "").strip()
     item_id = int(item.get("id", 0))
     count = int(item.get("push_count", 0) or 0)
+    source_lines = _source_lines(item)
     if style == "compact":
         return (
             f"[{title} #{item_id:03d}]\n"
             f"{content}\n"
-            f"出处 {_source(item)} · 已抽出 {count} 次\n"
-            "/gal 再来一条"
+            f"{source_lines}\n"
+            f"已抽出 {count} 次  ·  /gal 再来一条"
         )
     return (
         f"┏━━ {title} ━━━━━━━━━━━━━\n"
         f"┃ {content}\n"
         f"┗{LINE}\n"
         f"\n"
-        f"出处  {_source(item)}\n"
+        f"{source_lines}\n"
         f"编号  #{item_id:03d}  ·  已抽出 {count} 次\n"
         f"\n"
         f"/gal 再来一条  ·  /gal today 查看今日"
@@ -47,7 +63,7 @@ def added(item: dict[str, Any]) -> str:
     return (
         f"┏━━ 添加成功 ━━━━━━━━━━━━━\n"
         f"┃ 编号  #{int(item.get('id', 0)):03d}\n"
-        f"┃ 出处  {_source(item)}\n"
+        f"┃ 出处  {_source_parts(item)[0]}\n"
         f"┗{LINE}\n"
         f"\n{str(item.get('content') or '')}\n\n/gal 查看效果"
     )

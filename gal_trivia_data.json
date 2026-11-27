@@ -1,962 +1,3499 @@
 {
-  "version": 2,
+  "version": 3,
   "trivia": [
     {
       "id": 1,
       "content": "《团子大家族》由麻枝准词曲、茶太演唱，是《CLANNAD》的片尾曲；古河渚的声优是中原麻衣。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·团子大家族 · https://baike.baidu.com/item/%E5%9B%A2%E5%AD%90%E5%A4%A7%E5%AE%B6%E6%97%8F/2188040",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 2,
       "content": "《白色相簿2》由Leaf于2011年发售，剧本由丸户史明执笔。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·白色相簿2 · https://baike.baidu.com/item/白色相簿2/8647515",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 3,
       "content": "2004年同人版《Fate/stay night》使用改造版吉里吉里/KAG；其原型《Fate/Prototype》是奈须蘑菇学生时代的未发表小说。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·Fate/stay night · https://baike.baidu.com/item/fate/stay%20night/35179",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 8,
       "content": "2018年Valve开放成人内容DLC后，《NEKOPARA》才在Steam上架18+内容。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "Steam 官方新闻·NEKOPARA 18+ DLC · https://store.steampowered.com/news/app/420110/view/4042499938193031027",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 11,
       "content": "《Ever17》以“玩家即主人公”的叙事诡计和双视角结构著称，2002年由KID发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·Ever17 · https://baike.baidu.com/item/Ever17%20-the%20out%20of%20infinity-/63379736",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 12,
       "content": "《秋之回忆》系列2001年引入中国时使用译名《秋之回忆》，2018年官方统一改名为《告别回忆》。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "3DM 报道·秋之回忆系列更名告别回忆 · http://baijiahao.baidu.com/s?id=1604571700211355452&wfr=spider&for=pc",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 13,
       "content": "《千恋*万花》是柚子社2016年发售的十周年作，以穗织町的神刀传说为舞台。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·千恋*万花 · https://baike.baidu.com/item/%E5%8D%83%E6%81%8B*%E4%B8%87%E8%8A%B1/19447437",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 15,
       "content": "神岸明是《To Heart》初代女主角兼男主的青梅竹马；《To Heart2》的女主角是小牧爱佳。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·神岸明 · https://baike.baidu.com/item/神岸明/10263035",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 16,
       "content": "《寒蝉鸣泣之时》最初是龙骑士07为了练习同人创作而写的故事，结果意外爆红，成为“同人三大奇迹”之一。",
-      "source": "龙骑士07访谈",
+      "source": "百家号·龙骑士07与同人三大奇迹 · http://baijiahao.baidu.com/s?id=1655244902969273395&wfr=spider&for=pc",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 17,
       "content": "“Nice Boat”源自2007年《School Days》动画最终话因现实凶案临时改播游艇风景片，观众在游艇镜头下刷屏得名。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·nice boat · https://baike.baidu.com/item/nice%20boat/7959741",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 19,
       "content": "《星空列车与白的旅行》由しらたまこ开发、さかき傘编剧，2020年发售，舞台与《银河铁道之夜》呼应。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·星空列车与白的旅行 · https://baike.baidu.com/item/%E6%98%9F%E7%A9%BA%E5%88%97%E8%BD%A6%E4%B8%8E%E7%99%BD%E7%9A%84%E6%97%85%E8%A1%8C/56199276",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 24,
       "content": "《ATRI -My Dear Moments-》中的ATRI是仿生少女角色的名字，故事发生在海边小镇。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·ATRI -My Dear Moments- · https://baike.baidu.com/item/ATRI%20-My%20Dear%20Moments-/24229590",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 27,
       "content": "《樱花萌放》日文原名为《さくら、もゆ。》，由FAVORITE开发发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·樱花、萌放。 · https://baike.baidu.com/item/%E6%A8%B1%E8%8A%B1%E3%80%81%E8%90%8C%E6%94%BE%E3%80%82/62008794",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 28,
       "content": "《水仙》由Stage Nana开发、片冈智主笔，2005年发售，以7F病房患者的临终旅程为主题。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·绝望的回忆：水仙 · https://baike.baidu.com/item/%E7%BB%9D%E6%9C%9B%E7%9A%84%E5%9B%9E%E5%BF%86%EF%BC%9A%E6%B0%B4%E4%BB%99/5282516",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 34,
       "content": "《H2O -Footprints in the Sand-》的副标题“沙中足迹”引用自基督教诗歌《Footprints》，暗示主角被“背负”着前行。",
-      "source": "枕社剧本解析",
+      "source": "百度百科·H2O 赤砂印记 · https://baike.baidu.com/item/H2O%20赤砂印记/17021792",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 38,
       "content": "《eden*》是minori于2009年发售的全年龄恋爱冒险作品，以末日为背景，采用无选项的单线叙事。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·eden* · https://baike.baidu.com/item/eden*/9227015",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 55,
       "content": "《牛顿与苹果树》由Laplacian于2017年发售，女版牛顿是本作的核心噱头。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·牛顿与苹果树 · https://baike.baidu.com/item/%E7%89%9B%E9%A1%BF%E4%B8%8E%E8%8B%B9%E6%9E%9C%E6%A0%91/20439161",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 56,
       "content": "《Muv-Luv Alternative》是âge于2006年发售的《Muv-Luv》系列第三部。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "英文维基百科 · https://en.wikipedia.org/wiki/Muv-Luv",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 57,
       "content": "《Fate/hollow ataraxia》是TYPE-MOON于2005年发售的《Fate/stay night》Fan Disc。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "英文维基百科 · https://en.wikipedia.org/wiki/Fate/hollow_ataraxia",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 58,
       "content": "《届かない恋》在剧情中由冬马和纱作曲、春希作词、雪菜演唱，是《白色相簿2》的核心歌曲。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E4%BC%A0%E8%BE%BE%E4%B8%8D%E5%88%B0%E7%9A%84%E7%88%B1%E6%81%8B/12018928",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 59,
       "content": "《命运石之门》中世界线变动率通过“分歧计”显示，装置以辉光管呈现数值。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/命运石之门",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 60,
       "content": "《团子大家族》由麻枝准词曲、茶太演唱，旋律源自《渚》。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%9B%A2%E5%AD%90%E5%A4%A7%E5%AE%B6%E6%97%8F/2188040",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 61,
       "content": "春日野穹是《缘之空》的女主角、悠的孪生妹妹，CV为田口宏子。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/缘之空",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 62,
       "content": "《沙耶之歌》是Nitro+于2003年发售的恐怖视觉小说，由虚渊玄编剧。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "英文维基百科 · https://en.wikipedia.org/wiki/Saya_no_Uta",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 63,
       "content": "《千恋*万花》是柚子社2016年发售的十周年纪念作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%8D%83%E6%81%8B*%E4%B8%87%E8%8A%B1/19447437",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 64,
       "content": "《Ever17》由KID于2002年发售，打越钢太郎负责企划原案与剧本，以叙事诡计著称。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/Ever17",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 65,
       "content": "稻穗信是《秋之回忆》系列中唯一全系列登场的角色，自称“地下男主角”，CV间岛淳司。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%A8%BB%E7%A9%97%E4%BF%A1/9759942",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 66,
       "content": "《兰斯10：决战》是ALICESOFT的《兰斯》系列最终作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%85%B0%E6%96%AF%EF%BC%9A%E5%86%B3%E6%88%98/54128534",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 67,
       "content": "《To Heart2》是Leaf于2004年发售的作品，小牧爱佳由力丸乃梨子配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%B0%8F%E7%89%A7%E7%88%B1%E4%BD%B3/9700080",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 68,
       "content": "《寒蝉鸣泣之时》出题篇包括鬼隐、绵流、祟杀、暇溃，均由龙骑士07创作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%AF%92%E8%9D%89%E9%B8%A3%E6%B3%A3%E4%B9%8B%E6%97%B6/61922",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 69,
       "content": "《School Days》是0verflow于2005年发售的恋爱冒险游戏，“鲜血的结末”是其著名结局。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/日在校园/49144",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 70,
       "content": "凯伊姆·阿斯托利亚是《秽翼的尤斯蒂娅》男主，童年在大崩落中失去亲人后沦落底层。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%87%AF%E4%BC%8A%E5%A7%86%C2%B7%E9%98%BF%E6%96%AF%E6%89%98%E5%88%A9%E4%BA%9A/15908769",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 71,
       "content": "《星空列车与白的旅行》由しらたまこ开发、さかき傘编剧，2020年发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%98%9F%E7%A9%BA%E5%88%97%E8%BD%A6%E4%B8%8E%E7%99%BD%E7%9A%84%E6%97%85%E8%A1%8C/56199276",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 72,
       "content": "《Rewrite》小鸟线脚本由田中ロミオ执笔，龙骑士07负责露西娅线。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/Rewrite/5654",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 73,
       "content": "《ISLAND》由Frontwing于2016年发售，御原凛音由田村由香里配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%BE%A1%E5%8E%9F%E5%87%9B%E9%9F%B3/22303557",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 74,
       "content": "《Summer Pockets》由Key于2018年发售，鸣濑白羽是女主角之一。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/鸟白岛/23556595",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 75,
       "content": "《ATRI》TV动画于2024年7月开播，由TROYCA制作；游戏于2020年发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/ATRI%20-My%20Dear%20Moments-/62024179",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 76,
       "content": "《苍之彼方的四重奏》由sprite发售，以“飞行竞技”为主题，仓科明日香为女主角。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/苍之彼方的四重奏/16028797",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 77,
       "content": "《近月少女的礼仪》主人公大藏游星为学习服装设计而女装潜入菲利亚女学院，化名小仓朝日。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E8%BF%91%E6%9C%88%E5%B0%91%E5%A5%B3%E7%9A%84%E7%A4%BC%E4%BB%AA/4960100",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 78,
       "content": "《樱花，萌放。》由FAVORITE开发，杏藤千和是核心角色。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/樱花、萌放。/62008794",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 79,
       "content": "《水仙》由Stage Nana开发、片冈智主笔，2005年发售，讲述7F病房患者的临终旅程。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%BB%9D%E6%9C%9B%E7%9A%84%E5%9B%9E%E5%BF%86%EF%BC%9A%E6%B0%B4%E4%BB%99/5282516",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 80,
       "content": "《海市蜃楼之馆》由Novectacle开发，外传《A Requiem for Innocence》于2018年发行。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "Steam 商店 · https://store.steampowered.com/app/804700/The_House_in_Fata_Morgana_A_Requiem_for_Innocence/",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 81,
       "content": "《交响乐之雨》2004年由工画堂发售，以虚构乐器“符德鲁琴”演奏系统为核心，音乐由冈崎律子制作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E4%BA%A4%E5%93%8D%E4%B9%90%E4%B9%8B%E9%9B%A8/2329557",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 82,
       "content": "《壳之少女》是Innocent Grey于2008年发售的推理视觉小说，原画杉菜水姬。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/壳之少女/4078718",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 83,
       "content": "水上由岐是《美好的每一天～不连续存在～》角色，CV川岛梨乃；《天使的日曜日》是minori《悠久之翼》外传。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%B0%B4%E4%B8%8A%E7%94%B1%E5%B2%90/7383784",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 84,
       "content": "《想要传达给你的爱恋》由Us:track于2015年发售，新岛夕编剧。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%83%B3%E8%A6%81%E4%BC%A0%E8%BE%BE%E7%BB%99%E4%BD%A0%E7%9A%84%E7%88%B1%E6%81%8B/20404195",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 85,
       "content": "《H2O -Footprints in the Sand-》是枕社2006年发售的视觉小说。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/H2O%20%E8%B5%A4%E7%A0%82%E5%8D%B0%E8%AE%B0/17021792",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 86,
       "content": "《BALDR SKY》是戯画发售的科幻动作视觉小说，水无月空为女主角。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/BALDR%20SKY/3558594",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 87,
       "content": "《晓之护卫》是しゃんぐりら发售的喜剧视觉小说，二阶堂丽为登场角色。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%99%93%E4%B9%8B%E6%8A%A4%E5%8D%AB/367273",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 88,
       "content": "《黄昏的禁忌之药》由あっぷりけ发售，属于其“黄昏”系列。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E9%BB%84%E6%98%8F%E7%9A%84%E7%A6%81%E5%BF%8C%E4%B9%8B%E8%8D%AF/5479719",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 89,
       "content": "《eden*》是minori于2009年发售的全年龄恋爱冒险作品，以末日为背景。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/eden*/9227015",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 90,
       "content": "《少女领域》是Palette发售的女装题材作品，大垣ひなた为角色。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/少女领域/19748661",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 91,
-      "content": "《五彩斑斓的世界》是FAVORITE于2012年发售的恋爱冒险游戏。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "content": "《五彩斑斓的世界》由FAVORITE于2011年7月29日发售，港口小镇风津之滨的旧挂钟是通往奇幻世界的入口。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E4%BA%94%E5%BD%A9%E6%96%91%E6%96%93%E7%9A%84%E4%B8%96%E7%95%8C/10015340",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 92,
       "content": "《CROSS†CHANNEL》由Flying Shine发售，田中ロミオ编剧，黑须太一为主人公。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/CROSS†CHANNEL/23554324",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 94,
       "content": "《传颂之物》人设由甘露树负责，舞台为充满兽耳民族的架空世界，参考阿伊努文化。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "Bilibili 番组 · https://www.bilibili.com/bangumi/media/md1388",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 95,
       "content": "《大图书馆的牧羊人》以汐美学园图书馆为舞台，讲述笕京太郎追寻神秘“牧羊人”的故事。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%A4%A7%E5%9B%BE%E4%B9%A6%E9%A6%86%E7%9A%84%E7%89%A7%E7%BE%8A%E4%BA%BA/10078988",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 97,
       "content": "《向日葵的教会与漫长的暑假》由枕社于2013年发售，讲述回到故乡面对教会拆迁危机的故事。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%90%91%E6%97%A5%E8%91%B5%E7%9A%84%E6%95%99%E4%BC%9A%E4%B8%8E%E6%BC%AB%E9%95%BF%E7%9A%84%E6%9A%91%E5%81%87/68317231",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 98,
       "content": "《茂伸奇谈》由Lose于2012年发售，讲述泽井透为拯救妹妹夏叶展开行动。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/茂伸奇谈/23291439",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 99,
       "content": "《PARQUET》是柚子社于2021年发售的作品。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/PARQUET/58127577",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 100,
       "content": "《サクラノ詩》由枕社（ケロQ）发售，是其代表作品之一。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%A8%B1%E4%B9%8B%E8%AF%97%20-%E4%BA%8E%E6%A8%B1%E4%B9%8B%E6%A3%AE%E4%B8%8A%E9%A3%9E%E8%88%9E-/68213884",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 101,
       "content": "《素晴日》由ケロQ于2010年发售，包含多视角章节结构。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%BE%8E%E5%A5%BD%E7%9A%84%E6%AF%8F%E4%B8%80%E5%A4%A9%EF%BD%9E%E4%B8%8D%E8%BF%9E%E7%BB%AD%E5%AD%98%E5%9C%A8%EF%BD%9E/62900253",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 102,
       "content": "《茂伸奇谈》以信仰人妖共存的茂伸村为舞台。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "游研社 · https://www.yystv.cn/g/3247",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 103,
       "content": "《Kud Wafter》是Key于2010年发售的《Little Busters!》外传，能美库特莉亚芙卡为女主角。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/Kud%20Wafter/10196164",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 104,
       "content": "《魔女恋爱日记》由Qoobrand于2014年发售，2019年推出Steam英文版。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E9%AD%94%E5%A5%B3%E6%81%8B%E7%88%B1%E6%97%A5%E8%AE%B0/13979004",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 105,
-      "content": "《七色轮回》由Lump of Sugar发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "content": "《七色轮回》由Silky's Plus WASABI于2014年发售，与《异想魅惑》共享世界观。",
+      "source": "游侠网报道 · https://www.ali213.net/news/html/2019-3/412925.html",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 106,
       "content": "《牛顿与苹果树》是Laplacian第二作，2017年发售，以17世纪剑桥为背景，“牛顿”为少女角色。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%89%9B%E9%A1%BF%E4%B8%8E%E8%8B%B9%E6%9E%9C%E6%A0%91/20439161",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 108,
       "content": "9-nine- 系列首作由Palette于2017年发售，讲述新海翔与九条都寻找圣遗物的故事。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/9-nine-九次九日九重色/23549763",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 109,
       "content": "《Riddle Joker》是柚子社第10作，2018年发售，七海由くすはらゆい配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/RIDDLE%20JOKER/22246060",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 110,
       "content": "《千之刃涛、桃花染之皇姬》是August于2016年发售的第12作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%8D%83%E4%B9%8B%E5%88%83%E6%B6%9B%E3%80%81%E6%A1%83%E8%8A%B1%E6%9F%93%E4%B9%8B%E7%9A%87%E5%A7%AC/17353175",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 111,
       "content": "《苍之彼方的四重奏》中仓科明日香由福圆美里（PC名义泽田夏）配音，竞技风格为All Rounder。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E4%BB%93%E7%A7%91%E6%98%8E%E6%97%A5%E9%A6%99/16040770",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 112,
       "content": "《花咲工作了！》中主角花咲游真意外成为“幽灵部”部长，与不知火祈等少女展开校园故事。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E8%8A%B1%E5%92%B2workspring/17928899",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 113,
       "content": "雪雪银发赤瞳，每年冬季现身月之咲镇，春天如融雪般消失。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E9%9B%AA%E9%9B%AA/68138421",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 114,
       "content": "《LUNARiA》是Key于2021年发售的Kinetic Novel，剧本由松山刚执笔。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/LUNARiA%20-Virtualized%20Moonchild-/59375738",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 115,
       "content": "《SPPL》是minori于2012年发售的全年龄作品。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/Spring%20Has%20Come!/15272046",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 116,
       "content": "《突然*恋人》由SMEE开发，是品牌十周年纪念作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "微博（游侠网） · https://weibo.com/1893905030/Oaz3Zz4cg",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 117,
       "content": "《在这苍穹展翅》是PULLTOP于2012年发售的十周年作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%9C%A8%E8%BF%99%E8%8B%8D%E7%A9%B9%E5%B1%95%E7%BF%85/4791477",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 118,
       "content": "《仰望夜空星辰》是PULLTOP于2015年发售的天文题材作品。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E4%BB%B0%E6%9C%9B%E5%A4%9C%E7%A9%BA%E7%9A%84%E6%98%9F%E8%BE%B0/20823354",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 119,
       "content": "《永不落幕的前奏诗》由minori于2015年发售，主角为宫坂终与姬野永远。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/永不落幕的前奏诗/18119498",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 120,
       "content": "《少女骑士物语》由Ricotta于2011年发售，主题是马上长矛比武。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%B0%91%E5%A5%B3%E9%AA%91%E5%A3%AB%E7%89%A9%E8%AF%AD/43827",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 121,
       "content": "《恋爱与选举与巧克力》是sprite于2010年发售的处女作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%81%8B%E7%88%B1%E4%B8%8E%E9%80%89%E4%B8%BE%E4%B8%8E%E5%B7%A7%E5%85%8B%E5%8A%9B/37096",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 122,
       "content": "《现在就想告诉哥哥》是fairys于2012年发售的全年龄作品，步梦为男扮女装角色。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%8E%B0%E5%9C%A8%E5%B0%B1%E6%83%B3%E5%91%8A%E8%AF%89%E5%93%A5%E5%93%A5/12692585",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 124,
       "content": "《任性HighSpec》中男主鸣海幸树隐藏漫画家身份，学生会长鹿苑寺香织子其实是他的作画担当。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E4%BB%BB%E6%80%A7HighSpec/18386886",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 125,
       "content": "《与你相恋的恋爱Recette》由UNiSONSHIFT开发，2017年发售，以甜点料理为题材。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E4%B8%8E%E4%BD%A0%E7%9B%B8%E6%81%8B%E7%9A%84%E6%81%8B%E7%88%B1Recette/24414986",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 126,
       "content": "《纯白交响曲》是Palette于2009年发售的第九作，和泉つばす负责原画。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%BA%AF%E7%99%BD%E4%BA%A4%E5%93%8D%E6%9B%B2/27743",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 127,
       "content": "《恋花绽放樱飞时》是Palette于2014年发售的作品，浅叶小奈美由深田爱衣配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/恋花绽放樱飞时/6399951",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 131,
       "content": "《猫娘乐园》由NEKO WORKs开发，改编自画师Sayori的原作，采用Live2D技术。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%8C%AB%E5%A8%98%E4%B9%90%E5%9B%AD/22787719",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 132,
       "content": "《三色绘恋》中江城六十八中原型为武汉六十八中，游戏多处取景武汉，但并非全部背景为实景。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "Bilibili · https://www.bilibili.com/read/mobile?id=24829514",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 133,
       "content": "《泡沫冬景》由Nekoday开发，古落与片冈智编剧，故事发生在80年代日本。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%B3%A1%E6%B2%AB%E5%86%AC%E6%99%AF/23700271",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 134,
       "content": "《鸢之歌》由风域工作室开发，是一款末日生存题材国产视觉小说，2021年正式登陆Steam。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E9%B8%A2%E4%B9%8B%E6%AD%8C/55887310",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 135,
       "content": "《海沙风云》由红茶Games开发，2021年发售，是国内首款全程粤语配音的AVG。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%B5%B7%E6%B2%99%E9%A3%8E%E4%BA%91/24415106",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 136,
       "content": "《隐形守护者》虽然偏互动影像，但其Galgame式的选项分支设计影响了很多国产AVG。",
-      "source": "New One Studio 访谈",
+      "source": "百度百科 · https://baike.baidu.com/item/隐形守护者/23262361",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 137,
       "content": "《恋爱绮谭》由Never Knows Best开发，2020年在Steam首发。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%81%8B%E7%88%B1%E7%BB%AE%E8%B0%AD/56011989",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 139,
       "content": "《喵爷》本体是黑猫，由柳知萧配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%96%B5%E7%88%B7/59338767",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 140,
       "content": "《双花》的昼/夜双形态均由Hanser配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%8F%8C%E8%8A%B1/58822177",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 141,
       "content": "《WILL：美好世界》由王妙一设计，玩家扮演“神”调整文字顺序改写命运。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/WILL%EF%BC%9A%E7%BE%8E%E5%A5%BD%E4%B8%96%E7%95%8C/21515840",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 142,
       "content": "《猫娘乐园》由NEKO WORKs开发，原型来自Sayori的同人创作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%8C%AB%E5%A8%98%E4%B9%90%E5%9B%AD/22787719",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 143,
       "content": "《星光咖啡馆与死神之蝶》是柚子社2019年发售的作品，明月栞那由麻仓亚恋配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%98%9F%E5%85%89%E5%92%96%E5%95%A1%E9%A6%86%E4%B8%8E%E6%AD%BB%E7%A5%9E%E4%B9%8B%E8%9D%B6/23749507",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 144,
       "content": "《苍之彼方的四重奏》中鸢泽美咲PC版CV绀野由梨，移植版与动画由浅仓杏美配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/鸢泽美咲/16040773",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 145,
       "content": "《ATRI -My Dear Moments-》由ANIPLEX.EXE企划，Front Wing与枕联合制作，2020年发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/ATRI%20-My%20Dear%20Moments-/24229590",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 146,
       "content": "《Summer Pockets》由Key于2018年发售，舞台是濑户内海的鸟白岛。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/鸟白岛/23556595",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 147,
       "content": "《Rewrite》由田中罗密欧、龙骑士07等编剧，2011年发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/Rewrite/5654",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 148,
       "content": "《ISLAND》由Frontwing于2016年发售，凛音由田村由香里配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%BE%A1%E5%8E%9F%E5%87%9B%E9%9F%B3/22303557",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 149,
       "content": "《千恋*万花》是柚子社十周年作，2016年发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E5%8D%83%E6%81%8B*%E4%B8%87%E8%8A%B1/19447437",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 150,
       "content": "《Riddle Joker》是柚子社第10作，2018年发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/RIDDLE%20JOKER/22246060",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 151,
       "content": "9-nine- 系列首作由Palette于2017年发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/9-nine-九次九日九重色/23549763",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 152,
       "content": "《纯白交响曲》是Palette于2009年发售的第九作。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%BA%AF%E7%99%BD%E4%BA%A4%E5%93%8D%E6%9B%B2/27743",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 153,
       "content": "《近月少女的礼仪》是Navel十周年作，2012年发售，大藏游星由中村绘里子配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E8%BF%91%E6%9C%88%E5%B0%91%E5%A5%B3%E7%9A%84%E7%A4%BC%E4%BB%AA/4960100",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 155,
       "content": "《想要传达给你的爱恋》由Us:track于2015年发售。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%83%B3%E8%A6%81%E4%BC%A0%E8%BE%BE%E7%BB%99%E4%BD%A0%E7%9A%84%E7%88%B1%E6%81%8B/20404195",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 156,
       "content": "《H2O》内置“Blindness Effect”系统，开启后画面转黑白以模拟失明男主视角。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·H2O 赤砂印记 · https://baike.baidu.com/item/H2O%20%E8%B5%A4%E7%A0%82%E5%8D%B0%E8%AE%B0/17021792",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 158,
       "content": "《樱之诗》是枕社2015年作品，SCA-自编剧，主角是绘画天才草薙直哉。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·樱之诗 · https://baike.baidu.com/item/%E6%A8%B1%E4%B9%8B%E8%AF%97%20-%E4%BA%8E%E6%A8%B1%E4%B9%8B%E6%A3%AE%E4%B8%8A%E9%A3%9E%E8%88%9E-/68213884",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 159,
       "content": "川岛梨乃为《美好的每一天》水上由岐配音，“终之空”是该作结局篇章之一。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·水上由岐 · https://baike.baidu.com/item/%E6%B0%B4%E4%B8%8A%E7%94%B1%E5%B2%90/7383784",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 163,
       "content": "《交响乐之雨》是工画堂2004年音乐AVG，音乐由冈崎律子担纲，朵鲁蒂尼妲由中原麻衣配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·交响乐之雨 · https://baike.baidu.com/item/%E4%BA%A4%E5%93%8D%E4%B9%90%E4%B9%8B%E9%9B%A8/2329557",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 166,
       "content": "FLOWERS是Innocent Grey百合推理系列，原画杉菜水姬、剧本志水はつみ。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·FLOWERS 夏篇 · https://baike.baidu.com/item/FLOWERS%20%E5%A4%8F%E7%AF%87/19448571",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 168,
       "content": "鉴纯夏是《Muv-Luv》女主角，CV田口宏子，绝招被称为“牛奶钻钻拳”。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·鉴纯夏 · https://baike.baidu.com/item/%E9%89%B4%E7%BA%AF%E5%A4%8F/7093545",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 169,
       "content": "冬马和纱CV生天目仁美，《届かない恋》是其角色歌。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·冬马和纱 · https://baike.baidu.com/item/%E5%86%AC%E9%A9%AC%E5%92%8C%E7%BA%B1/9302796",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 170,
       "content": "《团子大家族》由麻枝准词曲、茶太演唱，旋律源自古河渚BGM《渚》。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·团子大家族 · https://baike.baidu.com/item/%E5%9B%A2%E5%AD%90%E5%A4%A7%E5%AE%B6%E6%97%8F/2188040",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 173,
       "content": "春日野穹CV田口宏子，是男主春日野悠的孪生妹妹。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·春日野穹 · https://baike.baidu.com/item/%E6%98%A5%E6%97%A5%E9%87%8E%E7%A9%B9/1182526",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 174,
       "content": "《沙耶之歌》是Nitro+ 2003年虚渊玄编剧的恐怖视觉小说，2019年登陆Steam。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·沙耶之歌 · https://baike.baidu.com/item/%E6%B2%99%E8%80%B6%E4%B9%8B%E6%AD%8C/3543582",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 176,
       "content": "龙宫礼奈CV中原麻衣，“嘘だ！”是《寒蝉鸣泣之时》名台词。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·柴刀女 · https://baike.baidu.com/item/%E6%9F%B4%E5%88%80%E5%A5%B3/10856053",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 183,
       "content": "诗音是minori《eden*》女主，设定为约百岁的“Felix”、地球脱出计划核心。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·诗音 · https://baike.baidu.com/item/%E8%AF%97%E9%9F%B3/3694271",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 186,
       "content": "《在这苍穹展翅》是PULLTOP 2012年作品，讲述滑翔机社团，曾获萌系游戏大赏金赏。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·在这苍穹展翅 · https://baike.baidu.com/item/%E5%9C%A8%E8%BF%99%E8%8B%8D%E7%A9%B9%E5%B1%95%E7%BF%85/4791477",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 200,
       "content": "NEKOPARA是NEKO WORKs/Sayori的猫娘视觉小说，巧克力与香草是女仆猫娘姐妹。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·巧克力 · https://baike.baidu.com/item/%E5%B7%A7%E5%85%8B%E5%8A%9B/16521812",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 201,
       "content": "《三色绘恋》由HL-Galgame开发，2017年登陆Steam，以武汉为背景。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "新浪游戏·三色绘恋 · https://games.sina.com.cn/wm/2019-04-18/doc-ihvhiqax3658631.shtml",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 205,
       "content": "《恋爱绮谭~不存在的夏天~》由Never Knows Best开发，2020年Steam首发，顾韦与苏半夏调查都市传闻。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·恋爱绮谭~不存在的夏天~ · https://baike.baidu.com/item/%E6%81%8B%E7%88%B1%E7%BB%AE%E8%B0%AD~%E4%B8%8D%E5%AD%98%E5%9C%A8%E7%9A%84%E5%A4%8F%E5%A4%A9~/59761766",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 211,
       "content": "明月栞那自称死神，实际已在人间生活百余年，对现代家电一窍不通。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·明月栞那 · https://baike.baidu.com/item/%E6%98%8E%E6%9C%88%E6%A0%9E%E9%82%A3/23754768",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 212,
       "content": "鸢泽美咲PC版CV绀野由梨，移植版与动画由浅仓杏美配音，使用Fighter型飞行风格。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·鸢泽美咲 · https://baike.baidu.com/item/%E9%B8%A2%E6%B3%BD%E7%BE%8E%E5%92%B2/16040773",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 214,
       "content": "鸣濑白羽CV小原好美，因能预知自己溺亡的未来而自我封闭，喜欢西瓜冰。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·鸣濑白羽 · https://baike.baidu.com/item/%E9%B8%A3%E6%BF%91%E7%99%BD%E7%BE%BD/22461263",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 216,
       "content": "御原凛音CV田村由香里，自称“公主”，因神隐事件只在深夜出门。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·御原凛音 · https://baike.baidu.com/item/%E5%BE%A1%E5%8E%9F%E5%87%9B%E9%9F%B3/22303557",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 219,
       "content": "九条都持有银质发饰形态的圣遗物，异能名为“墨丘利之指”。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·九条都 · https://baike.baidu.com/item/%E4%B9%9D%E6%9D%A1%E9%83%BD/23299306",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 220,
       "content": "《纯白交响曲》中天羽结子是女主角天羽美羽的母亲，PC版由佐本二厘配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·天羽结子 · https://baike.baidu.com/item/%E5%A4%A9%E7%BE%BD%E7%BB%93%E5%AD%90/6426878",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 227,
       "content": "《素晴日》前身《终之空》由KeroQ于1999年8月27日发行初版，2020年底与《素晴日》一同再版。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·终之空 · https://baike.baidu.com/item/%E7%BB%88%E4%B9%8B%E7%A9%BA/16173545",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 235,
       "content": "《海市蜃楼之馆》中白发少女由能登麻美子配音，在不同年代以不同身份造访魔女之馆。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·白发少女 · https://baike.baidu.com/item/%E7%99%BD%E5%8F%91%E5%B0%91%E5%A5%B3/62737593",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 237,
       "content": "小木曾雪菜的声优是米泽圆，她也为《大图书馆的牧羊人》《苍之彼方的四重奏》配音。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·米泽圆 · https://baike.baidu.com/item/%E7%B1%B3%E6%B3%BD%E5%9C%86/4584559",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 238,
       "content": "古河渚的声优是中原麻衣，她同时也是《寒蝉鸣泣之时》龙宫礼奈的声优。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "豆瓣·中原麻衣 · https://www.douban.com/personage/27239110",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 239,
       "content": "“El Psy Kongroo”是《命运石之门》男主冈部伦太郎的自造口头禅。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·EL PSY KONGROO · https://baike.baidu.com/item/EL%20PSY%20KONGROO/62035646",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 243,
       "content": "“Nice Boat”源自2007年《School Days》动画最终话因现实凶案临时改播游艇风景片，观众刷屏得名。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·nice boat · https://baike.baidu.com/item/nice%20boat/7959741",
       "push_count": 0,
-      "enabled": true
+      "enabled": true,
+      "evidence": ""
     },
     {
       "id": 251,
       "content": "诗音是minori于2009年推出的《eden*》女主角，真实年龄约100岁，是地球脱出计划的中心人物。",
-      "source": "公开资料核验（详见 FACT_CHECK.md）",
+      "source": "百度百科·eden* · https://baike.baidu.com/item/eden*/9227015",
+      "push_count": 0,
+      "enabled": true,
+      "evidence": ""
+    },
+    {
+      "id": 256,
+      "content": "《AIR》刻意只留极少分支选项，麻枝准后来坦言后悔；有玩家嫌它“不像游戏”甚至无聊，可它当年却是日本卖得最好的PC游戏。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Air_(visual_novel)",
+      "evidence": "the development team opting to include very few choices to diverge the plot, which Maeda later regretted",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 257,
+      "content": "2001年3月麻枝准和铃木yuuichi发现，大众竟把《AIR》当成“治愈系”；两人很惊讶，说参与制作的人里没有一个这么觉得。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Air_(visual_novel)",
+      "evidence": "they were both surprised to find out that the Japanese public (in March 2001) felt Air to be a soothing game ... there was not one person who worked on Air who thought that",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 258,
+      "content": "《AIR》的标题直指“天空与翅膀”：传说中受诅咒的有翼少女被囚在神社、千年轮回，观铃正是她的转世之一。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Air_(visual_novel)",
+      "evidence": "The title of the game reflects the prominent themes of the air, skies, and use of wings throughout gameplay.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 259,
+      "content": "《Kanon》2006年动画埋了个音乐梗：用帕海贝尔《D大调卡农》当背景乐，呼应“Kanon”与“canon（卡农）”同音。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Kanon_(visual_novel)",
+      "evidence": "The 2006 anime plays on the association between Kanon and the musical term canon by using Pachelbel's Kanon D-dur, or Canon in D major, as a background piece",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 260,
+      "content": "铃木yuuichi称《Kanon》的成人场景非常独立，删掉也不影响故事；麻枝准说写时根本没把“繁衍”放在心上。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Kanon_(visual_novel)",
+      "evidence": "the sex scenes in Kanon are very self-contained, and can be easily removed without altering the story",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 261,
+      "content": "《Newtype USA》评《Kanon》：角色“吃到真正美味的东西时，才显得最美、最有生命感”——哪怕整体基调很阴郁。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Kanon_(visual_novel)",
+      "evidence": "it's when the characters are eating something really tasty that they seem most beautiful and alive",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 262,
+      "content": "PS2版《Kanon》发售前5天，能打印游戏画面的专用打印机Tapis MPR-505上市，《Kanon》是首发仅三款支持游戏之一。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Kanon_(visual_novel)",
+      "evidence": "Five days before the first PS2 release for Kanon, a PS2 printer called Tapis MPR-505 went on sale ... Kanon was one of the three games supported at launch",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 263,
+      "content": "奈须早期草稿里Saber是男的、士郎是戴眼镜的女孩；武内崇为迎合美少女游戏市场建议对调，才有了今天的亚瑟王。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/stay_night",
+      "evidence": "In Nasu's early drafts, Saber was originally a man, and Shirou was a girl with glasses.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 264,
+      "content": "《Fate/stay night》写到三分之一时奈须停笔十余年；2002年武内崇曾请虚渊玄接手前期剧本，老虚婉拒了。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/stay_night",
+      "evidence": "In 2002, Takeuchi suggested Gen Urobuchi, a well-known author of Nitroplus visual novels, to connect to the preliminary scenario of the game, but Urobuchi ultimately refused.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 265,
+      "content": "《Heaven's Feel》是“省钱凑出来”的：原打算把伊莉雅线和樱线拆成两部作品，因同时发两款成本太高，合并成第三路线。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/stay_night",
+      "evidence": "due to the high cost of releasing two products at once, the arcs of Illya and Sakura were partially combined, resulting in Heaven's Feel",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 266,
+      "content": "《Fate/stay night》三线主题各异：Fate是“理想中的自己”，UBW是“与理想挣扎”，HF则是“现实与理想的摩擦”。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/stay_night",
+      "evidence": "The first route, Fate, is 'oneself as an ideal', while the second, Unlimited Blade Works, is the 'struggling with oneself as an ideal'. The third and final one, Heaven's Feel, is 'the friction with real and ideal'.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 267,
+      "content": "《Fate/stay night》2004年首发是成人向PC游戏，直到2024年才靠Switch/Steam重制版第一次正式走出日本。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/stay_night",
+      "evidence": "It was initially released on January 30, 2004, for Windows PCs as an adult game ... marking the game's first release outside Japan",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 268,
+      "content": "《Fate/stay night》的OP动画交给老牌公司龙之子（Tatsunoko Productions）制作，和后来ufotable版气质迥异。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/stay_night",
+      "evidence": "The opening animations were produced by Tatsunoko Productions.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 269,
+      "content": "《Fate/Zero》第一卷2006年12月29日发售，是TYPE-MOON与Nitro+的合作产物——一部小说把型月和老虚两家串到了一起。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/Zero",
+      "evidence": "The first volume was released on December 29, 2006, as a collaboration between Type-Moon and fellow developer Nitroplus.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 270,
+      "content": "虚渊玄本打算《Fate/Zero》写到第四卷收尾；他说结尾最难写，想避开套路，最后还是按自己的风格收了场。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/Zero",
+      "evidence": "Urobuchi planned the series to end by its fourth volume. ... Urobuchi had difficulty ending the novels as he wanted to distance it from typical stories, but in the end decided to follow his own style.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 271,
+      "content": "奈须蘑菇2002年因病写不了《Fate/stay night》时，就预言虚渊玄“会写出有趣的故事”；后来写切嗣，他给了老虚完全自由。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/Zero",
+      "evidence": "had predicted that in 2002 while unable to work on Fate/stay night due to illness that he would write an interesting story ... Nasu decided to give Urobuchi complete freedom for Kiritsugu's characterization.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 272,
+      "content": "《Fate/Zero》的点子其实是虚渊玄主动提的，奈须采纳了他九成提案；连“Saber被吉尔伽美什和亚历山大训话”都让他印象深刻。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/Zero",
+      "evidence": "The idea of Fate/Zero was proposed by Urobuchi. Urobuchi explained that 90% of the proposals were accepted by Nasu.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 273,
+      "content": "爱丽丝菲尔这个角色，是专为让几乎不说话的切嗣和Saber能沟通而加出来的——她等于两人之间的翻译器。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/Zero",
+      "evidence": "As Kiritsugu's wife, Irisviel plays the role of facilitating communication between these two, who do not talk to each other.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 274,
+      "content": "切嗣与Saber的关系太黑暗，虚渊玄和奈须改了早期草稿，补上切嗣收养士郎一段，让原作里士郎和Saber的关系更连贯。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Fate/Zero",
+      "evidence": "led Urobuchi and Nasu to change some early drafts in the story, including the addition of Kiritsugu adopting Shirou",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 275,
+      "content": "《月姬》标题直译就是“月之公主（Moon Princess）”，2000年12月29日在Comiket 59首发，是型月从同人走向商业的起点。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Tsukihime",
+      "evidence": "Tsukihime (月姫; lit. 'Moon Princess') is a Japanese adult visual novel game created by Type-Moon, who first released it at the Winter Comiket in December 2000.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 276,
+      "content": "《月姬》最初的企划调性与成品完全相反，最后只剩一句宣传语存活：“能看见死亡线的杀人者与吸血鬼的咬合关系”。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Tsukihime",
+      "evidence": "The tone of the story was the complete opposite and only the tagline of 'a biting relationship between a murderer who can see death lines and a vampire' remained in the final version.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 277,
+      "content": "志贵能看见“死亡线”后头痛欲裂，是苍崎青子给了他一副屏蔽视线的眼镜——青子后来也成了《魔法使之夜》的主角。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Tsukihime",
+      "evidence": "Soon after he is given special glasses from Aoko Aozaki that block the sight of these lines.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 278,
+      "content": "《Melty Blood》是型月与同人社团French-Bread在2002年Comiket 63推出的格斗游戏，把《月姬》角色搬上了对战台。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Tsukihime",
+      "evidence": "Melty Blood is a PC dojin fighting game series developed by Type-Moon and French-Bread, originally released at Comiket 63 in 2002.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 279,
+      "content": "2021年《月姬 -A piece of blue glass moon-》重制版只重写了爱尔奎特与雪儿两线；奈须说前者是“复刻旧月姬”，后者才是全新。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Tsukihime",
+      "evidence": "Arcueid's route was written to be a reproduction of the old Tsukihime, while Ciel's route was written to be new.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 280,
+      "content": "《魔法使之夜》最初是奈须1996年冬天随手写的约400页小说，灵感来自《EVA》第一话；投稿屡屡落选，只在朋友间传阅。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Mahoutsukai_no_Yoru",
+      "evidence": "Nasu originally wrote Mahōtsukai no Yoru on the spur of the moment as a roughly 400-page novel in winter 1996.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 281,
+      "content": "武内崇提议把旧小说重制成游戏，好赶在型月下一个企划前推出——这才有了2012年的《魔法使之夜》。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Mahoutsukai_no_Yoru",
+      "evidence": "Takeuchi suggested remaking Mahōtsukai no Yoru so it could be released before their next planned project Girls' Work.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 282,
+      "content": "《魔法使之夜》是典型的“动态小说（kinetic novel）”：剧情线性、几乎没有选项，玩家基本就是一路读故事。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Mahoutsukai_no_Yoru",
+      "evidence": "The game is often regarded as a kinetic novel: the user experiences a linear plotline with little variation and few player choices.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 283,
+      "content": "设定上《魔法使之夜》发生在《月姬》多年前，讲的正是给志贵眼镜的苍崎青子的年轻时代。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Mahoutsukai_no_Yoru",
+      "evidence": "The game is a prequel to Tsukihime and explores the backstory of Shiki Tohno's master Aoko Aozaki.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 284,
+      "content": "《悠久之翼》的游戏OP动画居然是新海诚做的，长期与他合作的作曲家天门（Tenmon）也包办了本作大部分音乐。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Ef:_A_Fairy_Tale_of_the_Two",
+      "evidence": "The opening video for the game was animated by Makoto Shinkai, and a majority of the music was produced by Tenmon",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 285,
+      "content": "minori为《悠久之翼》砸了超过1亿日元，还大量使用多角度的2D动画，想做出“看电影”的体验。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Ef:_A_Fairy_Tale_of_the_Two",
+      "evidence": "It cost Minori over 100 million yen to produce the Ef series. ... Minori attempted to create a movie-like experience",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 286,
+      "content": "动画监督大沼心是自告奋勇接下《悠久之翼》的；为了从观众视角执导，他故意不读《后篇》剧本，编剧高山克彦倒读了。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Ef:_A_Fairy_Tale_of_the_Two",
+      "evidence": "directed by Shin Oonuma who volunteered for the job when it was offered ... Shin Oonuma himself never read it. However, Katsuhiko Takayama, who wrote the screenplay for the anime, had read the script.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 287,
+      "content": "《悠久之翼》标题“a fairy tale of the two”里的“two”，直到剧情最后才揭晓指的是雨宫优子与火村夕两人。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Ef:_A_Fairy_Tale_of_the_Two",
+      "evidence": "The meaning of the overall title Ef: A Fairy Tale of the Two is revealed to be in connection with Yuko and Yu.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 288,
+      "content": "《悠久之翼》的英文版是MangaGamer和民间翻译组No Name Losers合作完成的——粉丝翻译组直接转正。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Ef:_A_Fairy_Tale_of_the_Two",
+      "evidence": "MangaGamer had acquired the rights of the visual novel for a worldwide English release, in partnership with the translation group No Name Losers.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 289,
+      "content": "虚渊玄写《沙耶之歌》的灵感，来自他人生孤独时期读的洛夫克拉夫特小说——怪诞恐怖和“爱”就这么混在一起。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Saya_no_Uta",
+      "evidence": "The original plot was written by Gen Urobuchi, who took inspiration from reading Lovecraft novels during a lonely time in his life.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 290,
+      "content": "《沙耶之歌》2009年先有民间英文补丁，2013年JAST USA的官方英文版直接拿这个补丁的修订版来做。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Saya_no_Uta",
+      "evidence": "In 2009, an English fan translation patch was released. Later, in 2013, American company JAST USA officially published an English localization using a revised version of the fan translation",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 291,
+      "content": "虚渊玄说《魔法少女小圆》爆红后，《沙耶之歌》又卖了一轮，“赚的钱简直像出了款新作”。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Saya_no_Uta",
+      "evidence": "Urobuchi noted that the popularity of his later work Puella Magi Madoka Magica (2011) rekindled interest in Saya no Uta, so much so that Saya no Uta 'made at least as much money as if it's a new game'.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 292,
+      "content": "《Angel Beats!》是麻枝准的原创动画企划，不是游戏改编；2007年Aniplex一位Key粉丝制作人找上他时，Key刚做完《Little Busters!》。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Angel_Beats!",
+      "evidence": "Yōsuke Toba of Aniplex (himself a fan of Key's works) approached Maeda around October 2007 about collaborating to produce an original anime series.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 293,
+      "content": "《Angel Beats!》里SSS叫立华奏“天使”，结局才揭晓她的遗憾是没能感谢心脏捐献者——那人正是男主音无。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Angel_Beats!",
+      "evidence": "Kanade reveals that her regret was being unable to thank her heart's donor, Otonashi, for extending her life.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 294,
+      "content": "《命运石之门》的“D-Mail”全称是“DeLorean mail（德罗宁邮件）”，玩的是《回到未来》那辆时光车的梗。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "D-Mails (Dメール, D mēru; short for DeLorean mail)",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 295,
+      "content": "标题“Steins;Gate”其实没有特别含义，是拿德语“Stein（石头）”拼上爱因斯坦（Einstein）造出来的。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "The title 'Steins;Gate' had no specific meaning, being coined from the German word 'Stein' meaning stone, and tying in with famous physicist Albert Einstein.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 296,
+      "content": "制作人曾想让玩家用自己手机触发剧情，因担心撞上日本隐私法作罢；编剧写那些短信时吐槽“谁想出这系统的啊！”",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "he initially wanted to incorporate the player's own mobile phone into the system. However, the idea was abandoned due to concerns that it might clash with Japan's privacy laws. ... Hayashi stated that he hoped this would not be the case and recalled saying 'who thought of this system!'",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 297,
+      "content": "《命运石之门》开发口号是“99%科学，1%幻想”；它也是5pb与Nitro+继《Chaos;Head》之后的第二次联手。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "The game was created with the concept of '99% science and 1% fantasy' in mind. ... Steins;Gate is the second collaborative work between 5pb. and Nitroplus after Chaos;Head.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 298,
+      "content": "冈部最终抵达的“Steins Gate”世界线，分歧率定格在1.048596%；超过1%后分歧计输出怪值，伙伴们也不记得他。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "achieving the final divergence value of 1.048596%, which he dubs 'Steins Gate' ... none of Okabe's friends have any memories of him",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 299,
+      "content": "《命运石之门》公布前，5pb官网只挂了个“Project S;G”悬念页，2009年6月12日倒计时归零才揭晓正式名字。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "a teaser site was featured on 5pb.'s website that simply referred to the game as Project S;G ... On June 12, 2009, the countdown expired and the name Steins;Gate was revealed.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 300,
+      "content": "《Psycho-Pass》里槙岛圣护是“免罪体质”：犯罪系数永远很低，Dominator对他根本打不响——全剧最扎心的漏洞。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Psycho-Pass",
+      "evidence": "Makishima is Criminally Asymptomatic (免罪体質) – a person persistently assessed by the Sibyl System as having a low crime coefficient despite all actions and attitudes, thus protecting him from Dominator harm.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 301,
+      "content": "《Psycho-Pass》的Dominator必须先经西比拉系统批准才能开火；犯罪系数超过100才会被锁定追捕。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Psycho-Pass",
+      "evidence": "The gun-like weapon can only fire when approved by the Sibyl System and triggered by its owner. ... exceeds the accepted threshold (100), they are pursued",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 302,
+      "content": "《Psycho-Pass》立项初衷是Production I.G想接《攻壳机动队》《机动警察》的班；衍生Q版游戏还是Nitro+员工与I.G合做的。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Psycho-Pass",
+      "evidence": "Psycho-Pass originated from Production I.G.'s interest in making a successor to Mamoru Oshii's Ghost in the Shell and Patlabor ... Chimi Chara Psycho-Pass was developed by Nitroplus staffers in collaboration with Production I.G.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 303,
+      "content": "《Rewrite》左下角的齿轮刻度会随天王寺瑚太朗使用Rewrite能力而转动，某些场景结果取决于它转了多少。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Rewrite_(video_game)",
+      "evidence": "The dial moves forward whenever this ability is used, and the outcome of certain scenes is determined by how much the dial has moved.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 304,
+      "content": "《Rewrite》的Terra线里文字框一改常态铺满整屏——Key用这个视觉小心思强调“这才是真结局”。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Rewrite_(video_game)",
+      "evidence": "this is changed for the Terra scenario, where the text is overlaid across the entire screen.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 305,
+      "content": "《Rewrite》通关五位女主后才解锁“Moon”线，再通Moon才出“Terra”真结局；想看全得把游戏翻来覆去打很多遍。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Rewrite_(video_game)",
+      "evidence": "After the plot lines for these five heroines have been completed, an additional scenario called Moon is made available. Upon the completion of the Moon route, another scenario called Terra is made available",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 306,
+      "content": "柚子社前身是同人社团TEAM-EXODUS，六名创始人原为Visual Art's旗下Studio Mebius职员，曾参与《SNOW》制作后集体辞职。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "原是Visual Art's旗下Studio Mebius的职员，曾参与《SNOW》的制作，但后来因不明原因而辞职，并成立同人组织TEAM-EXODUS",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 307,
+      "content": "2005年12月30日，TEAM-EXODUS在Comic Market 69发售同人游戏《しょうよん！ コドモ☆ちゃれんじ》，之后才法人化创立柚子社。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "2005年12月30日，在C69发售同人游戏《しょうよん! コドモ☆ちゃれんじ》",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 308,
+      "content": "柚子社2006年注册成立，处女作《BRA-BAN! -The bonds of melody-》于同年7月28日发售，开启大阪社团的恋爱喜剧路线。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "2006年，柚子社注册成立。同年7月28日，发售处女作《BRA-BAN! -The bonds of melody-》",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 309,
+      "content": "柚子社第三作《夏空彼方》2008年发售，次年推出的《天神乱漫》转向“废萌”风格，与此前三作截然不同，成为品牌路线分水岭。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "次年，柚子社选择了路线—废萌美少女，推出了和之前3部作品风格截然不同的《天神乱漫LUCKY or UNLUCKY!?》",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 310,
+      "content": "柚子社第8作《魔女的夜宴》（サノバウィッチ）于2015年2月27日发售，是品牌走向海外市场的起点。",
+      "source": "VNDB · https://vndb.org/v16044",
+      "evidence": "2015-02-27 18+ Sanoba Witch - Package Edition",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 311,
+      "content": "《魔女的夜宴》Steam版新增语言对照功能，可同时显示英语和日语，玩家戏称这是一边玩游戏一边学外语。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "Steam版的《魔女的夜宴》新增了一个语言对照功能，可以同时显示英语和日语，一边玩游戏一边学外语",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 312,
+      "content": "柚子社十周年作《千恋*万花》全球销量突破100万份，是品牌首部达成百万销量的作品。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "《千恋＊万花》全球销量突破100万份",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 313,
+      "content": "《星光咖啡馆与死神之蝶》2019年12月20日发售，仅过11天便成为2019年美少女游戏销量冠军。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "只过了11天，《星光咖啡馆与死神之蝶》成为了2019年美少女游戏销量冠军",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 314,
+      "content": "《RIDDLE JOKER》在Getchu 2018美少女游戏大赏中拿下绘图部门与角色部门双第一，角色为在原七海。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "Getchu美少女游戏大赏2018“绘图部门”第一名；“角色部门”第一名（角色在原七海）",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 315,
+      "content": "柚子社第12作《天使☆嚣嚣 RE-BOOT!》2023年4月28日发售，天使少女白雪乃爱称男主是魔王转世。",
+      "source": "百度百科·天使☆嚣嚣 RE-BOOT! · https://baike.baidu.com/item/%E5%A4%A9%E4%BD%BF%E2%98%86%E5%9A%A3%E5%9A%A3%20RE-BOOT!/63155264",
+      "evidence": "谷风李空，我此行就是为了来找你。因为你——是魔王的转世",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 316,
+      "content": "《天使☆嚣嚣 RE-BOOT!》获美少女游戏大赏2023绘图、影片双第一，谷风天音拿下角色部门第一。",
+      "source": "百度百科·天使☆嚣嚣 RE-BOOT! · https://baike.baidu.com/item/%E5%A4%A9%E4%BD%BF%E2%98%86%E5%9A%A3%E5%9A%A3%20RE-BOOT!/63155264",
+      "evidence": "美少女游戏大赏2023 绘图部门第1名、音乐部门第2名、影片部门第1名、角色部门谷风天音第1名",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 317,
+      "content": "柚子社全年龄子品牌YUZUSOFTSOUR首作《PARQUET》2021年发售，是首发原生中文的作品。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "2021年子品牌YUZUSOFTSOUR发布首部全年龄游戏《PARQUET》，该作为首发原生中文作品",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 318,
+      "content": "2018年西日本暴雨灾害，柚子社捐款100万日元；此前熊本地震时也已捐出100万日元。",
+      "source": "百度百科·柚子社 · https://baike.baidu.com/item/%E6%9F%9A%E5%AD%90%E7%A4%BE/9007317",
+      "evidence": "柚子社在为熊本地震捐款100万之后，再次为西日本地区暴雨灾害受灾地捐款100万日元",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 319,
+      "content": "柚子社第13作《LimeLight Lemonade Jam》2025年9月26日发售，标题融合聚光灯、柠檬水与即兴演奏。",
+      "source": "百度文库·标题解析 · https://wenku.baidu.com/view/ebd09b6035126edb6f1aff00bed5b9f3f80f727a.html",
+      "evidence": "其标题巧妙地融合了“聚光灯”（Limelight）、“青春的酸甜滋味”（Lemonade）以及音乐即兴（Jam）",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 320,
+      "content": "August处女作《Binary pot》（バイナリィ・ポット）2002年2月22日发售，登陆PC、PS2与DC平台。",
+      "source": "百度百科·Binary pot · https://baike.baidu.com/item/Binary%20pot/1385541",
+      "evidence": "《Binary pot》是由日本PC游戏公司AUGUST于2002年2月22日发行的18禁恋爱冒险游戏，登陆平台包括PC、PS2、DC",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 321,
+      "content": "《夜明前的琉璃色》原名「夜明け前より瑠璃色な」，其中「より」意为“比……更”，直译应是《更胜夜明前的琉璃色》。",
+      "source": "CSDN博客·译名辨析 · https://blog.csdn.net/weixin_33892359/article/details/93503524",
+      "evidence": "这里的“より”不是“来自”的意思，而引以为“比……更……”，游戏完结时表达了“比黎明前的琉璃色更耀眼”的意境",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 322,
+      "content": "August《夜明前的琉璃色》2005年9月22日首发，当年销量约7万份，位列Getchu 2005年销量榜第三。",
+      "source": "百度百科·夜明前的琉璃色 · https://baike.baidu.com/item/%E5%A4%9C%E6%98%8E%E5%89%8D%E7%9A%84%E7%90%89%E7%92%83%E8%89%B2/79492",
+      "evidence": "2005年销量 约7万份；Getchu.com 2005年销量榜 第3名",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 323,
+      "content": "《夜明前的琉璃色》TV动画第3话因“同心圆卷心菜”作画崩坏成为名梗，制作方后来道歉并修复了画面。",
+      "source": "百度百科·夜明前的琉璃色 · https://baike.baidu.com/item/%E5%A4%9C%E6%98%8E%E5%89%8D%E7%9A%84%E7%90%89%E7%92%83%E8%89%B2/79492",
+      "evidence": "第三话因“同心圆卷心菜”作画崩坏成为动画史著名梗和反面教材；动画制作方后来为此道歉并修复该集画面",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 324,
+      "content": "《夜明前的琉璃色》最初把菲娜设为欧洲小国公主，因前作女主也是公主，制作组刻意做了差异化。",
+      "source": "百度百科·夜明前的琉璃色 · https://baike.baidu.com/item/%E5%A4%9C%E6%98%8E%E5%89%8D%E7%9A%84%E7%90%89%E7%92%83%E8%89%B2/79492",
+      "evidence": "最初菲娜被设定成来自欧洲小国家的公主。因 August 第二部作品《Princess Holiday》的第一女主角也是公主",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 325,
+      "content": "《夜明前的琉璃色》第一条个人线被强制锁定为菲娜线，玩家需先通关菲娜线，才能解锁其他角色路线。",
+      "source": "百度百科·夜明前的琉璃色 · https://baike.baidu.com/item/%E5%A4%9C%E6%98%8E%E5%89%8D%E7%9A%84%E7%90%89%E7%92%83%E8%89%B2/79492",
+      "evidence": "第一条个人线被强制锁定为菲娜线，需打通菲娜线后解锁其他角色个人线",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 326,
+      "content": "August《命运动脉》2008年1月25日发售，男主转入孤岛修智馆学院，发现同学千堂瑛里华是吸血鬼。",
+      "source": "Wikipedia·Fortune Arterial · https://en.wikipedia.org/wiki/Fortune_Arterial",
+      "evidence": "one of the students in the class next door to his, Erika Sendo, is in fact a type of vampire",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 327,
+      "content": "《命运动脉》原计划的PS3/PSP移植版《红色约定》《伊织之野望》因市场评估于2011年终止开发。",
+      "source": "百度百科·命运动脉 · https://baike.baidu.com/item/%E5%91%BD%E8%BF%90%E5%8A%A8%E8%84%89/4530863",
+      "evidence": "原计划推出的PS3/PSP移植版《红色约定》《伊织之野望》因市场评估原因于2011年终止开发",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 328,
+      "content": "August第8作《秽翼的尤斯蒂娅》2011年4月28日发售，拿下Getchu 2011年全年销量榜第一。",
+      "source": "百度百科·秽翼的尤斯蒂娅 · https://baike.baidu.com/item/%E7%A7%BD%E7%BF%BC%E7%9A%84%E5%B0%A4%E6%96%AF%E8%92%82%E5%A8%85/9523290",
+      "evidence": "2011年上半年销量榜 第1名；2011年4月销量榜 第1名；2011年全年销量榜 第1名",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 329,
+      "content": "《秽翼的尤斯蒂娅》通关全部角色与附录后，点击右下角August社徽，可触发关于国王的隐藏花絮。",
+      "source": "百度百科·秽翼的尤斯蒂娅 · https://baike.baidu.com/item/%E7%A7%BD%E7%BF%BC%E7%9A%84%E5%B0%A4%E6%96%AF%E8%92%82%E5%A8%85/9523290",
+      "evidence": "通关所有角色并观看完全部附录内容后，可点击右下角 August 社 logo，触发关于国王的隐藏花絮",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 330,
+      "content": "《大图书馆的牧羊人》原定2012年发售，实际2013年1月25日才上市，是August第9作。",
+      "source": "百度百科·大图书馆的牧羊人 · https://baike.baidu.com/item/%E5%A4%A7%E5%9B%BE%E4%B9%A6%E9%A6%86%E7%9A%84%E7%89%A7%E7%BE%8A%E4%BA%BA/10078988",
+      "evidence": "原定于2012年发行、后于2013年1月正式发售的成人向美少女游戏，为August第九作",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 331,
+      "content": "收录《大图书馆的牧羊人》本篇及两部续作的合集《Library Party》2018年7月26日登陆Switch。",
+      "source": "百度百科·大图书馆的牧羊人 · https://baike.baidu.com/item/%E5%A4%A7%E5%9B%BE%E4%B9%A6%E9%A6%86%E7%9A%84%E7%89%A7%E7%BE%8A%E4%BA%BA/10078988",
+      "evidence": "2018年7月26日，包含本篇及两部续作内容的移植合集《大图书馆的牧羊人 -Library Party-》登陆任天堂Switch平台",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 332,
+      "content": "ALICESOFT于1989年4月成立，隶属1983年成立的Champion Soft；因全年龄游戏滞销濒临破产，TADA提议改做成人品牌。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "Champion Soft 因全年龄游戏销量不佳、接近破产，在 TADA 建议下推出成人游戏子品牌 AliceSoft",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 333,
+      "content": "兰斯系列首作于1989年发售，是ALICESOFT的首款游戏，初版仅卖出约600份，后来逐步成为招牌。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "初版卖出约 600 份，Champion Soft 当时认为成绩尚可，之后销量持续增长",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 334,
+      "content": "兰斯被刻意塑造成自私好色的“鬼畜”冒险者，用以反传统RPG英雄；队友西尔被设为奴隶是画师YUKIMI的建议。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "角色设计师 YUKIMI 建议把 Sill Plain 设定成 Rance 的奴隶；他创造了 Rance 这个自私、好色、为自己的欲望行动的冒险者",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 335,
+      "content": "初代《兰斯》刻意不用史莱姆、精灵等常见RPG种族，改用原创种族“hannies”，以此恶搞传统RPG。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "游戏还刻意使用原创种族，如 hannies，而不是常见的 slimes 和 elves",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 336,
+      "content": "《鬼畜王兰斯》1996年12月19日发售，虽是非正史外传，却开创了“地域压制型SLG”这一玩法类型。",
+      "source": "百度百科·ALICESOFT · https://baike.baidu.com/item/ALICESOFT/668233",
+      "evidence": "1996年12月19日 鬼畜王兰斯；其创作的《鬼畜王兰斯》开创了地域压制型SLG这一游戏类型",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 337,
+      "content": "ALICESOFT用户俱乐部1990年10月成立，次月发行首本会志《电池爆弹》，1992年起固定为双月一期。",
+      "source": "百度百科·ALICESOFT · https://baike.baidu.com/item/ALICESOFT/668233",
+      "evidence": "userclub成立于1990年10月，次月发行了第一本会志《电池爆弹》……自1992年7月至2013年，固定为每两个月一期",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 338,
+      "content": "兰斯之父TADA自称“Hanny king”、偏爱眼镜娘，已于2019年退职，现任开发部长是ぷりん。",
+      "source": "百度百科·ALICESOFT · https://baike.baidu.com/item/ALICESOFT/668233",
+      "evidence": "TADA 喜欢眼镜娘，自称Hanny king……TADA已于2019年退职，现任开发部长为ぷりん",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 339,
+      "content": "ALICESOFT《斗神都市》1990年12月15日发售，斗神大会上胜者可支配败者搭档24小时。",
+      "source": "百度百科·斗神都市 · https://baike.baidu.com/item/%E6%96%97%E7%A5%9E%E9%83%BD%E5%B8%82/4621014",
+      "evidence": "1990年12月15日闘神都市；胜者可支配败者的搭档24小时",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 340,
+      "content": "《兰斯5D》的“5D”来自5A至5D四个开发阶段，是系列第四次大型尝试，还采用轮盘系统决定RPG要素。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "名称 5D 来自四个开发阶段 5A–5D；是 Rance V 的第四次大型尝试版本；使用独特 roulette system",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 341,
+      "content": "《战国兰斯》2006年在日本发售，舞台仿日本战国时代，病重的织田信长委托兰斯代管织田家。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "舞台是东方岛国 Nippon，明显仿照日本历史上的 Warring-States Period；病重的 Oda Nobunaga 委托 Rance 代替自己指挥 Oda clan",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 342,
+      "content": "《兰斯10 决战》2018年2月23日发售，是系列终章，据称拥有史上最长的游戏剧本。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "2018 年 2 月 23 日 Rance X: Showdown 发售，为系列结局；known to have the largest video game script ever written",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 343,
+      "content": "《兰斯10》手册把《兰斯V》列为“未发售”，这部位于四代与5D之间的作品成为系列谜团。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "Rance X 手册还把一个名为 Rance V 的作品列为「unreleased」",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 344,
+      "content": "《无职转生》作者“理不尽な孫の手”曾表示，自己的小说创作受到兰斯系列等作品启发。",
+      "source": "Wikipedia·Rance (series) · https://en.wikipedia.org/wiki/Rance_(series)",
+      "evidence": "Rifujin na Magonote，《无职转生》作者，曾说自己的小说受到 Rance 系列等作品启发",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 345,
+      "content": "SCA-自（すかぢ，别名横浜元町）是枕社代表编剧，代表作有《美好的每一天》《樱之诗》等。",
+      "source": "百度百科·SCA-自 · https://baike.baidu.com/item/SCA-%E8%87%AA/24170347",
+      "evidence": "SCA-自（外文名：横浜元町/すかぢ/Sukadi）……代表作品：美好的每一天、樱之诗、超级糖果",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 346,
+      "content": "枕社处女作《H2O -FOOTPRINTS IN THE SAND-》2006年6月23日发售，标题源自基督教诗歌《Footprints》。",
+      "source": "百度百科·H2O 赤砂印记 · https://baike.baidu.com/item/H2O%20%E8%B5%A4%E7%A0%82%E5%8D%B0%E8%AE%B0/17021792",
+      "evidence": "《H2O 赤砂印记》是枕社于2006年6月23日发售的一款18禁恋爱冒险游戏，标题源自诗歌《Footprints in the Sand》",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 347,
+      "content": "《终之空》与2010年的《素晴日》题材相同，还有姓名相同或相似的角色，被视为后者的前身。",
+      "source": "百度百科·终之空 · https://baike.baidu.com/item/%E7%BB%88%E4%B9%8B%E7%A9%BA/16173545",
+      "evidence": "2010年KeroQ发售的游戏《美好的日子 ～不连续存在～》（即《素晴日》）与本作使用相同的题材，有姓名相同或相似的角色",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 348,
+      "content": "ケロQ《美好的每一天～不连续存在～》2010年3月26日发售，以同一事件的六人视点构成AVG视觉小说。",
+      "source": "百度百科·美好的每一天～不连续存在～ · https://baike.baidu.com/item/%E7%BE%8E%E5%A5%BD%E7%9A%84%E6%AF%8F%E4%B8%80%E5%A4%A9%EF%BD%9E%E4%B8%8D%E8%BF%9E%E7%BB%AD%E5%AD%98%E5%9C%A8%EF%BD%9E/62900253",
+      "evidence": "于2010年3月26日推出的一款游戏……本作是一款以同一事件的六个不同角色视点所构成的AVG视觉小说",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 349,
+      "content": "《素晴日》获萌系游戏大赏2010年度铜赏、剧本组金赏，并在批评空间拿到90点台高分。",
+      "source": "百度百科·美好的每一天～不连续存在～ · https://baike.baidu.com/item/%E7%BE%8E%E5%A5%BD%E7%9A%84%E6%AF%8F%E4%B8%80%E5%A4%A9%EF%BD%9E%E4%B8%8D%E8%BF%9E%E7%BB%AD%E5%AD%98%E5%9C%A8%EF%BD%9E/62900253",
+      "evidence": "批评空间90点台的作品；萌系游戏大赏（萌えゲーアワード）2010年度铜赏，剧本组金赏作",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 350,
+      "content": "《素晴日》2017年8月31日发售Steam版，2020年圣诞节推出10周年纪念版，2025年又有15周年版。",
+      "source": "百度百科·美好的每一天～不连续存在～ · https://baike.baidu.com/item/%E7%BE%8E%E5%A5%BD%E7%9A%84%E6%AF%8F%E4%B8%80%E5%A4%A9%EF%BD%9E%E4%B8%8D%E8%BF%9E%E7%BB%AD%E5%AD%98%E5%9C%A8%EF%BD%9E/62900253",
+      "evidence": "2017年8月31日发售Steam电子版……2020年圣诞节发布10周年纪念版，2025年发售15周年纪念版",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 351,
+      "content": "《樱之诗》章节标题大量引用典故，如第四章“What is mind? No matter...”，终章“櫻の森の下を歩む”。",
+      "source": "百度百科·樱之诗 · https://baike.baidu.com/item/%E6%A8%B1%E4%B9%8B%E8%AF%97%20-%E4%BA%8E%E6%A8%B1%E4%B9%8B%E6%A3%AE%E4%B8%8A%E9%A3%9E%E8%88%9E-/68213884",
+      "evidence": "IV What is mind? No matter. What is matter? Never mind.；VI 櫻の森の下を歩む",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 352,
+      "content": "《樱之诗》的官方续作是《樱之刻》，承接原作世界观，继续以绘画艺术与角色理想为核心。",
+      "source": "百度百科·樱之诗 · https://baike.baidu.com/item/%E6%A8%B1%E4%B9%8B%E8%AF%97%20-%E4%BA%8E%E6%A8%B1%E4%B9%8B%E6%A3%AE%E4%B8%8A%E9%A3%9E%E8%88%9E-/68213884",
+      "evidence": "其续作为《樱之刻》……承接《樱之诗》的世界观……核心主题 绘画艺术",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 353,
+      "content": "《向日葵的教会与漫长的暑假》PS3/PSP版由枕的家用机品牌“けろ枕”制作，是该品牌第一弹作品。",
+      "source": "Bangumi番组计划 · https://bgm.tv/subject/95202",
+      "evidence": "また、枕のコンシューマゲームブランド『けろ枕』第1弾タイトルとなります",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 354,
+      "content": "《向日葵的教会与漫长的暑假》获2014萌系游戏大赏BGM金奖，以及美少女游戏大奖音乐单元第7名。",
+      "source": "百度百科·向日葵的教会与漫长的暑假 · https://baike.baidu.com/item/%E5%90%91%E6%97%A5%E8%91%B5%E7%9A%84%E6%95%99%E4%BC%9A%E4%B8%8E%E6%BC%AB%E9%95%BF%E7%9A%84%E6%9A%91%E5%81%87/68317231",
+      "evidence": "2014年 美少女游戏大奖 音乐单元第7名；萌系游戏大奖 BGM奖 金奖",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 355,
+      "content": "《向日葵的教会》里村长孙女胧白金刚石口头禅是“秘密基地再生计划！”，是带动气氛的活力担当。",
+      "source": "百度百科·向日葵的教会与漫长的暑假 · https://baike.baidu.com/item/%E5%90%91%E6%97%A5%E8%91%B5%E7%9A%84%E6%95%99%E4%BC%9A%E4%B8%8E%E6%BC%AB%E9%95%BF%E7%9A%84%E6%9A%91%E5%81%87/68317231",
+      "evidence": "村长的孙女，大小姐……其充满活力的表现与感染周围人的气势堪称一流……秘密基地再生计划！",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 356,
+      "content": "《三色绘恋》早期宣传打出“国产白学”口号，制作人姐夫大黑手坦言自己是《白色相簿2》死忠粉，因题材同为三角恋而主动靠拢，事后还向不满的白学家公开致歉。",
+      "source": "知乎·制作人访谈 · https://zhuanlan.zhihu.com/p/29679021",
+      "evidence": "我个人也是WA2的死忠粉……自然会想要去接近这样一种概念；这里也是对各位白学家赔个不是",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 357,
+      "content": "《三色绘恋》首发定价仅6元（原价11元），制作人称这是发行商主导的策略，目的是用超低价把游戏推给更多玩家、提高“游戏外社交频率”，从而提升整体体验。",
+      "source": "知乎·制作人访谈 · https://zhuanlan.zhihu.com/p/29679021",
+      "evidence": "6元（原价为11元）的定价策略，是发行商主导……增强游戏的游戏外社交频率",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 358,
+      "content": "《三色绘恋》制作人“姐夫大黑手”独自写下约百万字本篇剧本，前后修改过三次，发售前几周基本没睡好觉，还常拉着美术组员一起赶工。",
+      "source": "知乎·制作人访谈 · https://zhuanlan.zhihu.com/p/29679021",
+      "evidence": "写下一百万字左右的本篇剧本……剧本上我修改过三次……发售前几星期我们也基本没睡好觉",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 359,
+      "content": "《三色绘恋》把故事舞台设定在2005年，描写一名迷惘少年与两个各有魅力女孩的三角恋情；制作人坦言创作与宣传时都刻意贴近《白色相簿2》的概念。",
+      "source": "知乎·制作人访谈 · https://zhuanlan.zhihu.com/p/29679021",
+      "evidence": "它的舞台设定在2005年的……同两个各有魅力的女孩子之间发生的三角恋情",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 360,
+      "content": "《三色绘恋》实体版因备货和制品部门能力不足而延迟发货，官方为致歉提供无理由全额退款、部分退款6元抵扣数字版等补偿措施。",
+      "source": "知乎·制作人访谈 · https://zhuanlan.zhihu.com/p/29679021",
+      "evidence": "这次的备货和制品部门能力不足，让大家收货速度后延了许多天……无理由全额退款/部分退款6元以抵偿数字版",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 361,
+      "content": "妖国产Galgame《三色绘恋》以武汉为舞台，开发组对江城部分实景做了高度还原，媒体将实景与游戏原画对比海报称作“国内游戏界的新海诚”。",
+      "source": "百家号·刺猬公社 · http://baijiahao.baidu.com/s?id=1598631298290285591&wfr=spider&for=pc",
+      "evidence": "当刺猬君看到了实景和游戏原画对比的海报，不得不感叹这简直就是国内游戏界的新海诚啊",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 362,
+      "content": "《三色绘恋》发行商Sakura Game曾以换皮手游和Steam擦边球游戏闻名，制作人以“在商言商”回应，称看重其分担风险的能力，一度引来玩家议论。",
+      "source": "知乎·制作人访谈 · https://zhuanlan.zhihu.com/p/29679021",
+      "evidence": "Sakura Game曾经是一个制作换皮手游和Steam擦边球游戏的发行公司……在商言商",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 363,
+      "content": "《泡沫冬景》采用中日合作模式：制作人古落来自中国，剧本主笔片冈智来自日本，这种结构当初在Galgame爱好者中引发议论。",
+      "source": "机核 GCORES · https://www.gcores.com/articles/118484",
+      "evidence": "制作人古落来自中国，而剧本主笔片冈智则来自日本……它的创作团队结构就引起了Galgame爱好者的议论",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 364,
+      "content": "《泡沫冬景》为贴合剧情采用“日语+中文”双配音：女主说日语、男主说中文，呼应语言不通的中日男女在东京同住一屋檐下的设定。",
+      "source": "机核 GCORES · https://www.gcores.com/articles/118484",
+      "evidence": "配音上采用了日语+中文配音，女主说日语，男主说中文，完全符合故事的背景设定",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 365,
+      "content": "《泡沫冬景》把爱情故事放在1987年日本泡沫经济的最高峰，编剧片冈智还以房地产行业作为贯穿全篇的伏笔与暗线，别开生面。",
+      "source": "机核 GCORES · https://www.gcores.com/articles/118484",
+      "evidence": "将爱情故事的背景安排在浮华最高峰的1987年……用起了……房地产，作为埋伏在整个故事里的伏笔和暗线",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 366,
+      "content": "《泡沫冬景》测试期间，片冈智专门在知乎注册了账号，用中日双语亲自回答玩家关于游戏的问题，态度相当用心。",
+      "source": "机核 GCORES · https://www.gcores.com/articles/118484",
+      "evidence": "片冈智老师还在游戏的测试期间，专门在知乎注册了账号，用中日双语回答关于游戏的问题",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 367,
+      "content": "《泡沫冬景》Steam商店页显示开发者为koraku、发行商为nekoneko soft，游戏类型标注为冒险、休闲与独立。",
+      "source": "Steam 商店 · https://store.steampowered.com/app/1049100/Christmas_Tina/?l=schinese",
+      "evidence": "开发者: koraku　发行商: nekoneko soft　类型: 冒险, 休闲, 独立",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 368,
+      "content": "《泡沫冬景》续作《世纪末之诗》沿用同一世界观，背景设定在1999年，古落回归担任总监与总制作人，剧本仍由片冈智负责。",
+      "source": "百度百科·世纪末之诗 · https://baike.baidu.com/item/世纪末之诗/65154246",
+      "evidence": "作为《泡沫冬景》同一世界观下的正统续作……背景设定在1999年……古落回归担任总监和总制作人",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 369,
+      "content": "《海沙风云》是红茶Games（异美工作室）的第一款游戏，组内成员大都是第一次参与游戏制作，却做出了98%好评的作品。",
+      "source": "百度百科·海沙风云 · https://baike.baidu.com/item/海沙风云/24415106",
+      "evidence": "《海沙风云》是红茶Games（异美工作室）制作的第一款游戏，组内成员大都是第一次参与游戏制作",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 370,
+      "content": "《海沙风云》制作人Misaki等人多参与过《明日方舟》《阴阳师》等二次元项目，据3DM报道他此前曾负责《明日方舟》PV制作。",
+      "source": "3DM单机 · https://www.3dmgame.com/news/202108/3821427.html",
+      "evidence": "制作人Misaki曾负责了《明日方舟》PV制作",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 371,
+      "content": "《海沙风云》含9条主线、16个分支结局和三百多个选项，剧本超50万字，玩家需通关所有线路才能拼出故事全貌。",
+      "source": "百度百科·海沙风云 · https://baike.baidu.com/item/海沙风云/24415106",
+      "evidence": "游戏包含9条主线剧情、16个分支结局和三百多个选项……只有通关所有线路才能拼凑出故事全貌",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 372,
+      "content": "《海沙风云》上线一周销量超1.7万份、两周约2.2万套，Steam好评率达98%，截至2024年7月豆瓣评分8.0。",
+      "source": "百度百科·海沙风云 · https://baike.baidu.com/item/海沙风云/24415106",
+      "evidence": "上线一周内销量超过1.7万份，Steam好评率为98%，上线两周销量约2.2万套",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 373,
+      "content": "《海沙风云》研发商异美科技与发行商热脉网络爆发发行协议纠纷，经北京西城法院三次审理后调解，Steam运营权移交研发商。",
+      "source": "百度百科·相关事件 · https://baike.baidu.com/item/海沙风云/24415106",
+      "evidence": "案件于2023年5月由北京市西城区人民法院立案……热脉网络将游戏在Steam平台的运营权限正式移交给异美科技",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 374,
+      "content": "《海沙风云》提出“用演出去体现镜头语言”的理念，原规划三个等级的演出，终因文本量太大与工期原因放弃高级演出。",
+      "source": "百度百科·开发过程 · https://baike.baidu.com/item/海沙风云/24415106",
+      "evidence": "采用了'用演出去体现镜头语言'的演出理念，最初规划了三种级别的演出，但因文本量太大和工期等原因，最终放弃了高级演出",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 375,
+      "content": "《高考恋爱一百天》由落叶岛项目组开发、橘子班联合制作，NVLMaker发行，2015年5月31日在Steam首发，2018年登陆Switch。",
+      "source": "百度百科·高考恋爱一百天 · https://baike.baidu.com/item/高考恋爱一百天/13886211",
+      "evidence": "由落叶岛项目组开发、NVLmaker发行……2015年5月31日上线Steam平台……2018年9月24日登陆Nintendo Switch",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 376,
+      "content": "《高考恋爱一百天》结局数最初为50种，Steam版后增加至61种；游戏还有继承机制，通关获得的道具可在下次游戏开始时继承。",
+      "source": "百度百科·游戏玩法 · https://baike.baidu.com/item/高考恋爱一百天/13886211",
+      "evidence": "游戏结局数最初为50种，Steam版后增加至61种……通关后获得的道具可以在下一次游戏开始时继承",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 377,
+      "content": "《高考恋爱一百天》Steam版隐藏角色“娜薇拉”，本体是游戏开发包NVLMaker的拟人化，四处找漏洞，触发其剧情后游戏会被强制结束。",
+      "source": "百度百科·隐藏角色 · https://baike.baidu.com/item/高考恋爱一百天/13886211",
+      "evidence": "娜薇拉……本体实际上是游戏开发包'NVLMaker'拟人化……触发她的剧情后游戏会被强制结束",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 378,
+      "content": "《高考恋爱一百天》另一隐藏角色“卷心菜”是玩家公会吉祥物，游戏技术很高，大家以为她是男生，实际是非常单纯的初中生。",
+      "source": "百度百科·隐藏角色 · https://baike.baidu.com/item/高考恋爱一百天/13886211",
+      "evidence": "卷心菜……玩家所在游戏公会里面的吉祥物。游戏技术很高，不过大家以为她是个男的……实际上是个非常单纯的初中生",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 379,
+      "content": "《高考恋爱一百天》中装备道具“1977的回忆”可直接跳过高考成绩进入好结局，还有“真三国杀”“真红楼杀”等学习辅助道具。",
+      "source": "百度百科·物品道具 · https://baike.baidu.com/item/高考恋爱一百天/13886211",
+      "evidence": "'1977的回忆'装备之后直接跳过高考成绩进入GOOD END……'真三国杀'数学+3",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 380,
+      "content": "2025年《高考恋爱一百天》十周年纪念DLC因质量问题差评如潮，制作人“被炒的炒饭”直播致歉，承诺退款并重做DLC剧情。",
+      "source": "百度百科·被炒的炒饭 · https://baike.baidu.com/item/被炒的炒饭/63333375",
+      "evidence": "2025年6月1日十周年DLC发售……差评如潮……通过直播道歉，并承诺为已购买玩家退款",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 381,
+      "content": "《WILL：美好世界》由独立工作室“任意门”开发，核心团队约2.5人，制作人王妙一曾任职网易，程序陈喆曾任职腾讯。",
+      "source": "百度百科·开发过程 · https://baike.baidu.com/item/WILL：美好世界/21515840",
+      "evidence": "核心团队成员约2.5人，制作人王妙一曾任职网易，程序陈喆（吉吉）曾任职腾讯",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 382,
+      "content": "《WILL：美好世界》调换信件语句来改写命运的核心玩法，灵感来自独立游戏《Framed》，但设计更为复杂。",
+      "source": "百度百科·开发过程 · https://baike.baidu.com/item/WILL：美好世界/21515840",
+      "evidence": "核心玩法……的机制灵感来源于游戏《Framed》，但设计更为复杂",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 383,
+      "content": "《WILL：美好世界》未接受外部投资，2015年在摩点两次众筹分别筹得约2.2万元和2.4万元，靠众筹与后期营收维持开发。",
+      "source": "百度百科·开发过程 · https://baike.baidu.com/item/WILL：美好世界/21515840",
+      "evidence": "团队未接受外部投资……2015年7月和12月在摩点网进行两次众筹，分别筹集约2.2万元和2.4万元人民币",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 384,
+      "content": "《WILL：美好世界》2015年获第二届PlayStation开发者大赛冠军，还连续两年参加东京电玩展，获多家日本媒体独立游戏奖提名。",
+      "source": "百度百科·荣誉记录 · https://baike.baidu.com/item/WILL：美好世界/21515840",
+      "evidence": "2015年，游戏获得第二届PlayStation开发者大赛冠军……连续两年参加东京电玩展",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 385,
+      "content": "《WILL：美好世界》2019年推出限量450份的Switch实体限定版，内含180页美术设定集和7英寸高的Willy毛绒玩偶。",
+      "source": "百度百科·发行情况 · https://baike.baidu.com/item/WILL：美好世界/21515840",
+      "evidence": "2019年10月23日推出限量450份的Nintendo Switch实体限定版……7英寸高的Willy毛绒玩偶",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 386,
+      "content": "《WILL：美好世界》原“任意门”团队于2018年初解散，此后更新维护与新作开发转为由王妙一以远程协作或外包形式继续。",
+      "source": "百度百科·开发过程 · https://baike.baidu.com/item/WILL：美好世界/21515840",
+      "evidence": "原'任意门'团队于2018年初解散……转为由王妙一以远程协作或外包的形式进行",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 387,
+      "content": "《恋爱绮谭~不存在的夏天~》由武汉希恩港科技旗下Never Knows Best开发，团队成立于2018年，2020年10月31日登陆Steam。",
+      "source": "百度百科·恋爱绮谭 · https://baike.baidu.com/item/恋爱绮谭~不存在的夏天~/59761766",
+      "evidence": "Never Knows Best（武汉希恩港科技有限公司）开发……该团队成立于2018年",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 388,
+      "content": "《恋爱绮谭》最初立项名为《不存在的恋人（伪）》，2019年6月才改为现标题，走都市怪谈加恋爱的悬疑路线。",
+      "source": "百度百科·开发与发行 · https://baike.baidu.com/item/恋爱绮谭~不存在的夏天~/59761766",
+      "evidence": "最初立项名为《不存在的恋人（伪）》，2019年6月更名为现标题",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 389,
+      "content": "《恋爱绮谭》Steam累计2538篇评测，保持96%特别好评；Switch版由Jump代理，是其首款代理发行的国产AVG。",
+      "source": "百度百科·评价与移植 · https://baike.baidu.com/item/恋爱绮谭~不存在的夏天~/59761766",
+      "evidence": "Steam版本累计获得2,538篇评测，保持'特别好评'评级……Switch版作为Jump首款代理发行的国产AVG",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 390,
+      "content": "《恋爱绮谭》手游移植版名为《不存在的谎言》，2023年6月推出；Switch版支持中日英三语，但采用全中文语音。",
+      "source": "百度百科·衍生作品 · https://baike.baidu.com/item/恋爱绮谭~不存在的夏天~/59761766",
+      "evidence": "2023年6月推出手机移植版《不存在的谎言》……Switch版支持中、日、英三种语言，全中文语音",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 391,
+      "content": "《恋爱绮谭》原声带含21首配乐，由兔老板AirS创作，2020年10月与游戏本体同步发行。",
+      "source": "百度百科·游戏内容 · https://baike.baidu.com/item/恋爱绮谭~不存在的夏天~/59761766",
+      "evidence": "原声音轨包含21首配乐，由兔老板AirS创作，2020年10月与游戏本体同步发行",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 392,
+      "content": "《鸢之歌》设定在2201年，一颗陨石落在江中城城郊并被命名为“Susan”，数年后引发“雪花感染”末日浩劫。",
+      "source": "百度百科·背景设定 · https://baike.baidu.com/item/鸢之歌/55887310",
+      "evidence": "2201年7月1日，一颗陨石落在江中城城郊，后被命名为'Susan'",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 393,
+      "content": "《鸢之歌》以智力、体力、食物、理智与魅力等养成数值驱动剧情分支和结局，旅行篇还加入组装战车等小游戏。",
+      "source": "百度百科·游戏玩法 · https://baike.baidu.com/item/鸢之歌/55887310",
+      "evidence": "养成系统涉及智力、体力、食物、理智（San值）、魅力（Charm）等属性……包含组装战车……等小游戏环节",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 394,
+      "content": "《鸢之歌》二周目可解锁隐藏角色平安铃的视角剧情线；她是林楠的助手，曾在2205年放弃“方舟”船票。",
+      "source": "百度百科·角色设定 · https://baike.baidu.com/item/鸢之歌/55887310",
+      "evidence": "二周目可解锁隐藏角色平安铃的视角剧情线……平安铃放弃了'方舟'的船票",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 395,
+      "content": "《鸢之歌》藏有彩蛋结局“从未设想过的反抗之路”，需用修改器完成炮台型战车小游戏才能达成。",
+      "source": "百度百科·游戏玩法 · https://baike.baidu.com/item/鸢之歌/55887310",
+      "evidence": "通过特定条件（如使用修改器完成炮台型战车小游戏）可达成'从未设想过的反抗之路'结局",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 396,
+      "content": "《饿殍：明末千里行》由零创游戏开发，27万字文本、平均8~10小时流程，2025年1月23日销量突破100万份。",
+      "source": "百度百科·饿殍 · https://baike.baidu.com/item/饿殍：明末千里行/63539762",
+      "evidence": "有27万字文本……平均游玩时长为8~10小时……2025年1月23日，该作销量突破100万份",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 397,
+      "content": "《饿殍：明末千里行》玩家扮演盗匪良，将四名小女孩从华州城运至洛阳城，故事横跨明末崇祯元年至十四年。",
+      "source": "百度百科·饿殍 · https://baike.baidu.com/item/饿殍：明末千里行/63539762",
+      "evidence": "玩家将扮演一名盗匪，运送四名女孩从华州城至洛阳城……演绎崇祯元年至崇祯十四年间",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 398,
+      "content": "《饿殍》海外市场约3.2万份销量，2024年8月启动日语配音、10月29日实装，安卓端也同步实装日配语音。",
+      "source": "百度百科·饿殍 · https://baike.baidu.com/item/饿殍：明末千里行/63539762",
+      "evidence": "海外市场的份额约为32,000份……2024年8月，该作进行日语版配音，于10月29日实装",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 399,
+      "content": "《葬花·暗黑桃花源》由零创游戏开发，以陶渊明《桃花源记》为题材作黑暗改编，约20万字文本、20种结局。",
+      "source": "百度百科·葬花 · https://baike.baidu.com/item/葬花·暗黑桃花源/59221508",
+      "evidence": "以陶渊明《桃花源记》为题材，进行了黑暗风格的改编……约20万字文本……20种结局",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 400,
+      "content": "《葬花·暗黑桃花源》设定村民白昼纯朴、夜晚狂暴，谜团指向秦始皇探寻长生不老之术，女主角由Hanser配音。",
+      "source": "百度百科·嵇零 · https://baike.baidu.com/item/嵇零/67595268",
+      "evidence": "他们在白天时纯朴友好，晚上时则狂暴放纵……似乎都与秦始皇探求的'长生不老之术'有关",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 401,
+      "content": "国产Galgame《夏日事件簿》从2024年3月首次定档到2025年8月16日发售，跳票12次、历时503天，制作人老林坦言剧本几乎重写三次。",
+      "source": "观察者网 · https://user.guancha.cn/wap/content?id=1528392",
+      "evidence": "历经12次跳票的《夏日事件簿》……503天之后，游戏总算是正式发售了……游戏的剧本几乎重写了3次",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 402,
+      "content": "《夏日事件簿》2023年11月在摩点众筹，405人支持、筹得6万元；开发团队仅两人——制作人老林和一名程序员。",
+      "source": "观察者网 · https://user.guancha.cn/wap/content?id=1528392",
+      "evidence": "总共有405人支持了老林的梦想，众筹金额达到6万元……开发团队总共两人。除了老林，就只剩一位程序",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 403,
+      "content": "《夏日事件簿》制作人老林曾误以为正式版过审后试玩版免审，导致试玩版无法按时上架，只能私信发给众筹玩家网盘链接。",
+      "source": "观察者网 · https://user.guancha.cn/wap/content?id=1528392",
+      "evidence": "他误解了Steam的审核机制……最后逼得老林只能给每位众筹玩家，手动发送私信",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 404,
+      "content": "《小白兔电商》由落叶岛项目组与橘子班联合制作、“被炒的炒饭”编剧，讲妖怪开网店，2021年12月上线Steam三周近四千条评论。",
+      "source": "百家号·游戏日报 · http://baijiahao.baidu.com/s?id=1718423175702404223&wfr=spider&for=pc",
+      "evidence": "《小白兔电商》由落叶岛项目组和橘子班联合制作……在三周左右的时间里，游戏已经积累了近四千条评论",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 405,
+      "content": "落叶岛项目组约2007年由“被炒的炒饭”等人创立，是文字冒险同人组；“橘子班”则是其主要用于发布短篇作品的马甲。",
+      "source": "萌娘百科·落叶岛项目组 · https://mobile.moegirl.org.cn/落叶岛项目组",
+      "evidence": "落叶岛项目组……是由被炒的炒饭等人于2007年左右创建的文字冒险游戏、视觉小说同人制作组……'橘子班'则是主要用于发布短篇作品",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 406,
+      "content": "歌手茶太的艺名，据说是朋友捡到的一只麻雀的名字「影彦茶太狼彦左卫门」；她1979年出生，1998年从同人作词圈起步。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E8%8C%B6%E5%A4%AA/1454212",
+      "evidence": "名字由来是朋友捡到的一只麻雀的名字，叫做“影彦茶太狼彦左卫门”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 407,
+      "content": "茶太与片雾烈火、霜月はるか交情深厚，三人组成过联合团体「しもちゃみん」，还一起做过电台节目；茶太在其中擅长流行、柔和的曲风。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/茶太",
+      "evidence": "片霧烈火・霜月はるかと深い親交があり、三人で合同ユニット「しもちゃみん」を組んだり、ラジオのパーソナリティを務めたりしたことがある。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 408,
+      "content": "茶太2003年才发表首张自主制作CD《-+誓い+-》，2007年正式出道，2018年7月1日加入solfa，商业与同人活动双线并行。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/茶太",
+      "evidence": "2007年にはメジャーデビューを果たした。2018年7月1日にsolfaに加入した。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 409,
+      "content": "茶太2007年3月与作曲家下村阳子合作发行专辑《murmur》，VGMdb记为「Chata@Yoko Shimomura」，她还亲自参与作词。",
+      "source": "VGMdb · https://vgmdb.net/artist/96",
+      "evidence": "murmur / Chata@Yoko Shimomura KDSD-00130 Vocals, Lyricist",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 410,
+      "content": "2008年「KSL Live World」演唱会上，Lia、Rita、茶太与民安ともえ同台，5月10日在东京、17日在大阪开唱，是Key音乐迷的梦幻阵容。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Key_(company)",
+      "evidence": "featured songs sung by Lia, Rita, Chata, and Tomoe Tamiyasu",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 411,
+      "content": "茶太参加过2012年横滨体育馆的「Visual Art's 20th LIVE」，演出副标题是「与你合奏明日之歌」，还发行了纪念影像碟。",
+      "source": "VGMdb · https://vgmdb.net/artist/96",
+      "evidence": "Visual Art's 20th LIVE 2012 in YOKOHAMA ARENA ~Song to play with you tomorrow~ KSLM-0004~6",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 412,
+      "content": "Key的唱片厂牌Key Sounds Label并非Key自己建立，而是2001年由母公司Visual Arts创立，专门发行Key游戏的音乐专辑和单曲。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Key_(company)",
+      "evidence": "In 2001, Visual Arts created the record label Key Sounds Label (KSL).",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 413,
+      "content": "KSL的主要作曲人是麻枝准、折户伸治与户越まごめ；户越まごめ参与《Little Busters!》原声后，于2006年10月离开Key。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Key_(company)",
+      "evidence": "mainly composed by Key's signature composers: Jun Maeda, Shinji Orito and Magome Togoshi",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 414,
+      "content": "Key于1998年7月21日在大阪成立，是Visual Arts旗下品牌；创始成员包括雏菜县、久弥直树、麻枝准和折户伸治。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Key_(company)",
+      "evidence": "It was formed on July 21, 1998, as a brand under the publisher Visual Arts",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 415,
+      "content": "《CLANNAD》游戏片头曲《メグメル》由eufonius演唱，曲名意为「快乐平原」还与爱尔兰神话有关；两首片尾曲则由Riya演唱。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Clannad_(visual_novel)",
+      "evidence": "The opening theme is 'Mag Mell' (メグメル, Megu Meru) by Eufonius.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 416,
+      "content": "VGMdb称Lia是因视觉小说《AIR》而知名的J-Pop歌手，代表曲就是《鸟之诗》与《Farewell song》，她还为《AIR》原声献唱。",
+      "source": "VGMdb · https://vgmdb.net/artist/5",
+      "evidence": "Lia is a J-Pop singer, famous for her work with the visual novel AIR, with songs such as Tori no Uta (鳥の詩) and Farewell song.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 417,
+      "content": "Vocaloid 3的「IA」声库提供者正是Lia，名字就取自她的名字；她在硬核音乐圈还会改用大写「LIA」署名。",
+      "source": "VGMdb · https://vgmdb.net/artist/5",
+      "evidence": "She's also the voicebank provider for the Vocaloid 3 unit IA, with her name from Lia's name.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 418,
+      "content": "Lia早期曾用「Ria」名义活动，2000年的《AIR》早期合辑《Ornithopter》就署名「Performer (as Ria)」，和后来署名不同。",
+      "source": "VGMdb · https://vgmdb.net/artist/5",
+      "evidence": "Ornithopter -AIR Original Compilation Album- KYCD-0303 Performer (as Ria)",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 419,
+      "content": "I've从1998年开始活动，「I've」这个名字最初是PC游戏《Lips〜笑顔の行方〜》的品牌名；1999年《吐溜 -TRASH-》首次使用「I've Sound」标识。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/I%27ve",
+      "evidence": "I'veという名称は、1998年の秋に『Lips〜笑顔の行方〜』というPCゲームを制作しようとして、そのブランド名として使われたのが最初である",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 420,
+      "content": "让I've在PC游戏圈真正成名的是高瀬一矢为《Kanon》片头曲《Last regrets》做的编曲，此后I've开始大量为美少女游戏供曲。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/I%27ve",
+      "evidence": "PCゲーム『Kanon』のオープニングテーマ「Last regrets」...の編曲を高瀬一矢が担当",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 421,
+      "content": "KOTOKO于2000年加入I've，出道曲是《Close to me…》，2004年正式出道，2011年宣布从I've独立单飞。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/I%27ve",
+      "evidence": "2000年より参加。I'veデビュー曲は「Close to me…」。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 422,
+      "content": "川田まみ2001年加入I've，出道曲《風と君を抱いて》，2005年正式出道，2016年退出I've并结束歌手活动。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/I%27ve",
+      "evidence": "2001年より参加。I'veデビュー曲は「風と君を抱いて」。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 423,
+      "content": "島みやえい子1999年以旧名「島宮えい子」参加I've，出道曲《Last regrets -X'mas floor style-》正是《Kanon》OP的圣诞改编版。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/I%27ve",
+      "evidence": "1999年より旧名の「島宮えい子」名義で参加。I'veデビュー曲は「Last regrets -X'mas floor style-」。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 424,
+      "content": "《Rewrite》动画首支OP《Philosophyz》由NanosizeMir的水谷瑠奈演唱，折户伸治作曲、MintJam编曲。",
+      "source": "VGMdb · https://vgmdb.net/product/4058",
+      "evidence": "'Philosophyz' - 1st Opening Theme Vocal: Runa Mizutani (NanosizeMir)",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 425,
+      "content": "《Rewrite》动画第二首OP《End of the world》由熊木杏里演唱，而且是麻枝准亲自作词作曲，风格和第一首OP截然不同。",
+      "source": "VGMdb · https://vgmdb.net/product/4058",
+      "evidence": "'End of the world' - 2nd Opening Theme Vocal: Anri Kumaki Lyric/Music: Jun Maeda",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 426,
+      "content": "《Rewrite》动画第4话ED《Koibumi》和第10话ED《Itsuwaranai Kimi e》都由やなぎなぎ演唱，其中第10话的词是龙骑士07写的。",
+      "source": "VGMdb · https://vgmdb.net/product/4058",
+      "evidence": "'Itsuwaranai Kimi e' - Episode 10 Ending Theme Vocal: yanaginagi Lyric: Ryukishi07",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 427,
+      "content": "《Rewrite》动画第5话ED《Sunbright》由北泽绫香演唱，歌词出自龙骑士07；第13话ED又换回水谷瑠奈，几乎每话换歌手。",
+      "source": "VGMdb · https://vgmdb.net/product/4058",
+      "evidence": "'Sunbright' - Episode 5 Ending Theme Vocal: Ayaka Kitazawa Lyric: Ryukishi07/07th Expansion",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 428,
+      "content": "やなぎなぎ在VGMdb登记299张专辑，vocals 192次；她早年以「nagi」名义为supercell唱《君の知らない物語》。",
+      "source": "VGMdb · https://vgmdb.net/artist/5524",
+      "evidence": "Credited works 299 albums in database; Kimi no Shiranai Monogatari / supercell ... Vocals (as nagi)",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 429,
+      "content": "她与麻枝准合作过《Killer Song》《Owari no Hoshi no Love Song》两张单曲，VGMdb标注「Jun Maeda × yanaginagi」。",
+      "source": "VGMdb · https://vgmdb.net/artist/5524",
+      "evidence": "Killer Song / Jun Maeda × yanaginagi FJCD-0001",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 430,
+      "content": "2013年《TYPE-MOON Fes. ~10TH ANNIVERSARY Blu-ray Disc BOX~》中，やなぎなぎ以「nagi」名义参与演出，是型月十周年纪念影像。",
+      "source": "VGMdb · https://vgmdb.net/artist/5524",
+      "evidence": "TYPE-MOON Fes. ~10TH ANNIVERSARY Blu-ray Disc BOX~ [Limited Edition] ... Performer (as nagi)",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 431,
+      "content": "fripSide是2002年2月由作曲家八木沼悟志（Sat）与主唱Nao组成的二人组，2006年正式成为Visual Arts旗下。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/FripSide",
+      "evidence": "originally formed by composer Satoshi Yaginuma (Sat) and singer Nao in February 2002.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 432,
+      "content": "fripSide为大量美少女游戏唱过主题曲，还专门发行过两张《fripSide PC game compilation》合辑，分别于2012年和2015年推出。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/FripSide",
+      "evidence": "fripSide PC game compilation vol. 01 (2012) and vol. 02 (2015)",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 433,
+      "content": "声优南条爱乃2009年接替Nao成为fripSide主唱，同年11月4日以《Only My Railgun》重新出道，2022年4月毕业。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/FripSide",
+      "evidence": "Voice actress Yoshino Nanjō replaced Nao as the new lead singer of fripSide.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 434,
+      "content": "Zwei是Megu（贝斯、队长）和Ayumu（主唱）的女子二人组，2003年6月结成、2004年以《Movie Star》出道，2024年5月活动休止。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/Zwei",
+      "evidence": "MeguとAyumuの女性2人組からなる音楽ユニット。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 435,
+      "content": "Zwei演唱的《拡張プレイス》是PS3/Xbox 360版《ROBOTICS;NOTES》的OP，动画版OP则换成《純情スペクトラ》。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/Zwei",
+      "evidence": "PS3・Xbox 360用ゲームソフト『ROBOTICS;NOTES』オープニングテーマ",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 436,
+      "content": "Zwei移籍5pb.Records后的首张单曲《小指のパラドックス》，是Xbox 360游戏《Memories Off ゆびきりの記憶》的OP。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/Zwei",
+      "evidence": "2度目のレーベル移籍第1弾シングル『小指のパラドックス』をリリース。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 437,
+      "content": "UNDER17是桃井はるこ（主唱）和小池雅也（吉他）的二人组合，2002年启动，明确以「把萌系歌曲做到极致」为目标。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/UNDER17",
+      "evidence": "「萌えソングをきわめる」ことを目的に結成された音楽ユニット",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 438,
+      "content": "UNDER17的首张专辑干脆叫《美少女ゲームソングに愛を！！》，组合名还解释成「即使卖的是18禁游戏，内心依然纯洁」。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/UNDER17",
+      "evidence": "美少女ゲームソングに愛を！！ / 十八歳未満禁止で販売されているゲームであっても、心は純粋である",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 439,
+      "content": "志仓千代丸小学写BASIC投稿游戏，中学受BOØWY影响组乐队；进游戏业界前当过程序员，过的是「白天编程、夜里玩乐队」的生活。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/志倉千代丸",
+      "evidence": "昼はプログラミング、夜はバンド活動",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 440,
+      "content": "志仓千代丸与声优宫村优子组过乐队loose@rouse，他担任吉他；乐队还负责KID《想い出にかわる君 ~Memories Off~》的主题曲《インモラル・インパルス》。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Chiyomaru_Shikura",
+      "evidence": "collaborated with Yūko Miyamura, composing music for the band loose@rouse",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 441,
+      "content": "志仓不仅是作曲家，还在自己提供歌曲的KID游戏《想い出にかわる君 ~Memories Off~》里声演了飞田扉（トビー）。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/志倉千代丸",
+      "evidence": "自ら楽曲提供したKIDの『想い出にかわる君 〜Memories Off〜』の飛田扉役",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 442,
+      "content": "志仓2005年离开Scitron参与创立5pb.并任社长；2011年5pb.与AG-ONE合并成MAGES.后继续任社长，2023年退任会长。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Chiyomaru_Shikura",
+      "evidence": "In April 2005, he founded 5pb. Inc. after stepping down as director of Scitron.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 443,
+      "content": "志仓把「把B段扩展到16小节来推高副歌」的作曲手法戏称为「テトリス」（俄罗斯方块）；他还习惯先写故事笔记再填词。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/志倉千代丸",
+      "evidence": "Bメロを16小節にするなどといったサビを盛り上げる要素 / リリックノートと照らし合わせながら書き起こす",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 444,
+      "content": "2008年起志仓千代丸与桃井はるこ共同主持FM NACK5广播节目《THE WORKS》，两位Galgame音乐圈名人聊了多年。",
+      "source": "Wikipedia(ja) · https://ja.wikipedia.org/wiki/志倉千代丸",
+      "evidence": "2008年4月 桃井はること共にFM NACK5のラジオ番組『THE WORKS』を担当",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 445,
+      "content": "《命运石之门》动画OP《Hacking to the Gate》由いとうかなこ演唱；游戏版OP《スカイクラッドの観測者》也是她唱，由志仓作曲。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "the opening theme is 'Hacking to the Gate' by Kanako Ito; 'Sky Clad Observer' was composed by Chiyomaru Shikura",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 446,
+      "content": "《命运石之门》动画ED《刻司ル十二ノ盟約》由榊原ゆい演唱，片尾却署名「FES」——这来自她在《Chaos;Head》配音的角色岸本あやせ。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "in ending credits she is mentioned as FES from Chaos;Head 'Phantasm' band",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 447,
+      "content": "榊原ゆい身兼声优与歌手，演唱过《H2O》OP《片翼のイカロス》和《Happiness!》ED《Magical★Generation》等多部视觉小说主题曲。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Yui_Sakakibara",
+      "evidence": "Katayoku no Icarus - H2O: Footprints in the Sand opening theme",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 448,
+      "content": "《命运石之门》游戏五首主要主题歌里，第3、5首由榊原ゆい演唱，其余三首由いとうかなこ演唱，分工十分明确。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Steins;Gate",
+      "evidence": "The third and fifth songs are sung by Yui Sakakibara while the other ones are sung by Kanako Itō.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 449,
+      "content": "冈崎律子2004年5月突然去世，《交响乐之雨》成了她生前最后一个项目，也是她唯一参与的视觉小说。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Symphonic_Rain",
+      "evidence": "This was the last project, as well as the only visual novel, involving Okazaki",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 450,
+      "content": "《交响乐之雨》10首可演奏歌曲收录于2004年5月26日发行的《Rainbow》，由五位女主角声优与冈崎律子演唱；同年12月又推出纪念专辑《For RITZ》。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Symphonic_Rain",
+      "evidence": "the ten songs available for the player to play during gameplay were released on an image song album entitled Rainbow",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 451,
+      "content": "《交响乐之雨》在2004年Getchu萌系游戏大赏里拿到音乐部门第4名，剧本和综合也同为第4，音乐表现广受认可。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Symphonic_Rain",
+      "evidence": "In the Getchu.com 2004 Moe Game Ranking, Symphonic Rain placed 4th in the Music category",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 452,
+      "content": "天门本名白川笃史，1971年10月4日生，曾是Falcom Sound Team J.D.K.成员，以《Brandish》等配乐闻名，2002年离开Falcom后加入minori。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Tenmon_(composer)",
+      "evidence": "He worked in the Nihon Falcom Corporation as one of the members of Falcom Sound Team J.D.K.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 453,
+      "content": "1999年，还在Falcom上班的天门，为同事新海诚的个人短片《她与她的猫》配乐；两人后来合作了《星之声》《秒速5厘米》等多部作品。",
+      "source": "Bangumi · https://bgm.tv/person/2065",
+      "evidence": "1999年、日本ファルコムに在籍する傍らで、当時、同社のCGクリエイターであった新海誠のプライベート作品『彼女と彼女の猫』の音楽も担当",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 454,
+      "content": "2009年发行的《Promise》是纪念天门与新海诚合作十周年的交响专辑，由澳大利亚悉尼的Eminence Symphony Orchestra演奏。",
+      "source": "Wikipedia(en) · https://en.wikipedia.org/wiki/Tenmon_(composer)",
+      "evidence": "performed by the Eminence Symphony Orchestra, based in Sydney, Australia, ... celebrating ten years of collaboration between Tenmon and Shinkai",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 455,
+      "content": "天门自称从没学过钢琴等乐器，全靠自学作曲，也不太懂音乐理论；他却以钢琴、小提琴基调的优美旋律著称。",
+      "source": "Bangumi · https://bgm.tv/person/2065",
+      "evidence": "ピアノなどの楽器は一切習っておらず自己流であり、音楽理論、作曲理論にも疎いという。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 456,
+      "content": "MangaGamer于2008年由Overdrive等四家日本成人游戏公司合资成立，首作《Edelweiss》与《日なたぼっこ》同在7月10日发售。",
+      "source": "Wikipedia · https://en.m.wikipedia.org/wiki/MangaGamer",
+      "evidence": "Founded 2008; Founder Overdrive, Tarte, Nexton, Circus; he convinced several other Japanese eroge companies (Tarte, Nexton and Circus) to take part in a joint venture; Edelweiss July 10, 2008; Hinatabokko July 10, 2008",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 457,
+      "content": "MangaGamer早期由日本母语者翻译，质量常被玩家吐槽；从《Soul Link》起改由英语母语的国际团队负责翻译与编辑，质量才明显提升。",
+      "source": "Wikipedia · https://en.m.wikipedia.org/wiki/MangaGamer",
+      "evidence": "Starting with Soul Link, translation and editing is handled by an international team of native English speakers, resulting in an increased quality.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 458,
+      "content": "MangaGamer还当过“翻译中介”：多次促成民间翻译组与日本厂商谈判，把粉丝翻译直接转正为官方发行版。",
+      "source": "Wikipedia · https://en.m.wikipedia.org/wiki/MangaGamer",
+      "evidence": "MangaGamer has served as a mediator in talks between several fan translation groups and Japanese game companies that ended in deals made to officially release said translations through MangaGamer.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 459,
+      "content": "JAST USA成立于1996年，创始人Peter Payne，首批发行的是《Season of the Sakura》和《Three Sisters' Story》两款游戏。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/JAST_USA",
+      "evidence": "It was founded in 1996, and their first game releases were Sakura Soft's Season of the Sakura and JAST's Three Sisters' Story.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 460,
+      "content": "JAST USA这名字原本来自日本母公司JAST；2000年日本JAST关闭后，公司只好另创Peach Princess品牌继续做生意。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/JAST_USA",
+      "evidence": "JAST USA was so named because it was originally affiliated with JAST (the Japanese company), but with the closure of JAST in 2000, the company created the subsidiary Peach Princess (because there was no longer a JAST to be affiliated with).",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 461,
+      "content": "JAST USA在2005年从CD Bros手中收购了G-Collections，2015年又把各子品牌全部并回母公司统一运营。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/JAST_USA",
+      "evidence": "In 2005, JAST acquired G-Collections from CD Bros., as it left the US market.; In 2015, all brands were folded back into the parent company, JAST USA, to improve overall brand recognition in a market growing more competitive.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 462,
+      "content": "2018年Anime Expo上，JAST USA新品牌JAST BLUE一口气拿下Nitro+chiral五部BL游戏授权，包括《DRAMAtical Murder》等。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/JAST_USA",
+      "evidence": "In 2018 during Anime Expo, its newer branch called JAST BLUE, which focuses on boys' love games, announced license acquirements of Nitro+chiral's titles Sweet Pool, Lamento: Beyond the Void, Togainu no Chi, DRAMAtical Murder, and Slow Damage.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 463,
+      "content": "Sekai Project的起点是2007年翻译《School Days》的同人小组，后来与JAST USA合作，把这份民间翻译变成了官方英文版。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Sekai_Project",
+      "evidence": "Sekai Project originated in 2007 as a fan translation group translating the visual novel School Days. They later partnered with publisher JAST USA, turning their fan translation into the official English version of the game.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 464,
+      "content": "Sekai Project直到2014年才上Steam，首款作品是6月17日发售的《World End Economica episode.01》。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Sekai_Project",
+      "evidence": "Sekai Project began publishing games on Steam in 2014; their first title was World End Economica episode.01, released in June.; World End Economica episode.01 | Spicy Tails | June 17, 2014",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 465,
+      "content": "Sekai Project把成人版放在合作公司Denpasoft官网卖，Steam只上架全年龄版，这套双轨制是当年的常见操作。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Sekai_Project",
+      "evidence": "Since Steam does not typically allow adult games to be sold on their platform, Sekai Project releases their adult titles through their partner company Denpasoft.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 466,
+      "content": "2018年Sekai Project专门开设主机部门Sekai Games，此后家用机版的发行与营销都由这个部门负责。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Sekai_Project",
+      "evidence": "In 2018, Sekai Project opened Sekai Games, a console-focused division within the company structure. Since then, Sekai Games has handled all publishing and marketing for their console releases.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 467,
+      "content": "HIKARI FIELD在2022年7月满六岁时宣布：六年里发行了30款美少女游戏国际中文版、5款音声中文版，合作品牌超20个。",
+      "source": "哔哩哔哩动态 · https://m.bilibili.com/dynamic/201124170?type=2",
+      "evidence": "今天我们HIKARI FIELD满6岁了。过去6年间，我们制作并发行了多达30款美少女游戏国际中文版产品……我们还制作并发行了5款音声中文版产品……截止到2022年7月，HIKARI FIELD已与超过20个日本美少女游戏品牌建立了合作关系。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 468,
+      "content": "HIKARI FIELD从2020年起上线自营商城HIKARI FIELD STORE，还研发了独立客户端，想摆脱只靠第三方平台卖中文版的局面。",
+      "source": "哔哩哔哩动态 · https://m.bilibili.com/dynamic/201124170?type=2",
+      "evidence": "我们还自2020年起上线公测了自主商城HIKARI FIELD STORE并研发了独立游戏客户端HIKARI FIELD CLIENT，为未来的长期发展奠定了坚实基础。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 469,
+      "content": "2014年11月Sekai Project为《CLANNAD》英文版发起Kickstarter，原定14万美元，最后筹到超过50万美元。",
+      "source": "Wikipedia · https://en.wikipedia.org/wiki/Sekai_Project",
+      "evidence": "In November 2014, they launched a Kickstarter campaign to fund an English release of the visual novel Clannad. The campaign exceeded its goal of US$140,000 and ended up raising over US$500,000.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 470,
+      "content": "《Narcissu》十周年纪念合集在Kickstarter上由1337人支持，筹得97,550美元，超出了7.5万美元的目标。",
+      "source": "Kickstarter · https://www.kickstarter.com/projects/sekaiproject/narcissu-10th-anniversary-anthology-project",
+      "evidence": "1,337 backers pledged $97,550 to help bring this project to life.; $97,550 pledged of $75,000 goal",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 471,
+      "content": "《Narcissu》众筹页透露，这款无选项的绝症题材视觉小说全球下载早已破百万，Steam版也有超12.7万次下载。",
+      "source": "Kickstarter · https://www.kickstarter.com/projects/sekaiproject/narcissu-10th-anniversary-anthology-project",
+      "evidence": "The games became known for their high production quality and touching story and were eventually downloaded over a million times worldwide.; over 127k downloads",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 472,
+      "content": "2015年《Muv-Luv》系列英文版众筹最终有7890人支持，筹得1,255,444美元，是视觉小说众筹史上的大里程碑。",
+      "source": "Kickstarter · https://www.kickstarter.com/projects/muvluv/muv-luv-a-pretty-sweet-visual-novel-series",
+      "evidence": "7,890 backers pledged $1,255,444 to help bring this project to life.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 473,
+      "content": "《Muv-Luv》那次众筹承诺英文化五款游戏，最后一款《光子旋律》直到2022年才发行，玩家足足等了五年。",
+      "source": "3DM · https://www.3dmgame.com/news/13836_hot/",
+      "evidence": "在2015年，《Muv-Luv》系列开发商在Kickstarter上成功筹集了超过100万美元，将这一知名视觉小说（共五款游戏）推出欧美版……现在，五年过去了，他们终于准备发行“光子旋律”，这是向支持者承诺的最后一款游戏",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 474,
+      "content": "MangaGamer曾与minori合作募资，想靠《eden*》和《Supipara》的收入补齐续章，甚至期待未来日英同步首发。",
+      "source": "MangaGamer · https://mangagamer.org/supipara/",
+      "evidence": "After releasing eden* on Steam, our goal is to fund the localization of their most ambitious title, Supipara.; Should we be successful, we may be able to see simultaneous English/Japanese releases of future minori titles, or even English first releases!",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 475,
+      "content": "萌系游戏大赏2006年以“美少女游戏大奖”之名创办，同年12月公布首届结果，2009年度起才改名“萌えゲーアワード”。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "『美少女ゲームアワード』という名称で2006年より開催され、同年12月に第1回受賞作品が発表された。その後毎年開催され、2009年度より『萌えゲーアワード』と名称を変更して開催されている",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 476,
+      "content": "萌系游戏大赏首届（2006年度）大赏，是戏画（戯画）的《青空下的约定》（この青空に約束を—）。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "2006年度 大賞 この青空に約束を— 戯画",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 477,
+      "content": "2007年度大赏是PULLTOP的《遥仰凰华》，2008年度则是AKABEiSOFT2的《G线上的魔王》，连续两年被品牌大厂包揽。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "2007年度 大賞 遥かに仰ぎ、麗しの PULLTOP; 2008年度 大賞 G線上の魔王 あかべぇそふとつぅ",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 478,
+      "content": "2013年度萌系游戏大赏大赏颁给了Navel的《近月少女的礼仪》，同一年《灰色的乐园》只拿到准大赏。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "2013年度 大賞 月に寄りそう乙女の作法 Navel; 準大賞 グリザイアの楽園 フロントウイング",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 479,
+      "content": "2014与2015年度大赏分别是sprite《苍之彼方的四重奏》和枕社《樱之诗》，后来都成了各自品牌的代表作。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "2014年度 大賞 蒼の彼方のフォーリズム sprite; 2015年度 大賞 サクラノ詩 -櫻の森の上を舞う- 枕",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 480,
+      "content": "2018年度萌系游戏大赏大赏是Key的《Summer Pockets》，它还同时拿下6月月间赏和玩家支持金赏。",
+      "source": "百度百科 · https://baike.baidu.com/item/Summer%20Pockets/20273771",
+      "evidence": "《Summer Pockets》获萌系游戏大赏2018大赏、年度大赏、6月月间赏和玩家支持金赏",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 481,
+      "content": "2019年度大赏相当另类：Qruppo的《住在像拔作游戏一样的岛上的贫乳该如何是好？2》拿下了大赏。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "2019年度 大賞 抜きゲーみたいな島に住んでる貧乳はどうすりゃいいですか?2 Qruppo",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 482,
+      "content": "2020年度大赏是Lose的《爱上火车 Last Run!!》，2023年度则是枕社续作《樱之刻》，两部都是情怀向作品。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "2020年度 大賞 まいてつ Last Run!! Lose; 2023年度 大賞 サクラノ刻 -櫻の森の下を歩む- 枕",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 483,
+      "content": "2021年EXNOA申请并注册了“萌えゲーアワード”商标，如今这个奖项名已是注册在案的商标。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "2021年にEXNOAが『萌えゲーアワード』の商標を出願・登録しており、公式サイト末尾にその旨が記載されている。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 484,
+      "content": "2024年度起大赏改用积分制：用户投票、发售后30天下载量、月间赏与月销量都折算成积分决定获奖。",
+      "source": "Wikipedia · https://ja.m.wikipedia.org/wiki/萌えゲーアワード",
+      "evidence": "2024年度の公式案内では、大賞やシナリオ賞などについて、ユーザー投票数、発売後30日間のダウンロード販売数、月間賞の獲得、月間の販売実績をそれぞれポイントに換算し、合計点で受賞作品を決定する具体的な配点が示された。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 485,
+      "content": "Getchu的美少女游戏大赏从2003年办到2023年；2004年曾叫“MOEゲーランキング”，2009年又叫“这游戏绝对要玩!!”。",
+      "source": "Wikipedia · https://ja.wikipedia.org/wiki/Getchu.com",
+      "evidence": "2003年から2023年にかけてげっちゅ屋が毎年主催していた……2004年には「MOEゲーランキング」、2005年には「美少女ゲーム ユーザーランキング」、2006年から2008年にかけては「Getchu.com美少女ゲームランキング」、2009年には「このゲームは“絶対”プレイしとけ!!」",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 486,
+      "content": "Getchu大赏角色单元里，《近月少女的礼仪》樱小路露娜2012到2014年三连冠，成为首个进名人堂、禁止再参赛的角色。",
+      "source": "百度百科 · https://baike.baidu.com/item/美少女游戏大奖/66247822",
+      "evidence": "《近月少女的礼仪》的角色樱小路露娜于2012年至2014年三次获得奖项，并因此成为首个进入大赏名人堂的角色；按照评选规则，进入名人堂的角色被禁止再次参赛",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 487,
+      "content": "Getchu美少女游戏大赏每年2月公布上一年投票结果，在Galgame圈常被比作“电影界的奥斯卡”。",
+      "source": "百度百科 · https://baike.baidu.com/item/美少女游戏大奖/66247822",
+      "evidence": "该奖项于每年2月公布上一年度发售作品的投票评奖结果; 曾被类比为电影界的奥斯卡奖",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 488,
+      "content": "任天堂eShop称《猫娘乐园》系列全球销量已超200万份，Switch版还支持简繁中文、英文与日文。",
+      "source": "Nintendo eShop · https://ec.nintendo.com/AU/en/titles/70010000009892",
+      "evidence": "NEKOPARA, a famous PC adventure game that has sold over 2 million copies of series worldwide, is out for Nintendo Switch!; available in (Traditional & Simplified) Chinese, English, and Japanese",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 489,
+      "content": "据3DM报道，《猫娘乐园》九成以上销售额来自日本以外，其中一半以上来自中国——真正的“墙内开花墙外香”。",
+      "source": "3DM · https://www.3dmgame.com/original/3743468.html",
+      "evidence": "本作有百分之九十以上的销售额来自日本以外的国家，而在这其中又有百分之五十以上来自中国",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 490,
+      "content": "《猫娘乐园》靠“先发全年龄版、再补成人补丁”绕过Steam审核，被不少玩家视为Steam首款成人游戏的经典套路。",
+      "source": "3DM · https://www.3dmgame.com/original/3743468.html",
+      "evidence": "利用Steam审查机制中，对游戏后期更新内容较为松散的漏洞，在游戏以“全年龄版本”发售之后，再补上可以解锁成人内容的补丁……也能给玩家留下“Steam上首款成人游戏”的好印象",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 491,
+      "content": "2018年9月《睡衣店：爱情故事》上架Steam，成人内容完全无删减，被玩家视为平台对“小黄油”松绑的信号。",
+      "source": "游侠网 · https://www.ali213.net/news/html/2018-9/382693.html",
+      "evidence": "一款名为《Negligee: Love Stories》的视觉小说上架了Steam，因其成人内容完全无删减，让人觉得Steam是不是妥协了？",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 492,
+      "content": "2018年5月Valve突然警告《哈尼炮》《猫娘乐园》等游戏修改成人内容，遭玩家和厂商抗议后很快撤回，改为上线偏好筛选。",
+      "source": "3DM · https://www.3dmgame.com/original/3743468.html",
+      "evidence": "2018年5月，包括《哈尼炮》的开发者……都突然收到了来自Valve的邮件警告……在这次警告没发出多少天，Steam就将其撤回了……“回归原点，给游戏开发者最大的自由”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 493,
+      "content": "2017年1月G胖在Reddit的AMA上被问到成人游戏，他回答要靠“开发者分级标准”和“用户推荐工具”两头一起解决。",
+      "source": "3DM · https://www.3dmgame.com/original/3743468.html",
+      "evidence": "2017年1月，G胖——加布洛根·纽维尔在著名的社交网站Reddit上……发起了一次“AMA”活动……他认为，当下的Steam需要做的事情有两件：一是面对开发者类型划分标准……二则是面对用户群体的游戏推荐工具",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 494,
+      "content": "2014年7月的《樱花之魂》开发团队其实没有日本血统，却在Steam爆红，让业界看到日式视觉小说的海外市场。",
+      "source": "3DM · https://www.3dmgame.com/original/3743468.html",
+      "evidence": "2014年7月，发售的一款名为《樱花之魂》(Sakura Spirit)的游戏……虽然看上去像是个再常见不过的日本“废萌游戏”，但它的制作团队却没有一点“日本血统”……让《樱花之魂》迅速成为了“视觉小说”类型下，最为火热的作品之一",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 495,
+      "content": "2022年初JAST的《装甲恶鬼村正》被Steam以“BAN”方式永久拒绝上架，最后转投GOG平台才发行了英文版。",
+      "source": "3DM · https://www.3dmgame.com/original/3743468.html",
+      "evidence": "这次Valve直接用“BAN”的方式，断绝了本作在此后，一切上架的可能性……英文版的《装甲恶鬼村正》，已将阵地转移至隔壁的GOG平台",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 496,
+      "content": "2017年底《家的钥匙》被Steam拒审，发行方追问原因时，Steam明确回答：觉得游戏含有“恋童情节”。",
+      "source": "3DM · https://www.3dmgame.com/original/3743468.html",
+      "evidence": "Steam方面非常明确地回答了发行者们：我们觉得你们的游戏含有“恋童情节”。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 497,
+      "content": "《Fate/stay night REMASTERED》2024年8月7日登陆Steam/Switch，是型月首部商业作品20周年纪念，首次支持英文和简体中文。",
+      "source": "Steam · https://store.steampowered.com/app/2396980/Fatestay_night_REMASTERED/",
+      "evidence": "A remastered version of Fate/stay night, fantasy action drama visual novel and TYPE-Moon's first-ever commercial release in 2004, will be released on Steam for its 20th anniversary.; series-first adaptation into languages such as English and Simplified Chinese; Release Date: 7 Aug, 2024",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 498,
+      "content": "《Summer Pockets》Steam版自2022年3月14日起支持中文，PC版之后又陆续推出多平台版本，包括Switch。",
+      "source": "百度百科 · https://baike.baidu.com/item/Summer%20Pockets/20273771",
+      "evidence": "该作steam平台发售版本自2022年3月14日起支持中文; 后续陆续发行多平台版本",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 499,
+      "content": "《Muv-Luv》在视觉小说数据库VNDB上评分位列第一；系列正传现已上线Steam并支持官方中文。",
+      "source": "百度百科 · https://baike.baidu.com/item/Muv-Luv/855092",
+      "evidence": "在视觉小说数据库VNDB上评分位列第一……系列正传《Muv-luv》、《Muv-luv Alternative》上线Steam平台，支持官方中文。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 500,
+      "content": "Visual Arts早在1991年就成立，旗下有Key等60多个游戏品牌，还自研了AVG32、RealLive、Siglus等引擎。",
+      "source": "百度百科 · https://baike.baidu.com/item/Visual%20Arts/69495917",
+      "evidence": "1991年，Visual Arts成立……旗下拥有Key、ZERO、catwalk、Frill、Bonbee等超过60个游戏品牌……自行开发了AVG32、RealLive、Siglus、FlixEngine等游戏引擎",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 501,
+      "content": "2023年7月27日Visual Arts把股份转给腾讯成为子公司，Key品牌归腾讯，创始人马场隆博退休转任顾问。",
+      "source": "百度百科 · https://baike.baidu.com/item/Visual%20Arts/69495917",
+      "evidence": "2023年7月27日，Visual Arts将股份转让给腾讯，成为腾讯的子公司; 马场隆博因年事已高宣布隐退，转任公司顾问，天云玄树（丘野塔也）接任社长",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 502,
+      "content": "Nitro+成立于2000年6月；2024年6月CyberAgent以167亿日元收购其72.5%股份，把它收为子公司。",
+      "source": "Wikipedia · https://en.m.wikipedia.org/wiki/Nitro%2B",
+      "evidence": "Founded June 2000; In June 2024, Nitroplus announced that CyberAgent acquired 72.5% of the company for 16.7 billion yen, making it a subsidiary.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 503,
+      "content": "Nitro+的年度音乐节“Nitro Super Sonic”从2000年起每年办，2006年起由Super Sonico担任吉祥物。",
+      "source": "Wikipedia · https://en.m.wikipedia.org/wiki/Nitro%2B",
+      "evidence": "Nitroplus has held their music festival every year since 2000.; Super Sonico is the mascot of Nitroplus's annual music festival event \"Nitro Super Sonic\" since 2006.",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 504,
+      "content": "Key与Wright Flyer Studios合作的手游《绯染天空》2022年2月开服，三天注册破100万，麻枝准亲自写剧本。",
+      "source": "百度百科 · https://baike.baidu.com/item/Visual%20Arts/69495917",
+      "evidence": "2019年11月宣布与Wright Flyer Studios合作推出手游《绯染天空》……于2022年2月10日正式开服……开服三天内注册用户突破100万人; 《绯染天空》(Heaven Burns Red)由麻枝准负责剧情",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 505,
+      "content": "现柚子社副社长曾在“软伦”（计算机软件伦理机构）当过理事，日本成人游戏圈和审查机构的关系比想象中近。",
+      "source": "3DM · https://www.3dmgame.com/original/3743468.html",
+      "evidence": "现YuZusoft（柚子社）的副社长，也曾经担任过“软伦”的理事职务",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 506,
+      "content": "“Nice boat.”的句点是梗的一部分：4chan网友把挪威渡船截图配上这句话跟帖，从此成了那部欧洲风景片和《School Days》最终话的代名词。",
+      "source": "萌娘百科（哔哩哔哩转载） · https://www.bilibili.com/read/cv25095911",
+      "evidence": "其中的一个跟贴是片中一艘挪威渡船的截图被配上了“Nice boat.”的文字评论",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 507,
+      "content": "《School Days》最终话停播前一天，京都发生手斧少女弑父事件；因动画含相似内容自主规制，神奈川电视台深夜时段整体换成欧洲风景片。",
+      "source": "萌娘百科（哔哩哔哩转载） · https://www.bilibili.com/read/cv25095911",
+      "evidence": "原本预定播出的该集动画因含有与事件相似的内容自主规制而停播；无预警地将当时深夜动画的时段完全替换为在欧洲拍摄的风景片节目",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 508,
+      "content": "地上波停播约一周后，AT-X播出《School Days》最终话，最后一幕竟真的是小船，网友感叹“果真为Nice boat”，这个梗就此闭环。",
+      "source": "萌娘百科（哔哩哔哩转载） · https://www.bilibili.com/read/cv25095911",
+      "evidence": "最后的一幕竟真的是在小船上 果真为“Nice boat.”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 509,
+      "content": "HKG字幕组把风景片与《School Days》OP剪成“11.5话”，误导许多人以为当初是播到一半被切断；其实那晚根本没播任何动画内容。",
+      "source": "萌娘百科（哔哩哔哩转载） · https://www.bilibili.com/read/cv25095911",
+      "evidence": "实际上在神奈川电视台当日深夜根本就没有播出任何动画相关内容，而是将整个近半小时的动画播出时段完全替换成了风景片",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 510,
+      "content": "官方玩梗速度惊人：2007年10月6日《ef - a tale of memories.》第一话，自行车卷起的纸条上已写着“nice boat”，距事件不到一个月。",
+      "source": "萌娘百科（哔哩哔哩转载） · https://www.bilibili.com/read/cv25095911",
+      "evidence": "于2007/10/6播出的动画《ef-a tale of memories.》的第一话中，此时离事件发生还不到1个月；自行车卷起的纸条上就已经写上了“nice boat”的字样",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 511,
+      "content": "《School Days》OVA《魔法少女心》里，桂言叶的妹妹桂心坐着写有“Nice Boat”的船，在姐姐用电锯砍出的血河中漂流，堪称自己玩自己的梗。",
+      "source": "萌娘百科（哔哩哔哩转载） · https://www.bilibili.com/read/cv25095911",
+      "evidence": "桂言叶的妹妹桂心坐着一条写着「Nice Boat」的船在姐姐用电锯砍出的血河中漂流",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 512,
+      "content": "2009年《小凉宫春日的忧郁》网络首播直接恶搞Nice Boat，观众疯狂重载数小时，YouTube却只赏了46秒风景片。",
+      "source": "萌娘百科（哔哩哔哩转载） · https://www.bilibili.com/read/cv25095911",
+      "evidence": "所有人疯狂重载了数个小时 YOUTUBE却赏给观众一个46秒的nice boat",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 513,
+      "content": "Nice Boat还衍生出变体：《K-ON!》秋山澪走光用蓝白碗打码被称“Nice Bowl”，《孤独摇滚！》则用大坝泄洪替代呕吐镜头称“Nice dam.”。",
+      "source": "萌娘百科（哔哩哔哩转载） · https://www.bilibili.com/read/cv25095911",
+      "evidence": "全世界网友们便用同样有和谐意味的nice boat加以变体成「Nice Bowl」；动画《孤独摇滚！》第5话中...用多个日本知名水坝开闸泄洪的场景将其替换",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 514,
+      "content": "中文宅圈把Nice Boat叫“好船”“和谐号”，缩写为“NB”，后来引申成调侃作品被和谐、跳票或内容突然被替换的通用模因。",
+      "source": "百度百科 · https://baike.baidu.com/item/nice%20boat/7959741",
+      "evidence": "常写作“Nice Boat”或简写“NB”，代指因突发事件导致影视内容被替换的现象",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 515,
+      "content": "“白学”仿“红学”而来：粉丝像研究《红楼梦》一样深挖《白色相簿2》的情感纠葛，2013至2014年左右成为网络流行语。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%99%BD%E5%AD%A6%E5%AE%B6/19443276",
+      "evidence": "正如同中国四大名著之一的《红楼梦》被许多学者进行研究，渐渐的就有了“红学”的说法一样；2013年至2014年左右由系列游戏《白色相簿2》...衍生出的网络流行语",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 516,
+      "content": "“明明是我先的”出自冬马和纱独白“是我，是我先，明明都是我先来的……接吻也好，XX也好”，后被网友套进各种场景疯狂模仿。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%99%BD%E5%AD%A6%E5%AE%B6/19443276",
+      "evidence": "是我，是我先，明明都是我先来的……XX也好，XX也好，还是XXX也好。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 517,
+      "content": "“为什么你这么熟练啊！你和雪菜……接吻过多少次了！”这句冬马台词被白学家解读出多重“真正含义”，成了出圈名梗。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%99%BD%E5%AD%A6%E5%AE%B6/19443276",
+      "evidence": "冬马和纱：“为什么你这么熟练啊！”“你和雪菜……接吻过多少次了！”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 518,
+      "content": "雪菜句式也被玩坏：“为什么会变成这样呢……第一次，有了喜欢的人；第一次交到了一生的挚友。”专门调侃两件好事撞出坏结果。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%99%BD%E5%AD%A6%E5%AE%B6/19443276",
+      "evidence": "为什么会变成这样呢……第一次，有了喜欢的人；第一次交到了一生的挚友。该句式被用于表达一种“本该美好的两件事情却有了一个坏结果”的心情",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 519,
+      "content": "2015年S1论坛办“白学惨案”党争表演赛，以票数定禁言月数，押“雪菜真爱”的白学家被禁言16个月，还能靠众筹抽签解封。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%99%BD%E5%AD%A6%E5%AE%B6/19443276",
+      "evidence": "选择了“雪菜真爱”的白学家被处以16个月禁言；想马上解封可通过众筹随机抽选，配合斗鱼直播联动",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 520,
+      "content": "因白学家四处刷台词，网上流行起“书上说见到白学家，当场打死”“进入白学现场请戴好安全帽”的表情包。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E7%99%BD%E5%AD%A6%E5%AE%B6/19443276",
+      "evidence": "因此，又产生了“书上说见到白学家，当场打死”、“进入白学现场请戴好安全帽”的系列表情包",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 521,
+      "content": "NTR是日语“寝取られ”（Ne To Ra Re）的罗马音缩写，因汉语拼音被中文网友戏称“牛头人”，指恋人被他人夺走的桥段。",
+      "source": "百度百科 · https://baike.baidu.com/item/NTR/4898216",
+      "evidence": "NTR，网络热词，日文“寝取られ”（Ne To Ra Re）的罗马拼音缩写，意为“他人强占配偶、对象”。因汉语拼音的原因又有“牛头人”的说法",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 522,
+      "content": "2024年8月，《缘之空》开发商Sphere在推特发文称“被教会了中文圈著名梗‘骨科’的含义”，评论区一片调侃。",
+      "source": "游民星空 · https://www.gamersky.com/news/202408/1807459.shtml",
+      "evidence": "《缘之空》开发商Sphere在推特发文称，被教会了中文圈著名梗“骨科”的含义",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 523,
+      "content": "Fan Disc（FD）是厂商给热门作发的扩充光碟，常含后日谈、短篇、小游戏、访谈和鉴赏模式，目的就是延长原作生命周期。",
+      "source": "百度百科 · https://baike.baidu.com/item/Fan%20Disc/3489736",
+      "evidence": "其起因是延长原作生命周期，内容包括新图像、音乐、小游戏、访谈、短篇故事集、后日谈或补充故事",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 524,
+      "content": "《魔法少女奈叶》的原点其实是一款FD迷你游戏：2001年《Triangle Heart》系列的Fan Disc《莉莉卡露玩具箱》首次收录。",
+      "source": "百度百科 · https://baike.baidu.com/item/Fan%20Disc/3489736",
+      "evidence": "其2001年的Fan Disc《莉莉卡露玩具箱》中首次出现了以《魔法少女奈叶》为题的迷你游戏，被视为《魔法少女奈叶》的原点",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 525,
+      "content": "部分FD影响力反超原作，百度百科举的例子包括《莉莉卡露玩具箱》和《近月》的FD，粉丝光盘有时比本篇还出名。",
+      "source": "百度百科 · https://baike.baidu.com/item/Fan%20Disc/3489736",
+      "evidence": "存在部分Fan Disc名气或销量超过原作的例子，如《莉莉卡露玩具箱》、《近月》的FD等",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 526,
+      "content": "《缘之空》的Fan Disc《悠之空》2009年9月25日发售，接续本篇穹线，并新增伊福部八寻线与仓永梢线。",
+      "source": "游民星空 · https://www.gamersky.com/news/202408/1807459.shtml",
+      "evidence": "Fan disc版的《悠之空》（ハルカナソラ）于2009年9月25日发售，接续本篇当中的主线——穹线，并增加前作《缘之空》中所没有的伊福部八寻线和仓永梢线",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 527,
+      "content": "2023年公布的《秋之回忆8：无垢少女 for Dearest》就是FD，专门讲本篇结局之后的故事，走“给角色幸福今后”的路线。",
+      "source": "百度百科 · https://baike.baidu.com/item/Fan%20Disc/3489736",
+      "evidence": "2023年，作为《秋之回忆8》Fan Disc的《秋之回忆8:无垢少女 for Dearest》公布，将讲述游戏结局之后的故事；旨在为角色带来幸福的“今后”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 528,
+      "content": "《命运石之门0》共通线提到的JAXA大有来头：那里既是《机器人笔记》女主濑乃宫秋穗的父亲，也是长大后的天王寺绹的工作单位。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/158684461",
+      "evidence": "这是R;N女主濑乃宫秋穗的父亲，以及S;G店长女儿天王寺绹的工作地点",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 529,
+      "content": "S;G0里Amadeus被吐槽与《机器人笔记》大Boss君岛孝“几乎完全一致”；君岛孝10年前已死，靠留在电脑里的灵魂策划阴谋。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/158684461",
+      "evidence": "R;N的大Boss君岛孝，和Amadeus“几乎完全一致”；君岛孝本人早已在10年前死亡，但他留在电脑内部的灵魂策划了整起R;N的阴谋",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 530,
+      "content": "S;G0新闻里的“明和党”丑闻是《Chaos;Head》彩蛋：野吕濑玄一用Noah操纵选举，让该党在四次大选里大胜上位。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/158684461",
+      "evidence": "明和党在5年前大选中的突然成功，其实是C;H中的一个阴谋；野吕濑玄一，使用Noah操纵选举，让明和党在四次选举中大胜上位",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 531,
+      "content": "S;G0真帆线的女子会夜晚，CG角落有一包叫“上手に焼けました”的零食，正是《混沌之子》世莉架第五件案子的名字。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/158684461",
+      "evidence": "CG左下角有一包名字叫“上手に焼けました”的零食。这是C;C世莉架做的第五件案子的名字",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 532,
+      "content": "S;G0篝线里众人讨论午饭吃什么提到可丽饼，而可丽饼正是《混沌之子》世莉架最喜欢的食物，被玩家当作隐藏彩蛋。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/158684461",
+      "evidence": "可丽饼是世莉架最喜欢的食物",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 533,
+      "content": "S;G0红莉栖线中胸针前往2036年，看见坠毁在大楼上的卫星，疑似《Anonymous;Code》宣传PV里出现过的SA4D卫星。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/158684461",
+      "evidence": "这颗卫星“疑似A;C宣传PV中出现的卫星SA4D”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 534,
+      "content": "《机器人笔记》设定在2019年、世界线变动率1.048596，即《命运石之门》世界线的延长线，C;H与S;G角色都在本作登场。",
+      "source": "游研社 · https://www.yystv.cn/g/1590",
+      "evidence": "背景时间设定在《命运石之门》故事结束后9年的2019年，世界线变动率为1.048596；5pb幻想科学ADV系列第三弹",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 535,
+      "content": "“迫害喵都”出自9-nine-《九次九日九重色》：一周目结局里九条都（みやく谐音“喵都”）被石化，吧友还编出“我有十条鱼”段子。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "在一周目结局中女主九条都(miyaku，谐音为喵都)被石化。由此衍生梗：我有十条鱼",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 536,
+      "content": "调色板社“四大迫害”口诀在贴吧流传：“纱凪荡秋千，希亚坐墙边，喵都碎一边，Sora看不见。”后三者都出自9-nine-。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "调色板社的四大迫害统称：纱凪荡秋千，希亚坐墙边，喵都碎一边，Sora看不见。",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 537,
+      "content": "“奏了”出自《想要传达给你的爱恋》：女主姬野星奏三度离开男主，“奏了”就是“走了”的谐音，成了吧内万能梗。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "其中女主姬野星奏曾三度离开男主，“奏了”是“走了”的谐音",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 538,
+      "content": "“暖人新田”指编剧新岛夕，代表作《恋彼女》《初雪樱》《Summer Pockets》久岛鸥线，尤其爱写“用力地爱过”的悲剧。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "此人特别喜欢写“我喜欢的人不喜欢我”、“用力地爱过”的悲剧剧情...被人称为“暖人新（心）田”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 539,
+      "content": "“雪人语”指编剧漆原雪人：特点被总结为“人称隐藏、时空混乱、同名主角”，还被吐槽“信息量极低，一句拆成十句说”。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "他的创作风格包括但不限于：人称隐藏、时空混乱、同名主角、半透明角色……以及最重要的：信息量极低，一句拆成十句说",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 540,
+      "content": "“虐鸟”出自《Rewrite》：神户小鸟的个人线不断揭她的悲惨，名台词“我，和自己的欲望，恋爱了...”让无数玩家破防。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "指小鸟的个人线一直在揭示她多么悲惨，故称虐鸟；千言万语汇成小鸟的一句：我，和自己的欲望，恋爱了...",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 541,
+      "content": "“万能罚抄”是吧友调侃：无论想推什么类型、满足什么需求，都能推荐《Rewrite》——Key社出品加田中罗密欧执笔。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "指无论要满足什么需求、推荐什么类型的galgame都能推荐《Rewrite》（罚抄）",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 542,
+      "content": "“经验密码”指《纸上的魔法使》月社妃：全作人气最高，玩家发她的火中殉情CG配一句“多少遗恨，俱随琴音去！”水经验。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "图为《纸上的魔法使》月社妃...是全作人气最高的角色；发火中殉情的cg会有很多人回复：多少遗恨，俱随琴音去！",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 543,
+      "content": "“情报强者”出自《混沌之子》男主：他自称“情强”，管别人都叫“情弱”，这个中二设定成了贴吧常用表情包素材。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "出自《混沌之子》男主。他自称情强（情报强者），把别人都称为情弱（情报弱者）",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 544,
+      "content": "“国民老婆”指《五彩斑斓的世界》真女主二阶堂真红：萝莉麻麻的人设让她在吧内人气意外地高，这个称呼本带点反讽。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "指《五彩斑斓的世界》（鸟鸟）三部曲的真女主二阶堂真红，其萝莉麻麻的人设导致其人气在吧内意外地高",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 545,
+      "content": "“花心了”是柚子社《DRACU-RIOT》矢来美羽的口头禅，吧友用它嘲笑乱选选项、一路走进单身线的行为。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "出自柚子社早期代表作《DRACU-RIOT》（简称DR）矢来美羽。“花心了”是矢来美羽的口头禅；在吧内用于嘲笑乱选选项进单身线的行为",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 546,
+      "content": "“圆神”出自《樱之刻》第V章：长山香奈在冰川里奈倾心之作上只画一个圆就赢下投票，被吧友吐槽艺术市场的非理性狂热。",
+      "source": "知乎 · https://zhuanlan.zhihu.com/p/1945249212515190053",
+      "evidence": "冰川里奈倾尽心血的作品竟比不上（现代艺术家）长山香奈在其上画的一个圆；这个圆本身则是仿照了男主幼时的作品",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 547,
+      "content": "《CLANNAD》一名取自凯尔特语clann as Dobhar，意为“小镇的家族”；麻枝准也说过作品的根本主题就是家族。",
+      "source": "百度教育 · https://easylearn.baidu.com/edu-page/tiangong/questiondetail?id=1789305665563332307&fr=search",
+      "evidence": "普遍认为以凯尔特语单词“clann”（意为“家族”）为原型；一是“Dobhar”(凯尔特小镇名)的首字母，象征小镇，意为“小镇家族”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 548,
+      "content": "Key（键）与Leaf（叶）在爱好者口中并称“叶键”或“键叶”，Key的粉丝群体还有个专属叫法——“键っ子”。",
+      "source": "百度百科 · https://baike.baidu.com/item/key%E7%A4%BE/3496070",
+      "evidence": "由于Key也被称为“键”，在爱好者中常与Leaf会社（“叶”）并称为“叶键”或“键叶”，其粉丝群体被称为“键っ子”",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 549,
+      "content": "2021年10月开播的短篇动画《键等》（かぎなど）让Key社梦幻共演：《AIR》《Kanon》《CLANNAD》《Little Busters!》《Rewrite》角色同台。",
+      "source": "哔哩哔哩 · https://www.bilibili.com/bangumi/media/md28235130",
+      "evidence": "《键等》涉及key社的多个作品，其中有《CLANNAD》《kanon》《Little busters》《AIR》等",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 550,
+      "content": "《海沙风云》剧本超50万字，含9条主线、16个分支结局和300多个选项；舞台是“海与沙之都”贝让。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%B5%B7%E6%B2%99%E9%A3%8E%E4%BA%91/24415106",
+      "evidence": "作为国内首个全程粤语配音的国产文字冒险（AVG）游戏...游戏包含9条主线剧情、16个分支结局和三百多个选项；50万余字的剧本",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 551,
+      "content": "《海沙风云》用粤语强化“港式警匪片”电影感，配黑色幽默文本，还全程埋了各类梗与彩蛋，供玩家游玩时会心一笑。",
+      "source": "百度百科 · https://baike.baidu.com/item/%E6%B5%B7%E6%B2%99%E9%A3%8E%E4%BA%91/24415106",
+      "evidence": "更加突出了“港式警匪片”的电影感，配合黑色幽默的文本与全程埋藏的各类梗与彩蛋，供玩家在游玩途中会心一笑",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 552,
+      "content": "国产恐怖AVG《筮灵》主打武汉话配音，却出现诡异场面：青梅竹马的男女主都是武汉人，结果一个讲武汉话、一个讲普通话。",
+      "source": "百家号（游戏葡萄） · https://baijiahao.baidu.com/s?id=1800850373951775443&wfr=spider&for=pc",
+      "evidence": "由于找不到能用武汉话配音的女演员，游戏中有几个女性角色只能用普通话配音；男主角和女主角明明是青梅竹马...却一个说武汉话、一个说普通话",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 553,
+      "content": "制作人疾风说武汉曾是“AVG之都”；《筮灵》大量场景照着江汉路步行街还原，闹鬼的“幸福里小区”是他小时候住的地方。",
+      "source": "百家号（游戏葡萄） · https://baijiahao.baidu.com/s?id=1800850373951775443&wfr=spider&for=pc",
+      "evidence": "曾经的武汉被称为“AVG之都”，却鲜有武汉话作品；大量日常商业街画面取自江汉路步行街，闹鬼的“幸福里小区”是疾风小时候住的地方",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 554,
+      "content": "同样是方言，粤语获玩家好评，武汉话却被嫌“不太好听”：语言学背景者解释，武汉话与普通话差异不高，听着半懂不懂反而别扭。",
+      "source": "百家号（游戏葡萄） · https://baijiahao.baidu.com/s?id=1800850373951775443&wfr=spider&for=pc",
+      "evidence": "《海沙风云》中的粤语也曾获得玩家好评...武汉话“本质”仍属于北方方言，与普通话的差异度不算高，玩家听得半懂不懂，因而感觉别扭",
+      "push_count": 0,
+      "enabled": true
+    },
+    {
+      "id": 555,
+      "content": "《三色绘恋S》把背景设在2004年武汉，舞台是湖北省重点高中“武汉市师贰高级中学”，承接《三色绘恋》前一年的故事。",
+      "source": "百度百科 · https://baike.baidu.com/item/三色绘恋S/24313776",
+      "evidence": "本作背景为2004年，即三色绘恋故事发生的前一年，故事发生在风光秀丽的江城武汉，湖北省重点高中武汉市师贰高级中学",
       "push_count": 0,
       "enabled": true
     }

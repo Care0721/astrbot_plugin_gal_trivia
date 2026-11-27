@@ -29,6 +29,14 @@ function renderLabels() {
   $("add-btn").textContent = t("views.library.add_btn", "添加");
 }
 
+function sourceHtml(value) {
+  const text = esc(value);
+  const matched = String(value ?? "").match(/(https?:\/\/\S+)/);
+  return matched
+    ? `<a href="${esc(matched[1])}" target="_blank" rel="noopener">${text}</a>`
+    : text;
+}
+
 function render(data) {
   maxPage = data.max_page || 1;
   page = data.page || 1;
@@ -42,7 +50,7 @@ function render(data) {
       return `<tr>
         <td>#${String(item.id).padStart(3, "0")}</td>
         <td class="content">${esc(item.content)}</td>
-        <td class="source">${esc(item.source)}</td>
+        <td class="source">${sourceHtml(item.source)}</td>
         <td>${item.push_count}</td>
         <td><span class="tag ${enabled ? "" : "off"}">${enabled ? "启用" : "停用"}</span></td>
         <td><div class="actions">

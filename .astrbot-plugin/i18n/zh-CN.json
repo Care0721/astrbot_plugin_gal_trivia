@@ -1,8 +1,8 @@
 {
   "metadata": {
     "display_name": "Galgame 冷知识",
-    "short_desc": "137 条经核验的 Galgame 知识，跨平台定时推送",
-    "desc": "支持 OneBot v11 与 QQ 官方机器人的 Galgame 知识插件，带 WebUI 管理面板和每日定时推送。"
+    "short_desc": "437 条带出处的 Galgame 趣闻，跨平台定时推送",
+    "desc": "支持 OneBot v11 与 QQ 官方机器人的 Galgame 趣闻冷知识插件，每条都带来源链接，带 WebUI 管理面板和每日定时推送。"
   },
   "config": {
     "admin_ids": {

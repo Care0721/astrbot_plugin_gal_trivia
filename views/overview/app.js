@@ -24,7 +24,7 @@ function renderLabels() {
 
 function renderStats(data) {
   latest = data;
-  $("version").textContent = data.version || "v2.0.1";
+  $("version").textContent = data.version || "v2.1.0";
   const cards = [
     [t("views.overview.total", "知识总数"), data.total],
     [t("views.overview.enabled", "已启用"), data.enabled],

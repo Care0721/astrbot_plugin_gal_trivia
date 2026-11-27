@@ -38,13 +38,14 @@ def _normalize_item(raw: Any) -> dict[str, Any] | None:
         enabled = enabled.strip().lower() in {"1", "true", "yes", "on"}
     else:
         enabled = bool(enabled)
-    return {
-        "id": item_id,
-        "content": content,
-        "source": str(raw.get("source") or "").strip(),
-        "push_count": max(0, push_count),
-        "enabled": enabled,
-    }
+        return {
+            "id": item_id,
+            "content": content,
+            "source": str(raw.get("source") or "").strip(),
+            "evidence": str(raw.get("evidence") or "").strip(),
+            "push_count": max(0, push_count),
+            "enabled": enabled,
+        }
 
 
 def _atomic_write_json(path: Path, payload: Any) -> None:

@@ -34,7 +34,9 @@ table { width: 100%; border-collapse: collapse; font-size: 13px; }
 th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid var(--ab-border); vertical-align: top; }
 th { color: var(--ab-sub); font-weight: 500; font-size: 12px; }
 td.content { max-width: 420px; }
-td.source { max-width: 160px; color: var(--ab-sub); }
+td.source { max-width: 220px; color: var(--ab-sub); overflow-wrap: anywhere; }
+td.source a { color: var(--ab-primary); text-decoration: none; }
+td.source a:hover { text-decoration: underline; }
 .tag { display: inline-block; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--ab-border); font-size: 12px; }
 .tag.off { color: var(--ab-error); }
 .actions { display: flex; gap: 6px; flex-wrap: wrap; }

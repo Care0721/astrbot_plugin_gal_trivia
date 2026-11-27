@@ -1,8 +1,8 @@
 # Galgame 冷知识插件
 
-AstrBot 插件。内置 137 条经事实核验的 Galgame / 视觉小说知识，支持 OneBot v11 与 QQ 官方机器人，提供 WebUI 管理面板、每日定时推送与消息模板。
+AstrBot 插件。内置 437 条带出处的 Galgame / 视觉小说趣闻冷知识，支持 OneBot v11 与 QQ 官方机器人，提供 WebUI 管理面板、每日定时推送与消息模板。
 
-- 版本：`v2.0.1`
+- 版本：`v2.1.0`
 - 要求：AstrBot `>=4.30.0,<5`
 - 支持平台：`aiocqhttp`（NapCat / Lagrange / go-cqhttp）、`qq_official`、`qq_official_webhook`
 - 协议：AGPL-3.0
@@ -94,7 +94,8 @@ AstrBot 插件。内置 137 条经事实核验的 Galgame / 视觉小说知识�
 ┃ 《eden*》是minori于2009年发售的全年龄恋爱冒险作品，以末日为背景，采用无选项的单线叙事。
 ┗━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-出处  公开资料核验
+出处  百度百科·eden*
+来源  https://baike.baidu.com/item/eden*/9227015
 编号  #038  ·  已抽出 12 次
 
 /gal 再来一条  ·  /gal today 查看今日
@@ -117,7 +118,7 @@ AstrBot 插件。内置 137 条经事实核验的 Galgame / 视觉小说知识�
 
 - 运行数据：`data/plugin_data/astrbot_plugin_gal_trivia/gal_trivia_data.json`
 - 状态数据：`data/plugin_data/astrbot_plugin_gal_trivia/gal_trivia_state.json`
-- 仓库内 `gal_trivia_data.json` 是经事实核验的种子数据（137 条，保留原编号，编号有缺口），仅用于首次迁移。审计明细见 [FACT_CHECK.md](FACT_CHECK.md)。
+- 仓库内 `gal_trivia_data.json` 是 437 条种子数据，每条 `source` 都带具体 URL；编号保留原值并有缺口，新增条目从 #256 起。审计明细见 [FACT_CHECK.md](FACT_CHECK.md)。
 
 写入采用临时文件 + `os.replace` 原子替换，并用 `asyncio.Lock` 串行化变更。
 
