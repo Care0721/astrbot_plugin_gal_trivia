@@ -57,7 +57,7 @@ AstrBot 插件。内置 437 条带出处的 Galgame / 视觉小说趣闻冷知�
 
 | 配置项 | 默认值 | 说明 |
 | --- | --- | --- |
-| `admin_ids` | `["3524815759"]` | 管理员用户 ID 列表。AstrBot 自身的管理员权限也可用。 |
+| `admin_ids` | `["123456"]` | 管理员用户 ID 列表。AstrBot 自身的管理员权限也可用。 |
 | `push_enabled` | `false` | 是否启用每日推送。 |
 | `push_time` | `08:00` | 每日推送时间，24 小时制。 |
 | `push_timezone` | `Asia/Shanghai` | IANA 时区名。 |
