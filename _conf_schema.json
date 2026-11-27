@@ -2,7 +2,7 @@
   "admin_ids": {
     "description": "管理员用户 ID 列表",
     "type": "list",
-    "default": ["3524815759"],
+    "default": [""],
     "hint": "填入 QQ 号或平台用户 ID。也可由 AstrBot 自身的管理员权限识别。"
   },
   "push_enabled": {
