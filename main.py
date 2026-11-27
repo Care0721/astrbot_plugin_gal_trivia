@@ -1,4 +1,4 @@
-"""Galgame 冷知识插件 v2.0.0
+"""Galgame 冷知识插件 v2.0.1
 
 一套代码同时适配 OneBot v11 (aiocqhttp) 与 QQ 官方机器人
 (WebSocket / Webhook)。平台差异统一收敛到 AstrBot 的
@@ -22,7 +22,7 @@ from . import templates as T
 from .store import TriviaStore
 
 PLUGIN_NAME = "astrbot_plugin_gal_trivia"
-PLUGIN_VERSION = "v2.0.0"
+PLUGIN_VERSION = "v2.0.1"
 
 
 class GalTriviaPlugin(Star):

@@ -1,8 +1,8 @@
 {
   "metadata": {
     "display_name": "Galgame Trivia",
-    "short_desc": "255 Galgame facts with cross-platform daily push",
-    "desc": "Galgame trivia plugin for OneBot v11 and QQ Official Bot, with a WebUI dashboard and daily push."
+    "short_desc": "137 verified Galgame facts with cross-platform daily push",
+    "desc": "Fact-checked Galgame trivia plugin for OneBot v11 and QQ Official Bot, with a WebUI dashboard and daily push."
   },
   "config": {
     "admin_ids": {
